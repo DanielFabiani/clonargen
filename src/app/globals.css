@@ -4,63 +4,88 @@
 @layer base {
   :root {
     --background: 0 0% 100%;
-    --foreground: 222.2 84% 4.9%;
-    --card: 0 0% 100%;
-    --card-foreground: 222.2 84% 4.9%;
+    --foreground: 201.43 100% 2.75%;
+
+    --primary: 202.77 95.8% 28.04%;
+    --primary-foreground: 205.71 38.89% 92.94%;
+
+    --card: 197.14 36.84% 96.27%;
+    --card-foreground: 201.43 100% 2.75%;
+
     --popover: 0 0% 100%;
-    --popover-foreground: 222.2 84% 4.9%;
-    --primary: 222.2 47.4% 11.2%;
-    --primary-foreground: 210 40% 98%;
-    --secondary: 210 40% 96.1%;
-    --secondary-foreground: 222.2 47.4% 11.2%;
-    --muted: 210 40% 96.1%;
-    --muted-foreground: 215.4 16.3% 46.9%;
-    --accent: 210 40% 96.1%;
-    --accent-foreground: 222.2 47.4% 11.2%;
+    --popover-foreground: 201.43 100% 2.75%;
+
+    --secondary: 202.86 38.18% 89.22%;
+    --secondary-foreground: 0 0% 0%;
+
+    --muted: 205.71 38.89% 92.94%;
+    --muted-foreground: 0 0% 40%;
+
+    --accent: 205.71 38.89% 92.94%;
+    --accent-foreground: 202.86 100% 4.12%;
+
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
-    --border: 214.3 31.8% 91.4%;
-    --input: 214.3 31.8% 91.4%;
-    --ring: 222.2 84% 4.9%;
-    --chart-1: 12 76% 61%;
-    --chart-2: 173 58% 39%;
-    --chart-3: 197 37% 24%;
-    --chart-4: 43 74% 66%;
-    --chart-5: 27 87% 67%;
-    --radius: 0.5rem
+
+    --border: 202.22 36.99% 85.69%;
+    --input: 204.71 15.6% 78.63%;
+    --ring: 202.77 95.8% 28.04%;
+
+    --chart-1: 202.77 95.8% 28.04%;
+    --chart-2: 202.76 58.59% 38.82%;
+    --chart-3: 202.92 37.24% 53.14%;
+    --chart-4: 202.89 37.62% 60.39%;
+    --chart-5: 202.62 36.97% 67.65%;
+
+    --radius: 0.5rem;
   }
   .dark {
-    --background: 222.2 84% 4.9%;
-    --foreground: 210 40% 98%;
-    --card: 222.2 84% 4.9%;
-    --card-foreground: 210 40% 98%;
-    --popover: 222.2 84% 4.9%;
-    --popover-foreground: 210 40% 98%;
-    --primary: 210 40% 98%;
-    --primary-foreground: 222.2 47.4% 11.2%;
-    --secondary: 217.2 32.6% 17.5%;
-    --secondary-foreground: 210 40% 98%;
-    --muted: 217.2 32.6% 17.5%;
-    --muted-foreground: 215 20.2% 65.1%;
-    --accent: 217.2 32.6% 17.5%;
-    --accent-foreground: 210 40% 98%;
-    --destructive: 0 62.8% 30.6%;
+    --background: 220 38.18% 10.78%; /* #111826 */
+    --foreground: 202.86 38.18% 89.22%; /* #D9E6EE */
+
+    --primary: 202.77 95.8% 28.04%; /* #03588C */
+    --primary-foreground: 205.71 38.89% 92.94%; /* #E6EEF4 */
+
+    --card: 204 20% 4.9%; /* #0A0D0F */
+    --card-foreground: 202.86 38.18% 89.22%; /* #D9E6EE */
+
+    --popover: 0 0% 0%; /* #000000 */
+    --popover-foreground: 202.86 38.18% 89.22%; /* #D9E6EE  */
+
+    --secondary: 202.5 96% 9.8%; /* #011F31 */
+    --secondary-foreground: 0 0% 100%; /* #FFFFFF */
+
+    --muted: 0 0% 9.8%; /* #191919 */
+    --muted-foreground: 0 0% 94.9%; /* #F2F2F2 */
+
+    --accent: 196.93 96.45% 33.14%; /* #0378A6 */
+    --accent-foreground: 202.11 100% 96.27%; /* #ecf8ff */
+
+    --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 210 40% 98%;
-    --border: 217.2 32.6% 17.5%;
-    --input: 217.2 32.6% 17.5%;
-    --ring: 212.7 26.8% 83.9%;
-    --chart-1: 220 70% 50%;
-    --chart-2: 160 60% 45%;
-    --chart-3: 30 80% 55%;
-    --chart-4: 280 65% 60%;
-    --chart-5: 340 75% 55%
+
+    --border: 202.22 93.1% 5.69%; /* #01121C */
+    --input: 203.08 14.29% 17.84%; /* #272F34 */
+    --ring: 202.77 95.8% 28.04%; /* #03588C */
+
+    --chart-1: 202.77 95.8% 28.04%; /* #03588C */
+    --chart-2: 202.76 95.08% 23.92%; /* #034B77 */
+    --chart-3: 202.92 95.7% 18.24%; /* #02395B */
+    --chart-4: 203.2 94.94% 15.49%; /* #02304D */
+    --chart-5: 202.26 96.88% 12.55%; /* #01283F */
+
+    --radius: 0.5rem;
   }
 }
+
 @layer base {
   * {
     @apply border-border;
   }
   body {
-    @apply bg-background text-foreground;
+    @apply min-h-screen bg-background font-sans text-foreground antialiased;
+  }
+  .bg-gradient {
+    background: var(--gradient);
   }
 }

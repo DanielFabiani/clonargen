@@ -19,19 +19,15 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className="scroll-smooth [&_*]:transition-colors"
+      className="scroll-smooth transition-colors duration-300 [&_*]:transition-colors"
+      suppressHydrationWarning
     >
-      <body
-        className={cn(
-          "min-h-screen bg-background font-sans antialiased ",
-          fontSans.variable
-        )}
-      >
+      <body className={cn("", fontSans.variable)}>
         <ThemeProvider
           attribute="class"
-          defaultTheme="system"
+          defaultTheme="dark"
           enableSystem
-          disableTransitionOnChange
+          disableTransitionOnChange={false}
         >
           {children}
         </ThemeProvider>

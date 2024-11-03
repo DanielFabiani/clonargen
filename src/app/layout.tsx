@@ -4,6 +4,7 @@ import "./globals.css";
 import { cn } from "../lib/utils";
 import { ThemeProvider } from "@/components/theme-provider";
 import { DesktopNavbar } from "@/components/navigation-bar/desktop-navbar";
+import { MainNavbar } from "@/components/navigation-bar/main-navbar";
 
 const fontSans = FontSans({ subsets: ["latin"], variable: "--font-sans" });
 
@@ -30,7 +31,7 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange={false}
         >
-          <DesktopNavbar />
+          <MainNavbar />
           <main className="mx-auto max-w-screen-2xl px-6 md:px-12 lg:px-28">
             {children}
           </main>

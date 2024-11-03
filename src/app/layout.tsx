@@ -3,6 +3,7 @@ import { Inter as FontSans } from "next/font/google";
 import "./globals.css";
 import { cn } from "../lib/utils";
 import { ThemeProvider } from "@/components/theme-provider";
+import { DesktopNavbar } from "@/components/navigation-bar/desktop-navbar";
 
 const fontSans = FontSans({ subsets: ["latin"], variable: "--font-sans" });
 
@@ -29,7 +30,8 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange={false}
         >
-          {children}
+          <DesktopNavbar />
+          <main className="container mx-auto px-4 xl:px-28">{children}</main>
         </ThemeProvider>
       </body>
     </html>

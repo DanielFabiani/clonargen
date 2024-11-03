@@ -31,7 +31,9 @@ export default function RootLayout({
           disableTransitionOnChange={false}
         >
           <DesktopNavbar />
-          <main className="container mx-auto px-4 xl:px-28">{children}</main>
+          <main className="mx-auto max-w-screen-2xl px-6 md:px-12 lg:px-28">
+            {children}
+          </main>
         </ThemeProvider>
       </body>
     </html>

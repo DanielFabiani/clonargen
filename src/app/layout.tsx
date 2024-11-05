@@ -9,8 +9,8 @@ import { MainNavbar } from "@/components/navigation-bar/main-navbar";
 const fontSans = FontSans({ subsets: ["latin"], variable: "--font-sans" });
 
 export const metadata: Metadata = {
-  title: "Next Shadcn Starter kit",
-  description: "Generated to start your Shadcn project",
+  title: "Clonargen Biotech | Cloning Equine",
+  description: "Cloning Equine",
 };
 
 export default function RootLayout({

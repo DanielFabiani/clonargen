@@ -3,6 +3,7 @@ import { cn } from "@/lib/utils";
 import { motion, MotionValue } from "framer-motion";
 import React from "react";
 import { Button } from "./button";
+import Link from "next/link";
 
 const transition = {
   duration: 0,
@@ -22,7 +23,7 @@ export const GoogleGeminiEffect = ({
 }) => {
   return (
     <div className={cn("sticky top-44", className)}>
-      <h2 className="bg-gradient-to-b from-neutral-100 to-neutral-300 bg-clip-text pb-5 text-center text-3xl font-semibold text-transparent md:text-4xl">
+      <h2 className="bg-gradient-to-b from-neutral-100 to-neutral-300 bg-clip-text pb-5 text-center text-2xl font-semibold text-transparent md:text-3xl">
         {title || `Clonargen Biotech`}
       </h2>
       <h1 className="mb-4 bg-gradient-to-b from-neutral-100 to-neutral-300 bg-clip-text text-center text-lg font-semibold text-transparent md:pb-6 md:text-6xl">
@@ -34,10 +35,11 @@ export const GoogleGeminiEffect = ({
       </h2>
       <div className="bg-red-transparent absolute -top-60 flex h-[890px] w-full items-center justify-center md:-top-[120px]">
         <Button
+          asChild
           variant={"outline"}
           className="z-30 mx-auto mt-8 w-fit bg-secondary-foreground font-normal text-secondary hover:bg-foreground/90 hover:text-muted md:h-10 md:rounded-md md:px-8 md:text-lg"
         >
-          Our Services
+          <Link href="/services">Our Services</Link>
         </Button>
       </div>
       <svg

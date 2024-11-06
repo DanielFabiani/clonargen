@@ -3,7 +3,6 @@ import { Inter as FontSans } from "next/font/google";
 import "./globals.css";
 import { cn } from "../lib/utils";
 import { ThemeProvider } from "@/components/theme-provider";
-import { DesktopNavbar } from "@/components/navigation-bar/desktop-navbar";
 import { MainNavbar } from "@/components/navigation-bar/main-navbar";
 
 const fontSans = FontSans({ subsets: ["latin"], variable: "--font-sans" });

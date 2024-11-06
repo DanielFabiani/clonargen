@@ -3,12 +3,14 @@ import { Inter as FontSans } from "next/font/google";
 import "./globals.css";
 import { cn } from "../lib/utils";
 import { ThemeProvider } from "@/components/theme-provider";
+import { MainNavbar } from "@/components/navigation-bar/main-navbar";
+import { Footer } from "@/components/ui/footer";
 
 const fontSans = FontSans({ subsets: ["latin"], variable: "--font-sans" });
 
 export const metadata: Metadata = {
-  title: "Next Shadcn Starter kit",
-  description: "Generated to start your Shadcn project",
+  title: "Clonargen Biotech | Cloning Equine",
+  description: "Cloning Equine",
 };
 
 export default function RootLayout({
@@ -29,7 +31,11 @@ export default function RootLayout({
           enableSystem
           disableTransitionOnChange={false}
         >
-          {children}
+          <MainNavbar />
+          <main className="mx-auto max-w-screen-2xl px-6 md:px-12 lg:px-28">
+            {children}
+          </main>
+          <Footer />
         </ThemeProvider>
       </body>
     </html>

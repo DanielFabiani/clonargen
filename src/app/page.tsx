@@ -9,7 +9,7 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
-import { IconQuote, IconQuotes } from "@tabler/icons-react";
+import { IconQuotes } from "@tabler/icons-react";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -210,27 +210,31 @@ export default function Home() {
 
       {/* Impact and Philosophy */}
       <section className="flex flex-col gap-8 py-16 md:py-24">
-        <div className="flex w-full flex-col items-center justify-center gap-8">
-          <h2 className="max-w-3xl text-center text-4xl font-bold md:text-6xl">
-            Impact and Philosophy{" "}
-          </h2>
-          <span className="max-w-4xl text-center leading-relaxed">
-            We recognize the profound impact an animal can have on a
-            person&apos;s life, and we are proud to offer a second chance to
-            those animals once thought lost, preserving their genetic legacy.
-            With an unwavering vision and an unwavering commitment to
-            reproductive biotechnology, we have revolutionized equine cloning,
-            allowing us to bring the best of the past into the future and
-            contribute to the development of elite animals that inspire and
-            transcend generations.
-          </span>
-          <Image
-            src="/cloning-bento.jpg"
-            alt="hero-about"
-            width={800}
-            height={400}
-            className="aspect-video h-full w-full rounded-xl object-cover"
-          />
+        <div className="flex w-full flex-col items-center justify-between gap-8 md:flex-row">
+          <div className="max-w-lg text-left">
+            <h2 className="max-w-3xl pb-6 text-4xl font-bold md:text-6xl">
+              Impact and Philosophy
+            </h2>
+            <p className="text-justify leading-relaxed">
+              We recognize the profound impact an animal can have on a
+              person&apos;s life, and we are proud to offer a second chance to
+              those animals once thought lost, preserving their genetic legacy.
+              With an unwavering vision and an unwavering commitment to
+              reproductive biotechnology, we have revolutionized equine cloning,
+              allowing us to bring the best of the past into the future and
+              contribute to the development of elite animals that inspire and
+              transcend generations.
+            </p>
+          </div>
+          <div>
+            <Image
+              src="/cloning-bento.jpg"
+              alt="hero-about"
+              width={800}
+              height={400}
+              className="aspect-video h-full w-full rounded-xl object-cover"
+            />
+          </div>
         </div>
       </section>
     </main>

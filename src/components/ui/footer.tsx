@@ -12,10 +12,10 @@ import { Separator } from "./separator";
 export const Footer = () => {
   return (
     <footer className="mx-auto w-full max-w-screen-2xl px-20 py-10">
-      <div className="flex w-full items-center justify-between text-sm">
+      <div className="flex w-full flex-col-reverse items-center justify-between text-sm md:flex-row">
         <Link
           href={"/"}
-          className="flex items-center gap-2 text-sm font-semibold"
+          className="flex flex-col items-center gap-2 py-2 text-sm font-semibold md:flex-row md:py-0"
         >
           {/* <Image
             src={"/logo/logoipsum.svg"}
@@ -28,27 +28,29 @@ export const Footer = () => {
           <span className="text-xs font-light">All rights reserved.</span>
         </Link>
 
-        <div className="flex gap-2">
+        <div className="flex flex-col gap-2 md:flex-row md:gap-4">
           <Button variant={"link"} asChild>
             <Link href="mailto:info@clonargen.com" target="_blank">
               <IconMail size={18} className="mr-2" /> info@clonargen.com
             </Link>
           </Button>
-          <Button variant={"outline"} asChild size={"icon"}>
-            <Link href={"https://www.instagram.com/"} target="_blank">
-              <IconBrandInstagram size={18} />
-            </Link>
-          </Button>
-          <Button variant={"outline"} asChild size={"icon"}>
-            <Link href={"https://www.instagram.com/"} target="_blank">
-              <IconBrandFacebook size={18} />
-            </Link>
-          </Button>
-          <Button variant={"outline"} asChild size={"icon"}>
-            <Link href={"https://www.instagram.com/"} target="_blank">
-              <IconBrandLinkedin size={18} />
-            </Link>
-          </Button>
+          <div className="flex justify-between gap-2 py-3 md:justify-end md:py-0">
+            <Button variant={"outline"} asChild size={"icon"}>
+              <Link href={"https://www.instagram.com/"} target="_blank">
+                <IconBrandInstagram size={18} />
+              </Link>
+            </Button>
+            <Button variant={"outline"} asChild size={"icon"}>
+              <Link href={"https://www.instagram.com/"} target="_blank">
+                <IconBrandFacebook size={18} />
+              </Link>
+            </Button>
+            <Button variant={"outline"} asChild size={"icon"}>
+              <Link href={"https://www.instagram.com/"} target="_blank">
+                <IconBrandLinkedin size={18} />
+              </Link>
+            </Button>
+          </div>
         </div>
       </div>
       <Separator orientation="horizontal" className="my-3 bg-foreground/30" />

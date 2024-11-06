@@ -4,6 +4,7 @@ import "./globals.css";
 import { cn } from "../lib/utils";
 import { ThemeProvider } from "@/components/theme-provider";
 import { MainNavbar } from "@/components/navigation-bar/main-navbar";
+import { Footer } from "@/components/ui/footer";
 
 const fontSans = FontSans({ subsets: ["latin"], variable: "--font-sans" });
 
@@ -34,6 +35,7 @@ export default function RootLayout({
           <main className="mx-auto max-w-screen-2xl px-6 md:px-12 lg:px-28">
             {children}
           </main>
+          <Footer />
         </ThemeProvider>
       </body>
     </html>

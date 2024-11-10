@@ -1,20 +1,12 @@
-import { cn } from "@/lib/utils";
 import React from "react";
 
 import {
-  IconArrowWaveRightUp,
-  IconBoxAlignRightFilled,
-  IconBoxAlignTopLeft,
   IconBrandSnowflake,
   IconBuildingBank,
   IconCell,
-  IconClipboardCopy,
   IconDna,
   IconDna2,
-  IconFileBroken,
   IconHorse,
-  IconSignature,
-  IconTableColumn,
   IconVaccine,
 } from "@tabler/icons-react";
 import { BentoGrid, BentoGridItem } from "./ui/bento-grid";

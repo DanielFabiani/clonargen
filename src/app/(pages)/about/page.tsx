@@ -1,6 +1,15 @@
 import { BackgroundGradient } from "@/components/ui/background-gradient";
 import { Button } from "@/components/ui/button";
+import {
+  Card,
+  CardContent,
+  CardDescription,
+  CardFooter,
+  CardHeader,
+  CardTitle,
+} from "@/components/ui/card";
 import NumberTicker from "@/components/ui/number-ticker";
+import { IconPoint } from "@tabler/icons-react";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -239,6 +248,168 @@ export default function AboutPage() {
                 Research <br /> Agreements{" "}
               </span>
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* team */}
+      <section className="flex flex-col gap-8 py-16 md:py-24">
+        <div className="flex w-full flex-col items-center justify-center gap-4 text-center">
+          <h2 className="text-4xl font-bold md:text-6xl">Our Professionals</h2>
+
+          <p className="max-w-4xl text-lg leading-relaxed">
+            Our scientific and technical team is recognized worldwide for their
+            expertise in cloning, research, and education. Led by Dr. Nicolás
+            Mucci and supported by experts such as Dr. Germán Kiser and Dr.
+            Mercedes Soriano, our team is at the forefront of equine cloning and
+            neonatal care.
+          </p>
+        </div>
+
+        <section className="flex flex-col justify-between gap-10 md:flex-row">
+          <div className="w-full md:w-1/3">
+            <Card className="flex flex-col justify-between border border-foreground bg-transparent">
+              <CardHeader className="">
+                <CardTitle className="text-lg font-bold text-accent md:text-2xl">
+                  MUCCI, NICOLÁS
+                </CardTitle>
+                <CardDescription>Director of Clonargen Biotech</CardDescription>
+              </CardHeader>
+              <CardContent className="text-lg">
+                Veterinary Medicine Degree from the National University of La
+                Plata. Master&apos;s degree in Animal Production. Professor at
+                the National University of San Martín, specializing in Cloning
+                and Genetic Improvement. Member of the Latin American
+                Biotechnology Advisory Committee by invitation of
+                Argentina&apos;s Ministry of Science, Technology, and
+                Innovation. Co-director of the Master&apos;s in Veterinary
+                Sciences at the National University of the Republic of Uruguay.
+              </CardContent>
+            </Card>
+          </div>
+          <div className="flex w-full flex-col gap-10 md:w-2/3">
+            <Card className="flex flex-col justify-between border border-foreground bg-transparent">
+              <CardHeader className="">
+                <CardTitle className="text-lg font-bold text-accent md:text-2xl">
+                  KISER, GERMÁN
+                </CardTitle>
+                <CardDescription>Head of Laboratory</CardDescription>
+              </CardHeader>
+              <CardContent className="text-lg">
+                Veterinary Medicine Degree from the National University of the
+                Center of Tandil. Master&apos;s degree in Animal Production
+                Sciences (Reproduction focus), specialist in Animal Health.
+                Recipient of 10 national and international awards for
+                achievements in genetically modified organisms (GMOs).
+              </CardContent>
+            </Card>
+            <Card className="flex flex-col justify-between border border-foreground bg-transparent">
+              <CardHeader className="">
+                <CardTitle className="text-lg font-bold text-accent md:text-2xl">
+                  SORIANO, MERCEDES
+                </CardTitle>
+                <CardDescription>
+                  Head of the Neonatal Unit and Foal Clinic
+                </CardDescription>
+              </CardHeader>
+              <CardContent className="text-lg">
+                Veterinary Medicine Degree, Grand Master in Equine Veterinary
+                Medicine from Tech Technological University of Spain.
+              </CardContent>
+            </Card>
+          </div>
+        </section>
+      </section>
+
+      {/* partners */}
+      <section className="flex flex-col gap-8 py-16 md:py-24">
+        <div className="flex w-full flex-col items-center justify-center gap-4 text-center">
+          <h2 className="text-4xl font-bold md:text-6xl">
+            Partnerships and Academic Collaborations
+          </h2>
+
+          <div className="mx-auto flex w-full max-w-6xl items-start justify-center gap-20">
+            <ul className="max-w-md space-y-3 text-left">
+              <p className="pt-6 text-xl font-semibold text-accent">
+                Partnerships with national academic institutions:
+              </p>
+              <li className="flex">
+                <IconPoint />
+                National Institute of Agricultural, Food, and Environmental
+                Research (France)
+              </li>
+              <li className="flex">
+                <IconPoint />
+                National Institute of Agricultural Technology (Argentina, in
+                preparation)
+              </li>
+              <li className="flex">
+                <IconPoint />
+                Cell Cultures Laboratory, Autonomous University of Barcelona
+                (Agreement)
+              </li>
+              <li className="flex">
+                <IconPoint />
+                Ovohorse, Equine Reproduction Center in Marbella.
+              </li>
+              <li className="flex">
+                <IconPoint />
+                Equine Reproductive Clinic, Gainesville, Florida (Florida
+                University)
+              </li>
+            </ul>
+            <ul className="max-w-lg space-y-3 text-left">
+              <p className="pt-6 text-xl font-semibold text-accent">
+                Academic partnerships abroad:
+              </p>
+              <li className="flex">
+                <IconPoint />
+                Universidad de la República (Uruguay)
+              </li>
+              <li className="flex">
+                <IconPoint />
+                Zamorano University (Honduras)
+              </li>
+              <li className="flex">
+                <IconPoint />
+                Florida University (USA)
+              </li>
+              <p className="pt-6 text-xl font-semibold text-accent">
+                academic partnership in argentina:
+              </p>
+              <li className="flex">
+                <IconPoint />
+                National University of Río Cuarto
+              </li>
+              <li className="flex">
+                <IconPoint />
+                National University of La Plata
+              </li>
+              <li className="flex">
+                <IconPoint />
+                National University of Buenos Aires
+              </li>
+              <li className="flex">
+                <IconPoint />
+                Catholic University of Cuyo
+              </li>
+              <li className="flex">
+                <IconPoint />
+                Catholic University of Córdoba
+              </li>
+              <li className="flex">
+                <IconPoint />
+                National University of Río Negro
+              </li>
+              <li className="flex">
+                <IconPoint />
+                Universidad del Salvador
+              </li>
+              <li className="flex">
+                <IconPoint />
+                National University of the Center
+              </li>
+            </ul>
           </div>
         </div>
       </section>

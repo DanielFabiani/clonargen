@@ -1,5 +1,6 @@
 import { BackgroundGradient } from "@/components/ui/background-gradient";
 import { Button } from "@/components/ui/button";
+import NumberTicker from "@/components/ui/number-ticker";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -37,9 +38,9 @@ export default function AboutPage() {
           <Image
             src={`/about-team.png`}
             alt="jordans"
-            height="500"
-            width="500"
-            className="z-20 rounded-xl object-contain"
+            height="600"
+            width="600"
+            className="z-20 rounded-xl object-cover"
           />
         </div>
       </section>
@@ -47,7 +48,7 @@ export default function AboutPage() {
       {/* mission and vision */}
       <section className="flex flex-col gap-20 py-16 md:py-24">
         <div className="flex flex-col gap-8 md:flex-row">
-          <div className="flex w-1/3 flex-col gap-4">
+          <div className="flex flex-col gap-4 md:w-1/3">
             <span className="text-3xl font-bold text-primary md:text-7xl">
               Mission
             </span>
@@ -60,7 +61,7 @@ export default function AboutPage() {
               scale.
             </p>
           </div>
-          <div className="w-2/3 py-6 md:py-0">
+          <div className="py-6 md:w-2/3 md:py-0">
             <Image
               src="/home-about-1.jpg"
               alt="hero-about"
@@ -72,7 +73,7 @@ export default function AboutPage() {
         </div>
 
         <div className="flex flex-col gap-8 md:flex-row-reverse">
-          <div className="flex w-1/3 flex-col gap-4">
+          <div className="flex flex-col gap-4 md:w-1/3">
             <span className="text-3xl font-bold text-primary md:text-7xl">
               Vision
             </span>
@@ -83,7 +84,7 @@ export default function AboutPage() {
               worldwide.
             </p>
           </div>
-          <div className="w-2/3 py-6 md:py-0">
+          <div className="py-6 md:w-2/3 md:py-0">
             <Image
               src="/home-about-1.jpg"
               alt="hero-about"
@@ -141,21 +142,103 @@ export default function AboutPage() {
       </section>
 
       {/* statistics */}
-      <section className="flex flex-col gap-8 py-16 md:py-24">
-        <div className="flex flex-col gap-8 md:flex-row">
-          <div className="">
+      <section className="py-16 md:py-24">
+        <div className="flex flex-col md:flex-row">
+          <div className="max-w-lg text-center md:text-left">
             <span className="text-3xl font-bold text-primary md:text-7xl">
               Looking towards the future
             </span>
           </div>
-          <div className="py-6 md:py-0">
-            <Image
-              src="/home-about-1.jpg"
-              alt="hero-about"
-              width={700}
-              height={350}
-              className="aspect-video h-full w-full rounded-xl object-cover"
-            />
+
+          <section className="flex flex-col gap-10">
+            <div className="flex flex-col items-center justify-between gap-20 py-6 md:flex-row md:py-0">
+              <div className="">
+                <p className="text-8xl font-extrabold tracking-tighter">
+                  <NumberTicker value={200} />
+                </p>
+                <span className="text-base">Clones produced annually.</span>
+              </div>
+              <div className="">
+                <p className="text-8xl font-extrabold tracking-tighter">
+                  +<NumberTicker value={35} />%
+                </p>
+                <span className="text-base">
+                  Annual growth rate in productivity.
+                </span>
+              </div>
+            </div>
+
+            <div className="flex flex-col items-center justify-between gap-20 py-6 md:flex-row md:py-0">
+              <div className="">
+                <p className="text-8xl font-extrabold tracking-tighter">
+                  <NumberTicker value={32} />%
+                </p>
+                <span className="text-base">
+                  Growth rate across all <br /> productivity indices.
+                </span>
+              </div>
+              <div className="">
+                <p className="text-8xl font-extrabold tracking-tighter">
+                  <NumberTicker value={85} />%
+                </p>
+                <span className="text-base">Birthing success</span>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+
+      <section className="flex flex-col justify-between gap-20 py-16 md:py-24">
+        <div className="flex flex-col gap-20 md:flex-row">
+          <div className="flex flex-col justify-between text-center">
+            <span className="text-3xl font-bold md:text-6xl">
+              Why We Do <br /> What We Do
+            </span>
+            <p className="pt-6 text-justify text-base md:text-lg">
+              We recognize the profound impact that an animal can have on a
+              person’s life. It is our pride to offer a second chance to animals
+              once thought lost by preserving their genetic legacy. Cloning has
+              revolutionized the production of elite horses, allowing us to
+              bring the best of the past into the future.
+            </p>
+          </div>
+          <div className="flex flex-col justify-between text-center">
+            <span className="text-3xl font-bold md:text-6xl">Milestones</span>
+            <p className="pt-6 text-justify text-base md:text-lg">
+              Our team has made significant contributions to biotechnology,
+              achieving breakthroughs in the cloning of various species. We have
+              received international recognition for our scientific publications
+              and are leaders in training undergraduate and postgraduate
+              students through global partnerships.
+            </p>
+          </div>
+        </div>
+        <div className="mx-auto max-w-5xl text-center">
+          <div className="flex flex-col items-center justify-between gap-10 py-6 md:flex-row md:gap-40 md:py-0">
+            <div className="">
+              <p className="text-8xl font-extrabold tracking-tighter text-primary">
+                +50
+              </p>
+              <span className="text-base">
+                Scientific publications <br /> recognized internationally.
+              </span>
+            </div>
+            <div className="">
+              <p className="text-8xl font-extrabold tracking-tighter text-primary">
+                11
+              </p>
+              <span className="text-base">
+                Academic Framework <br /> Agreements
+              </span>
+            </div>
+            <div className="">
+              <p className="text-8xl font-extrabold tracking-tighter text-primary">
+                5
+              </p>
+              <span className="text-base">
+                Research <br /> Agreements{" "}
+              </span>
+            </div>
           </div>
         </div>
       </section>

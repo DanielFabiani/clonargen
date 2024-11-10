@@ -140,7 +140,7 @@ export default function Home() {
               </CardTitle>
               {/* <CardDescription>Card Description</CardDescription> */}
             </CardHeader>
-            <CardContent className="h-4/5">
+            <CardContent className="h-4/5 text-lg">
               Clonargen has achieved significant milestones in biotechnology,
               reaching pioneering advances in the cloning of diverse species,
               including high-performance horses. With more than 50
@@ -163,7 +163,7 @@ export default function Home() {
               </CardTitle>
               {/* <CardDescription>Card Description</CardDescription> */}
             </CardHeader>
-            <CardContent className="h-4/5">
+            <CardContent className="h-4/5 text-lg">
               As a training center for undergraduate and graduate students,
               Clonargen fosters the exchange of knowledge and the creation of
               new research channels through strategic alliances with
@@ -187,7 +187,7 @@ export default function Home() {
               </CardTitle>
               {/* <CardDescription>Card Description</CardDescription> */}
             </CardHeader>
-            <CardContent className="h-4/5">
+            <CardContent className="h-4/5 text-lg">
               Our partnerships include prestigious institutions nationally and
               internationally, such as the National Institute of Agricultural,
               Food, and Environmental Research in France, the Autonomous
@@ -215,7 +215,7 @@ export default function Home() {
             <h2 className="max-w-3xl pb-6 text-4xl font-bold md:text-6xl">
               Impact and Philosophy
             </h2>
-            <p className="text-justify leading-relaxed">
+            <p className="text-justify text-lg leading-relaxed">
               We recognize the profound impact an animal can have on a
               person&apos;s life, and we are proud to offer a second chance to
               those animals once thought lost, preserving their genetic legacy.

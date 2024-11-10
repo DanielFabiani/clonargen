@@ -10,15 +10,15 @@ export function HeroEffect() {
     offset: ["start start", "end start"],
   });
 
-  const pathLengthFirst = useTransform(scrollYProgress, [0, 0.3], [0.2, 1]);
-  const pathLengthSecond = useTransform(scrollYProgress, [0, 0.3], [0.15, 1]);
-  const pathLengthThird = useTransform(scrollYProgress, [0, 0.3], [0.1, 1]);
-  const pathLengthFourth = useTransform(scrollYProgress, [0, 0.3], [0.05, 1]);
-  const pathLengthFifth = useTransform(scrollYProgress, [0, 0.3], [0, 1]);
+  const pathLengthFirst = useTransform(scrollYProgress, [0, 0.2], [0.2, 1]);
+  const pathLengthSecond = useTransform(scrollYProgress, [0, 0.2], [0.15, 1]);
+  const pathLengthThird = useTransform(scrollYProgress, [0, 0.2], [0.1, 1]);
+  const pathLengthFourth = useTransform(scrollYProgress, [0, 0.2], [0.05, 1]);
+  const pathLengthFifth = useTransform(scrollYProgress, [0, 0.2], [0, 1]);
 
   return (
     <div
-      className="relative h-[80vh] w-full overflow-clip bg-transparent md:h-[150vh]"
+      className="relative h-[80vh] w-full overflow-clip bg-transparent md:h-[105dvh]"
       ref={ref}
     >
       <GoogleGeminiEffect

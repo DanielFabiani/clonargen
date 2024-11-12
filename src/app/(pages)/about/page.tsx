@@ -1,4 +1,3 @@
-import { BackgroundGradient } from "@/components/ui/background-gradient";
 import { Button } from "@/components/ui/button";
 import {
   Card,
@@ -55,7 +54,7 @@ export default function AboutPage() {
       </section>
 
       {/* mission and vision */}
-      <section className="flex flex-col gap-20 py-16 md:py-24">
+      <section className="flex flex-col gap-20 py-16 md:gap-32 md:py-24">
         <div className="flex flex-col gap-8 md:flex-row">
           <div className="flex flex-col gap-4 md:w-1/3">
             <span className="text-3xl font-bold text-primary md:text-7xl">
@@ -70,13 +69,23 @@ export default function AboutPage() {
               scale.
             </p>
           </div>
-          <div className="py-6 md:w-2/3 md:py-0">
+          <div className="hidden py-6 md:flex md:w-2/3 md:py-0">
             <Image
-              src="/home-about-1.jpg"
-              alt="hero-about"
+              src="/about/mision.webp"
+              alt="Our mission"
               width={700}
               height={350}
               className="aspect-video h-full w-full rounded-xl object-cover"
+            />
+          </div>
+          {/* mobile */}
+          <div className="py-6 md:hidden">
+            <Image
+              src="/about/mission-mobile.webp"
+              alt="2O-Years-of-Cloning"
+              width={1080}
+              height={1350}
+              className="aspect-auto h-full w-full rounded-xl object-cover"
             />
           </div>
         </div>
@@ -93,13 +102,23 @@ export default function AboutPage() {
               worldwide.
             </p>
           </div>
-          <div className="py-6 md:w-2/3 md:py-0">
+          <div className="hidden py-6 md:flex md:w-2/3 md:py-0">
             <Image
-              src="/home-about-1.jpg"
-              alt="hero-about"
+              src="/about/vision.webp"
+              alt="Our vision"
               width={700}
               height={350}
               className="aspect-video h-full w-full rounded-xl object-cover"
+            />
+          </div>
+          {/* mobile */}
+          <div className="py-6 md:hidden">
+            <Image
+              src="/about/vision-mobile.webp"
+              alt="2O-Years-of-Cloning"
+              width={1080}
+              height={1350}
+              className="aspect-auto h-full w-full rounded-xl object-cover"
             />
           </div>
         </div>
@@ -123,25 +142,25 @@ export default function AboutPage() {
           </p>
         </div>
         <div className="flex flex-col gap-20 py-6 md:py-12">
-          <div className="mx-auto h-[500px] w-full max-w-6xl rounded-xl">
+          <div className="mx-auto w-full max-w-3xl rounded-xl md:h-[400px]">
             <Image
-              src="/home-about-1.jpg"
-              alt="hero-about"
+              src="/about/ciruelo.webp"
+              alt="experience"
               width={700}
               height={500}
-              className="aspect-square h-full w-full rounded-xl object-cover object-center"
+              className="h-full w-full rounded-xl object-cover object-center md:aspect-video"
             />
             <span className="text-base font-light">
               Ciruelo, Palermo Grand Champion Bull of the Brangus Colorado.
             </span>
           </div>
-          <div className="mx-auto h-[500px] w-full max-w-6xl rounded-xl">
+          <div className="mx-auto w-full max-w-3xl rounded-xl md:h-[400px]">
             <Image
-              src="/home-about-1.jpg"
+              src="/about/hannah.webp"
               alt="hero-about"
               width={700}
               height={500}
-              className="aspect-square h-full w-full rounded-xl object-cover object-center"
+              className="h-full w-full rounded-xl object-cover object-center md:aspect-square"
             />
             <span className="text-base font-light">
               Ciruelo, Palermo Grand Champion Bull of the Brangus Colorado.

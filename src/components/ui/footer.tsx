@@ -29,9 +29,9 @@ export const Footer = () => {
         </Link>
 
         <div className="flex flex-col gap-2 md:flex-row md:gap-4">
-          <Button variant={"link"} asChild>
+          <Button variant={"link"} asChild className="text-lg">
             <Link href="mailto:info@clonargen.com" target="_blank">
-              <IconMail size={18} className="mr-2" /> info@clonargen.com
+              <IconMail size={20} className="mr-2" /> info@clonargen.com
             </Link>
           </Button>
           <div className="flex justify-between gap-2 py-3 md:justify-end md:py-0">

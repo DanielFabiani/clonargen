@@ -37,13 +37,24 @@ export default function Home() {
             horse clone.
           </p>
         </div>
-        <div className="py-6 md:py-0">
+        {/* desktop */}
+        <div className="hidden py-6 md:flex md:py-0">
           <Image
-            src="/home-about-1.jpg"
-            alt="hero-about"
+            src="home/2O-Years-of-Cloning.webp"
+            alt="2O-Years-of-Cloning"
             width={800}
             height={400}
             className="aspect-video h-full w-full rounded-xl object-cover"
+          />
+        </div>
+        {/* mobile */}
+        <div className="py-6 md:hidden">
+          <Image
+            src="home/2O-Years-of-Cloning-mobile.webp"
+            alt="2O-Years-of-Cloning"
+            width={1080}
+            height={1350}
+            className="aspect-auto h-full w-full rounded-xl object-cover"
           />
         </div>
       </section>
@@ -71,13 +82,23 @@ export default function Home() {
             explore new frontiers in animal genetics.
           </p>
         </div>
-        <div className="py-6 md:py-0">
+        <div className="hidden py-6 md:flex md:py-0">
           <Image
-            src="/home-about-1.jpg"
-            alt="hero-about"
+            src="/home/Preserving-Equine-Genetic.webp"
+            alt="Preserving-Equine Genetic"
             width={800}
             height={400}
             className="aspect-video h-full w-full rounded-xl object-cover"
+          />
+        </div>
+        {/* mobile */}
+        <div className="py-6 md:hidden">
+          <Image
+            src="home/Preserving-Equine-Genetic-mobile.webp"
+            alt="2O-Years-of-Cloning"
+            width={1080}
+            height={1350}
+            className="aspect-auto h-full w-full rounded-xl object-cover"
           />
         </div>
       </section>
@@ -226,13 +247,23 @@ export default function Home() {
               transcend generations.
             </p>
           </div>
-          <div>
+          <div className="hidden py-6 md:flex md:py-0">
             <Image
-              src="/cloning-bento.jpg"
-              alt="hero-about"
+              src="/home/Impact-and-Philosophy.webp"
+              alt="Impact and Philosophy"
               width={800}
               height={400}
               className="aspect-video h-full w-full rounded-xl object-cover"
+            />
+          </div>
+          {/* mobile */}
+          <div className="py-6 md:hidden">
+            <Image
+              src="/home/Impact-and-Philosophy-mobile.webp"
+              alt="2O-Years-of-Cloning"
+              width={1080}
+              height={1350}
+              className="aspect-auto h-full w-full rounded-xl object-cover"
             />
           </div>
         </div>

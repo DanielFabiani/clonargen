@@ -18,7 +18,7 @@ export default function AboutPage() {
     <main className="md:mb-20">
       {/* about hero */}
       <section className="py-16 md:py-24">
-        <div className="dark:bg-dot-white/[0.3] bg-dot-black/[0.2] relative flex h-[70svh] w-full flex-col items-center justify-between md:h-[30rem] md:flex-row">
+        <div className="relative flex h-[70svh] w-full flex-col items-center justify-between bg-dot-black/[0.2] dark:bg-dot-white/[0.3] md:h-[30rem] md:flex-row">
           {/* Radial gradient for the container to give a faded look */}
           <div className="pointer-events-none absolute inset-0 flex items-center justify-center bg-white [mask-image:radial-gradient(ellipse_at_center,transparent_20%,black)] dark:bg-background"></div>
 
@@ -328,7 +328,7 @@ export default function AboutPage() {
             Partnerships and Academic Collaborations
           </h2>
 
-          <div className="mx-auto flex w-full max-w-6xl items-start justify-center gap-20">
+          <div className="mx-auto flex w-full max-w-6xl flex-col items-start justify-center gap-20 md:flex-row">
             <ul className="max-w-md space-y-3 text-left">
               <p className="pt-6 text-xl font-semibold text-accent">
                 Partnerships with national academic institutions:

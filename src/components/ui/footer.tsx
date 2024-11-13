@@ -36,12 +36,18 @@ export const Footer = () => {
           </Button>
           <div className="flex justify-between gap-2 py-3 md:justify-end md:py-0">
             <Button variant={"outline"} asChild size={"icon"}>
-              <Link href={"https://www.instagram.com/"} target="_blank">
+              <Link
+                href={"https://www.instagram.com/clonargen/"}
+                target="_blank"
+              >
                 <IconBrandInstagram size={18} />
               </Link>
             </Button>
             <Button variant={"outline"} asChild size={"icon"}>
-              <Link href={"https://www.instagram.com/"} target="_blank">
+              <Link
+                href={"https://www.facebook.com/Clonargenbiotech"}
+                target="_blank"
+              >
                 <IconBrandFacebook size={18} />
               </Link>
             </Button>

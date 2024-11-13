@@ -22,18 +22,18 @@ export default function AboutPage() {
           <div className="pointer-events-none absolute inset-0 flex items-center justify-center bg-white [mask-image:radial-gradient(ellipse_at_center,transparent_20%,black)] dark:bg-background"></div>
 
           <div className="relative z-20 flex h-full max-w-2xl flex-col items-start justify-center gap-4 md:py-0">
-            <p className="bg-gradient-to-b from-neutral-200 to-neutral-500 bg-clip-text pb-8 text-4xl font-bold text-transparent sm:text-7xl">
+            <h2 className="bg-gradient-to-b from-neutral-200 to-neutral-500 bg-clip-text pb-8 text-4xl font-bold text-transparent sm:text-7xl">
               Who We Are
-            </p>
-            <p className="max-w-lg text-justify text-sm md:text-base">
+            </h2>
+            <h1 className="max-w-lg text-justify text-sm md:text-base">
               We are a team of professionals pioneering the field of equine
               cloning, dedicated to preserving and enhancing the legacy of
               horses with exceptional genetic characteristics.
-            </p>
-            <p className="max-w-lg text-justify text-sm md:text-base">
+            </h1>
+            <h3 className="max-w-lg text-justify text-sm md:text-base">
               We are the time machine that brings the best of the past into the
               future.
-            </p>
+            </h3>
             {/* boton */}
             <Button
               asChild

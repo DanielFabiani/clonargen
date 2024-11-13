@@ -13,7 +13,6 @@ import {
 } from "../ui/drawer";
 import { Button } from "../ui/button";
 import { useState } from "react";
-import { useIsMobile } from "@/hooks/use-mobile";
 import Hamburger from "hamburger-react";
 import Link from "next/link";
 import Image from "next/image";
@@ -43,18 +42,14 @@ export const MobileNavbar = () => {
   return (
     <nav className="sticky top-0 z-50 w-full border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="mx-auto flex w-full max-w-screen-2xl items-center justify-between px-6 py-6 text-sm md:px-12">
-        <Link
-          href={"/"}
-          className="flex items-center gap-2 font-semibold uppercase"
-        >
+        <Link href={"/"} className="flex items-center justify-center">
           <Image
-            src={"/logo/logoipsum.svg"}
-            className="h-8 w-8 rounded"
-            alt="logo"
-            width={100}
-            height={100}
+            src={"/logo/clg-logo-completo.png"}
+            className="aspect-auto h-auto w-40 object-contain object-center"
+            alt="clg-logo-completo"
+            width={785}
+            height={318}
           />
-          clonargen <br /> biotech
         </Link>
 
         <Drawer open={open} onOpenChange={setOpen}>

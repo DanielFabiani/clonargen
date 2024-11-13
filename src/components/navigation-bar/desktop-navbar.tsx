@@ -35,18 +35,14 @@ export const DesktopNavbar = () => {
   return (
     <header className="sticky top-0 z-50 w-full border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <NavigationMenu className="mx-auto flex w-full max-w-screen-2xl items-center justify-between px-20 pb-3 pt-9 text-sm">
-        <Link
-          href={"/"}
-          className="flex items-center gap-2 font-semibold uppercase"
-        >
+        <Link href={"/"} className="flex items-center justify-center">
           <Image
-            src={"/logo/logoipsum.svg"}
-            className="h-8 w-8 rounded"
-            alt="logo"
-            width={100}
-            height={100}
+            src={"/logo/clg-logo-completo.png"}
+            className="aspect-auto h-auto w-52 object-contain object-center"
+            alt="clg-logo-completo"
+            width={785}
+            height={318}
           />
-          clonargen <br /> biotech
         </Link>
 
         <NavigationMenuList>

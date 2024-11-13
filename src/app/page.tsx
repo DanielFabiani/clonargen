@@ -268,6 +268,10 @@ export default function Home() {
           </div>
         </div>
       </section>
+      {/* Contact, lo mismo que en la pagina */}
+      <section className="flex flex-col gap-8 py-16 md:py-24" id="contact">
+        Contacto
+      </section>
     </main>
   );
 }

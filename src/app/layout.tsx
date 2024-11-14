@@ -5,6 +5,7 @@ import { cn } from "../lib/utils";
 import { ThemeProvider } from "@/components/theme-provider";
 import { MainNavbar } from "@/components/navigation-bar/main-navbar";
 import { Footer } from "@/components/ui/footer";
+import { Toaster } from "@/components/ui/toaster";
 
 const fontSans = FontSans({ subsets: ["latin"], variable: "--font-sans" });
 
@@ -36,6 +37,7 @@ export default function RootLayout({
             {children}
           </main>
           <Footer />
+          <Toaster />
         </ThemeProvider>
       </body>
     </html>

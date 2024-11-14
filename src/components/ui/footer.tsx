@@ -15,17 +15,17 @@ export const Footer = () => {
       <div className="flex w-full flex-col-reverse items-center justify-between text-sm md:flex-row">
         <Link
           href={"/"}
-          className="flex flex-col items-center gap-2 py-2 text-sm font-semibold md:flex-row md:py-0"
+          className="flex flex-col items-center gap-2 py-2 text-sm font-semibold md:flex-row md:justify-center md:py-0"
         >
-          {/* <Image
-            src={"/logo/logoipsum.svg"}
-            className="h-8 w-8 rounded"
+          <Image
+            src={"/logo/clg-logo-gris.png"}
+            className="h-7 w-7 object-cover object-center"
             alt="logo"
-            width={100}
-            height={100}
-          /> */}
-          © Clonargen Biotech.
-          <span className="text-xs font-light">All rights reserved.</span>
+            width={50}
+            height={50}
+          />
+          Clonargen Biotech.
+          <span className="pl-1 text-xs font-light">All rights reserved.</span>
         </Link>
 
         <div className="flex flex-col gap-2 md:flex-row md:gap-4">

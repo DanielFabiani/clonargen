@@ -1,7 +1,148 @@
+"use client";
+
+import { Button } from "@/components/ui/button";
+import { useToast } from "@/hooks/use-toast";
+import { ExternalLinkIcon } from "@radix-ui/react-icons";
+import {
+  IconBrandFacebook,
+  IconBrandInstagram,
+  IconBrandLinkedin,
+  IconCopy,
+  IconMail,
+} from "@tabler/icons-react";
+import Image from "next/image";
+import Link from "next/link";
+
 export default function ContactPage() {
+  const { toast } = useToast();
+  const handleCopy = () => {
+    navigator.clipboard
+      .writeText("+54 9 2266 66-1306")
+      .then(() => {
+        toast({
+          variant: "default",
+          description: "Copied to clipboard",
+        });
+      })
+      .catch((error) => {
+        console.error("Error al copiar el número: ", error);
+      });
+  };
+
   return (
-    <div>
-      <h1>En construcción</h1>
-    </div>
+    <section className="md:mb-20">
+      <section className="py-16 md:pb-24">
+        <div className="flex w-full items-center justify-center">
+          <div className="flex h-full max-w-4xl items-center justify-center py-0">
+            <p className="bg-gradient-to-b from-neutral-200 to-neutral-500 bg-clip-text pb-4 text-5xl font-bold text-transparent sm:text-7xl lg:pb-8">
+              Ready to contact us?
+            </p>
+          </div>
+        </div>
+
+        <div className="flex w-full flex-col justify-center gap-6 py-16">
+          <div className="flex h-full w-full flex-col items-start justify-between gap-6 md:flex-row-reverse">
+            <Image
+              src={`/contact.webp`}
+              alt="cloning"
+              height="1920"
+              width="1080"
+              className="h-auto w-[800px] rounded-xl object-cover shadow-md"
+            />
+
+            <div className="flex w-full flex-col gap-6 md:w-fit">
+              <h2 className="text-center text-4xl font-bold md:text-left md:text-5xl">
+                Write us at
+              </h2>
+              <Button variant={"link"} asChild className="w-fit p-0 text-lg">
+                <Link href="mailto:info@clonargen.com" target="_blank">
+                  <IconMail size={20} className="mr-2" /> info@clonargen.com
+                </Link>
+              </Button>
+
+              <div className="flex flex-col gap-6">
+                <div className="flex w-fit flex-col gap-1">
+                  <span className="text-xl font-bold">Phone</span>
+                  <span
+                    onClick={handleCopy}
+                    className="flex cursor-pointer items-center"
+                  >
+                    +54 9 2266 66-1306 <IconCopy className="ml-2 h-4 w-4" />
+                  </span>
+                </div>
+                <div className="flex flex-col gap-1">
+                  <span className="text-xl font-bold">Follow us on</span>
+                  <div className="flex justify-around gap-6 py-4 md:justify-start">
+                    <Button variant={"outline"} asChild size={"icon"}>
+                      <Link
+                        href={"https://www.instagram.com/clonargen/"}
+                        target="_blank"
+                      >
+                        <IconBrandInstagram size={20} />
+                      </Link>
+                    </Button>
+                    <Button variant={"outline"} asChild size={"icon"}>
+                      <Link
+                        href={"https://www.facebook.com/Clonargenbiotech"}
+                        target="_blank"
+                      >
+                        <IconBrandFacebook size={18} />
+                      </Link>
+                    </Button>
+                    <Button variant={"outline"} asChild size={"icon"}>
+                      <Link href={"https://www.instagram.com/"} target="_blank">
+                        <IconBrandLinkedin size={18} />
+                      </Link>
+                    </Button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div className="flex w-full flex-col justify-center gap-6 py-16">
+          <div className="flex h-full w-full flex-col items-start justify-between gap-6 md:flex-row">
+            <Image
+              src={`/maps-clonargen.webp`}
+              alt="cloning"
+              height="1920"
+              width="1080"
+              className="h-auto w-[800px] rounded-xl object-cover shadow-md"
+            />
+
+            <div className="flex w-full flex-col gap-6 md:w-fit">
+              <h2 className="text-center text-4xl font-bold md:text-left md:text-5xl">
+                Location
+              </h2>
+              <p className="max-w-2xl text-left text-lg font-semibold md:text-xl">
+                We are here to help you with your equine cloning needs.
+              </p>
+
+              <div className="flex flex-col gap-10 md:gap-6">
+                <div className="flex flex-col gap-2">
+                  <span className="text-xl font-bold">Address</span>
+                  <span>RP34 Luján, Buenos Aires, Argentina.</span>
+                  <Button
+                    asChild
+                    variant={"link"}
+                    className="w-fit p-0 text-base"
+                  >
+                    <Link
+                      href={
+                        "https://www.google.com.ar/maps/place/Clonargen+Biotech/@-34.5658242,-59.048096,13z/data=!4m6!3m5!1s0x95bc87d848ffafed:0x8cdfb51800a24d58!8m2!3d-34.5559838!4d-59.0300529!16s%2Fg%2F11sw6g8k00?entry=ttu&g_ep=EgoyMDI0MTExMi4wIKXMDSoASAFQAw%3D%3D"
+                      }
+                      target="_blank"
+                    >
+                      Open in maps <ExternalLinkIcon className="ml-2 h-4 w-4" />
+                    </Link>
+                  </Button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </section>
   );
 }

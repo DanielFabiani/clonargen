@@ -194,7 +194,7 @@ export default function Home() {
               innovative projects in reproductive biotechnology.
             </CardContent>
             <CardFooter>
-              <Button asChild variant={"secondary"} className="w-full">
+              <Button asChild variant={"default"} className="w-full">
                 <Link href="/contact" className="capitalize">
                   contact us
                 </Link>
@@ -269,9 +269,9 @@ export default function Home() {
         </div>
       </section>
       {/* Contact, lo mismo que en la pagina */}
-      <section className="flex flex-col gap-8 py-16 md:py-24" id="contact">
+      {/* <section className="flex flex-col gap-8 py-16 md:py-24" id="contact">
         Contacto
-      </section>
+      </section> */}
     </main>
   );
 }

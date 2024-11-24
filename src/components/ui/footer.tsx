@@ -10,8 +10,10 @@ import {
   IconMail,
 } from "@tabler/icons-react";
 import { Separator } from "./separator";
+import { useTranslations } from "next-intl";
 
 export const Footer = () => {
+  const t = useTranslations("footer");
   return (
     <footer className="mx-auto w-full max-w-screen-2xl px-20 py-10">
       <div className="flex w-full flex-col-reverse items-center justify-between text-sm md:flex-row">
@@ -27,7 +29,7 @@ export const Footer = () => {
             height={50}
           />
           Clonargen Biotech.
-          <span className="pl-1 text-xs font-light">All rights reserved.</span>
+          <span className="pl-1 text-xs font-light">{t("rights")}</span>
         </Link>
 
         <div className="flex flex-col gap-2 md:flex-row md:gap-4">
@@ -75,7 +77,7 @@ export const Footer = () => {
           rel="noopener noreferrer"
           className="text-center text-xs text-foreground/50 hover:text-foreground"
         >
-          Created by Daniel Fabiani, 2024
+          {t("created-by")}
         </Link>
       </div>
     </footer>

@@ -10,6 +10,10 @@
     "our-services": "Servicios",
     "contact": "Contáctenos"
   },
+  "footer": {
+    "rights": "Todos los derechos reservados.",
+    "created-by": "Creado por Daniel Fabiani, 2024"
+  },
   "HomePage": {
     "hero-h1-title": "Liderando el futuro de la clonación equina",
     "hero-description": "Somos un equipo de profesionales, pioneros en el camino de la clonación para preservar y mejorar el legado de caballos con características genéticas excepcionales.",
@@ -22,7 +26,21 @@
     "preserving-equine-genetic-description": "En Clonargen Biotech, estamos comprometidos en avanzar el desarrollo y aplicación de biotecnologías reproductivas, en particular en la clonación equina y la investigación de células embrionarias. Nuestro objetivo es preservar y mejorar el legado genético de caballos con características excepcionales proporcionando soluciones innovadoras y colaborando en proyectos de investigación avanzados en todo el mundo. Nuestra misión es transformar la reproducción animal, asegurando que la excelencia genética de los caballos más valiosos dura. Nos comprometemos a ser la primera centro de clonación equina en Argentina y en colaborar con organizaciones de todo el mundo para explorar nuevos fronteras en la genética animal.",
     "services-title": "nuestros servicios",
     "services-description": "En Clonargen Biotech, ofrecemos un amplio rango de servicios de biotecnología reproductiva enfocados en la preservación y la replicación de la excelencia genética. Nuestros servicios incluyen clonación, preservación genética, atención neonatal y la distribución global de material genético. Estamos comprometidos en apoyar el desarrollo de cada caballo y asegurar el futuro de la genética de alto rendimiento equino.",
-    "contact-button-title": "contáctenos"
+    "contact-button-title": "contáctenos",
+    "about-button-title": "Nosotros",
+    "services-button-title": "nuestros servicios",
+    "quote": "Para Clonargen Biotech, cada caballo es una historia para escuchar, pero fundamentalmente una nueva por contar.",
+    "quote-sub": "de pasión en el proceso.",
+    "partnerships": "Convenios",
+    "partnerships-description": "Somos la máquina del tiempo que pone en el futuro lo mejor del pasado.",
+    "card-title-1": "Contribuciones científicas",
+    "card-content-1": "En Clonargen hemos logrado importantes hitos en biotecnología, alcanzando avances pioneros en la clonación de diversas especies, incluidos los caballos de alto rendimiento. Con más de 50 publicaciones científicas reconocidas internacionalmente, nuestro equipo ha recibido un amplio reconocimiento mundial, posicionándonos como líderes en el mundo académico y científico.",
+    "card-title-2": "Colaboraciones académicas globales",
+    "card-content-2": "Como centro de formación de estudiantes de grado y postgrado, Clonargen fomenta el intercambio de conocimientos y la creación de nuevas vías de investigación a través de alianzas estratégicas con universidades y centros de investigación de todo el mundo. Estos acuerdos académicos incluyen 11 convenios de colaboración y 5 convenios de investigación, permitiendo una retroalimentación constante y el desarrollo de proyectos innovadores en biotecnología reproductiva.",
+    "card-title-3": "Instituciones académicas asociadas",
+    "card-content-3": "Nuestras alianzas incluyen prestigiosas instituciones nacionales e internacionales, como el Instituto Nacional de Investigación Agronómica, Alimentaria y Medioambiental en Francia, la Universidad Autónoma de Barcelona en España y la Universidad de Florida en Estados Unidos, entre otras. En Argentina, trabajamos con múltiples universidades nacionales, incluyendo La Plata, Río Cuarto y Buenos Aires, consolidando nuestro compromiso con la excelencia académica y el avance en biotecnología equina.",
+    "philosophy": "Impacto y filosofía",
+    "philosophy-description": "Reconocemos el profundo impacto que un animal puede tener en la vida de una persona, y estamos orgullosos de ofrecer una segunda oportunidad a aquellos animales que una vez se creyeron perdidos, preservando su legado genético. Con una visión inquebrantable y un compromiso inquebrantable con la biotecnología reproductiva, hemos revolucionado la clonación equina, lo que nos permite traer lo mejor del pasado al futuro y contribuir al desarrollo de animales de élite que inspiran y trascienden generaciones."
   },
   "ServicesHomeSection": {
     "genetic-bank-title": "Banco genético",
@@ -30,6 +48,14 @@
     "embryo-cryopreservation": "Criopreservación de embriones",
     "embryo-cryopreservation-description": "La conservación de embriones constituye una poderosa herramienta que permite independizar en tiempo y espacio su producción del lugar y momento de transferencia.",
     "stem-cell": "Generación de células madre:",
-    "stem-cell-description": "Desarrollamos y adaptamos protocolos que nos permiten obtener células madre de distintos orígenes para ser utilizadas en clonación o en terapias regenerativas."
+    "stem-cell-description": "Desarrollamos y adaptamos protocolos que nos permiten obtener células madre de distintos orígenes para ser utilizadas en clonación o en terapias regenerativas.",
+    "equine-cloning": "Clonación Equina",
+    "equine-cloning-description": "Creamos clones genéticamente idénticos, permitiendo la preservación de la excelencia en disciplinas equina. Trabajamos con todas las disciplinas de equina.",
+    "genetic-editing": "Edición genética",
+    "genetic-editing-description": "Nuestro equipo de profesionales cuenta con experiencia en la generación de animales modificados genéticamente por técnicas de transgénesis y edición génica.",
+    "neonatal-care": "Cuidado neonatal",
+    "neonatal-care-description": "Gestión de potros desde el nacimiento hasta el destete con una Unidad de Neonatología Equina especializada y amplios espacios verdes para un cuidado óptimo.",
+    "icsi": "ICSI (Inyección Intracitoplasmática de Espermatozoides)",
+    "icsi-description": "La ICSI constituye una poderosa herramienta para producir embriones a partir de donantes de ovocitos de alto valor y machos de probado desempeño."
   }
 }

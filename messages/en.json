@@ -10,6 +10,10 @@
     "our-services": "Our services",
     "contact": "Contact"
   },
+  "footer": {
+    "rights": "All rights reserved.",
+    "created-by": "Created by Daniel Fabiani, 2024"
+  },
   "HomePage": {
     "hero-h1-title": "Leading the Future of Equine Cloning",
     "hero-description": "We are a team of professionals pioneering the field of equine cloning, dedicated to preserving and enhancing the legacy of horses with exceptional genetic characteristics.",
@@ -22,7 +26,20 @@
     "preserving-equine-genetic-description": "At Clonargen Biotech, we are committed to advancing the development and application of reproductive biotechnologies, particularly in equine cloning and stem cell research. Our goal is to preserve and enhance the genetic legacy of horses with exceptional traits by providing innovative solutions and collaborating on cutting-edge research projects worldwide. Our mission is to transform animal breeding, ensuring that the genetic excellence of the finest horses endures. We take pride in being the first equine cloning center in Argentina and in partnering with organizations around the globe to explore new frontiers in animal genetics.",
     "services-title": "our services",
     "services-description": "At Clonargen Biotech, we offer a range of equine reproductive biotechnology services focused on preserving and replicating genetic excellence. Our services include cloning, genetic preservation, neonatal care, and the global distribution of genetic material. We are committed to supporting each horse's development and ensuring the future of high-performance equine genetics.",
-    "contact-button-title": "contact us"
+    "contact-button-title": "contact us",
+    "about-button-title": "about us",
+    "quote": "Every horse is a story worth listening to, but more importantly, a new story to be told.",
+    "quote-sub": "passion in the process.",
+    "partnerships": "Research and Academic Partnerships",
+    "partnerships-description": "We are the time machine that brings the best of the past into the future.",
+    "card-title-1": "Scientific Contributions",
+    "card-content-1": "Clonargen has achieved significant milestones in biotechnology, reaching pioneering advances in the cloning of diverse species, including high-performance horses. With more than 50 internationally recognized scientific publications, our team has received wide global recognition, positioning us as leaders in academia and science.",
+    "card-title-2": "Global Academic Collaborations",
+    "card-content-2": "As a training center for undergraduate and graduate students, Clonargen fosters the exchange of knowledge and the creation of new research channels through strategic alliances with universities and research centers around the world. These academic agreements include 11 collaboration agreements and 5 research agreements, allowing constant feedback and the development of innovative projects in reproductive biotechnology.",
+    "card-title-3": "Associated Academic Institutions",
+    "card-content-3": "Our partnerships include prestigious institutions nationally and internationally, such as the National Institute of Agricultural, Food, and Environmental Research in France, the Autonomous University of Barcelona in Spain, and the University of Florida in the United States, among others. In Argentina, we work with multiple national universities, including La Plata, Rio Cuarto and Buenos Aires, consolidating our commitment to academic excellence and advancement in equine biotechnology.",
+    "philosophy": "Impact and Philosophy",
+    "philosophy-description": "We recognize the profound impact an animal can have on a person’s life, and we are proud to offer a second chance to those animals once thought lost, preserving their genetic legacy. With an unwavering vision and an unwavering commitment to reproductive biotechnology, we have revolutionized equine cloning, allowing us to bring the best of the past into the future and contribute to the development of elite animals that inspire and transcend generations."
   },
   "ServicesHomeSection": {
     "genetic-bank-title": "Genetic Bank",
@@ -30,6 +47,14 @@
     "embryo-cryopreservation": "Embryo Cryopreservation",
     "embryo-cryopreservation-description": "Embryo preservation is a powerful tool that allows the decoupling of production timing and location from the transfer process.",
     "stem-cell": "Stem Cell Generation and Cryopreservation",
-    "stem-cell-description": "We develop and apply cutting-edge protocols to generate stem cells for use in cloning and regenerative therapies"
+    "stem-cell-description": "We develop and apply cutting-edge protocols to generate stem cells for use in cloning and regenerative therapies",
+    "equine-cloning": "Equine Cloning",
+    "equine-cloning-description": "We create genetically identical clones, allowing for the preservation of excellence across equine disciplines.We work with all equine disciplines.",
+    "genetic-editing": "Genetic Editing",
+    "genetic-editing-description": "We utilize advanced transgenesis and gene- editing techniques to improve animal genetics and develop solutions for human medicine.",
+    "neonatal-care": "Neonatal Care for Clones",
+    "neonatal-care-description": "Management of foals from birth through weaning with a dedicated Equine Neonatology Unit and expansive green spaces for optimal care.",
+    "icsi": "ICSI (Intracytoplasmic Sperm Injection)",
+    "icsi-description": "ICSI is a powerful tool for producing embryos from high-value donors. It offers numerous advantages, including the ability to produce embryos year-round and use sexed semen. For every 100 embryos produced through ICSI, we achieve a 75% pregnancy success rate."
   }
 }

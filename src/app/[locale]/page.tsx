@@ -128,47 +128,40 @@ export default function HomePage({
       <section className="mx-auto flex w-full flex-col gap-6 py-6 text-center md:pb-32 md:pt-12">
         <h3 className="mx-auto w-full max-w-2xl text-2xl font-semibold md:text-4xl">
           <IconQuotes className="h-16 w-16 text-accent" />
-          Every horse is a story worth listening to, but more importantly, a new
-          story to be told.
+          {t("quote")}
         </h3>
         <span className="text-8xl font-extrabold text-accent md:text-9xl">
           100%
         </span>
         <span className="-mt-8 text-base font-light md:text-xl">
-          passion in the process.
+          {t("quote-sub")}
         </span>
       </section>
       {/* Research and Academic Partnerships */}
       <section className="flex flex-col gap-8 py-16 md:py-24">
         <div className="flex w-full flex-col items-center justify-center gap-8">
           <h2 className="max-w-3xl text-center text-4xl font-bold md:text-6xl">
-            Research and Academic Partnerships{" "}
+            {t("partnerships")}
           </h2>
           <span className="max-w-2xl leading-relaxed">
-            We are the time machine that brings the best of the past into the
-            future.
+            {t("partnerships-description")}
           </span>
         </div>
         <div className="grid grid-cols-1 gap-6 py-6 md:grid-cols-3 md:py-12">
           <Card className="flex flex-col border border-foreground bg-transparent">
             <CardHeader className="h-1/5">
               <CardTitle className="text-lg font-bold text-accent md:text-2xl">
-                Clonargen’s Scientific Contributions
+                {t("card-title-1")}
               </CardTitle>
               {/* <CardDescription>Card Description</CardDescription> */}
             </CardHeader>
             <CardContent className="h-4/5 text-lg">
-              Clonargen has achieved significant milestones in biotechnology,
-              reaching pioneering advances in the cloning of diverse species,
-              including high-performance horses. With more than 50
-              internationally recognized scientific publications, our team has
-              received wide global recognition, positioning us as leaders in
-              academia and science.
+              {t("card-content-1")}
             </CardContent>
             <CardFooter>
               <Button asChild variant={"secondary"} className="w-full">
                 <Link href="/about" className="capitalize">
-                  about us
+                  {t("about-button-title")}
                 </Link>
               </Button>
             </CardFooter>
@@ -176,23 +169,17 @@ export default function HomePage({
           <Card className="flex flex-col justify-between border border-foreground bg-transparent">
             <CardHeader className="h-1/5">
               <CardTitle className="text-lg font-bold text-accent md:text-2xl">
-                Global Academic Collaborations
+                {t("card-title-2")}
               </CardTitle>
               {/* <CardDescription>Card Description</CardDescription> */}
             </CardHeader>
             <CardContent className="h-4/5 text-lg">
-              As a training center for undergraduate and graduate students,
-              Clonargen fosters the exchange of knowledge and the creation of
-              new research channels through strategic alliances with
-              universities and research centers around the world. These academic
-              agreements include 11 collaboration agreements and 5 research
-              agreements, allowing constant feedback and the development of
-              innovative projects in reproductive biotechnology.
+              {t("card-content-2")}
             </CardContent>
             <CardFooter>
               <Button asChild variant={"default"} className="w-full">
                 <Link href="/contact" className="capitalize">
-                  contact us
+                  {t("contact-button-title")}
                 </Link>
               </Button>
             </CardFooter>
@@ -200,24 +187,17 @@ export default function HomePage({
           <Card className="flex flex-col justify-between border border-foreground bg-transparent">
             <CardHeader className="h-1/5">
               <CardTitle className="text-lg font-bold text-accent md:text-2xl">
-                Associated Academic Institutions
+                {t("card-title-3")}
               </CardTitle>
               {/* <CardDescription>Card Description</CardDescription> */}
             </CardHeader>
             <CardContent className="h-4/5 text-lg">
-              Our partnerships include prestigious institutions nationally and
-              internationally, such as the National Institute of Agricultural,
-              Food, and Environmental Research in France, the Autonomous
-              University of Barcelona in Spain, and the University of Florida in
-              the United States, among others. In Argentina, we work with
-              multiple national universities, including La Plata, Rio Cuarto and
-              Buenos Aires, consolidating our commitment to academic excellence
-              and advancement in equine biotechnology.
+              {t("card-content-3")}
             </CardContent>
             <CardFooter>
               <Button asChild variant={"secondary"} className="w-full">
                 <Link href="/services" className="capitalize">
-                  our services
+                  {t("services-button-title")}
                 </Link>
               </Button>
             </CardFooter>
@@ -230,17 +210,10 @@ export default function HomePage({
         <div className="flex w-full flex-col items-center justify-between gap-8 md:flex-row">
           <div className="max-w-lg text-left">
             <h2 className="max-w-3xl pb-6 text-4xl font-bold md:text-6xl">
-              Impact and Philosophy
+              {t("philosophy")}
             </h2>
             <p className="text-justify text-lg leading-relaxed">
-              We recognize the profound impact an animal can have on a
-              person&apos;s life, and we are proud to offer a second chance to
-              those animals once thought lost, preserving their genetic legacy.
-              With an unwavering vision and an unwavering commitment to
-              reproductive biotechnology, we have revolutionized equine cloning,
-              allowing us to bring the best of the past into the future and
-              contribute to the development of elite animals that inspire and
-              transcend generations.
+              {t("philosophy-description")}
             </p>
           </div>
           <div className="hidden py-6 md:flex md:py-0">
@@ -248,8 +221,8 @@ export default function HomePage({
               src="/home/Impact-and-Philosophy.webp"
               alt="Impact and Philosophy"
               width={800}
-              height={400}
-              className="aspect-video h-full w-full rounded-xl object-cover"
+              height={500}
+              className="aspect-auto h-full w-full rounded-xl object-cover"
             />
           </div>
           {/* mobile */}

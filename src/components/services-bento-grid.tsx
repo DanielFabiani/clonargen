@@ -18,6 +18,7 @@ export function ServicesBentoGrid() {
     {
       title: t("genetic-bank-title"),
       description: t("genetic-bank-description"),
+      header: "/home/services/Genetic-Bank.webp",
       icon: <IconBuildingBank className="h-4 w-4 text-neutral-500" />,
     },
     {
@@ -33,30 +34,26 @@ export function ServicesBentoGrid() {
       icon: <IconCell className="h-4 w-4 text-neutral-500" />,
     },
     {
-      title: "Equine Cloning",
-      description:
-        "We create genetically identical clones, allowing for the preservation of excellence across equine disciplines.We work with all equine disciplines.",
+      title: t("equine-cloning"),
+      description: t("equine-cloning-description"),
       header: "/home/services/Equine-Cloning.webp",
       icon: <IconDna2 className="h-4 w-4 text-neutral-500" />,
     },
     {
-      title: "Genetic Editing",
-      description:
-        "We utilize advanced transgenesis and gene- editing techniques to improve animal genetics and develop solutions for human medicine.",
+      title: t("genetic-editing"),
+      description: t("genetic-editing-description"),
       header: "/home/services/Genetic-Editing.webp",
       icon: <IconDna className="h-4 w-4 text-neutral-500" />,
     },
     {
-      title: "Neonatal Care for Clones",
-      description:
-        "Management of foals from birth through weaning with a dedicated Equine Neonatology Unit and expansive green spaces for optimal care.",
+      title: t("neonatal-care"),
+      description: t("neonatal-care-description"),
       header: "/home/services/Neonatal-Care.webp",
       icon: <IconHorse className="h-4 w-4 text-neutral-500" />,
     },
     {
-      title: "ICSI (Intracytoplasmic Sperm Injection)",
-      description:
-        "ICSI is a powerful tool for producing embryos from high-value donors. It offers numerous advantages, including the ability to produce embryos year-round and use sexed semen. For every 100 embryos produced through ICSI, we achieve a 75% pregnancy success rate.",
+      title: t("icsi"),
+      description: t("icsi-description"),
       header: "/home/services/ICSI.webp",
       icon: <IconVaccine className="h-4 w-4 text-neutral-500" />,
     },

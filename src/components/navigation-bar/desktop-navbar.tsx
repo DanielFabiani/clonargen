@@ -2,7 +2,9 @@
 
 import { usePathname } from "next/navigation";
 import Image from "next/image";
-import Link from "next/link";
+
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/routing";
 
 import { cn } from "@/lib/utils";
 import { Button } from "../ui/button";
@@ -11,22 +13,25 @@ import {
   NavigationMenuItem,
   NavigationMenuLink,
   NavigationMenuList,
+  navigationMenuTriggerStyle,
 } from "../ui/navigation-menu";
-
-const links = [
-  { title: "home", href: "/" },
-  {
-    title: "about us",
-    href: "/about",
-  },
-  {
-    title: "our services",
-    href: "/services",
-  },
-  { title: "contact", href: "/contact" },
-];
+import { LanguageToggle } from "../ui/language-toggle";
 
 export const DesktopNavbar = () => {
+  const t = useTranslations("navBar");
+
+  const links = [
+    { title: t("home"), href: "/" },
+    {
+      title: t("about-us"),
+      href: "/about",
+    },
+    {
+      title: t("our-services"),
+      href: "/services",
+    },
+    { title: t("contact"), href: "/contact" },
+  ];
   const currentPath = usePathname();
   const isActive = (href: string) => currentPath === href;
 
@@ -48,23 +53,26 @@ export const DesktopNavbar = () => {
         <NavigationMenuList>
           {filteredLinks.map((link) => (
             <NavigationMenuItem key={link.title}>
-              <Link href={link.href} legacyBehavior passHref>
-                <NavigationMenuLink
-                  className={cn(
-                    "group inline-flex h-9 w-max list-none items-center justify-center rounded-md bg-background px-4 py-2 font-medium capitalize text-foreground/70 transition-colors hover:bg-transparent hover:text-accent-foreground focus:bg-accent/80 focus:text-accent-foreground focus:outline-none disabled:pointer-events-none disabled:opacity-50 data-[active]:bg-accent/80 data-[state=open]:bg-accent/80",
-                    isActive(link.href) ? "text-secondary-foreground" : "",
-                  )}
-                >
-                  {link.title}
-                </NavigationMenuLink>
-              </Link>
+              <NavigationMenuLink
+                asChild
+                className={cn(
+                  "group inline-flex h-9 w-max list-none items-center justify-center rounded-md bg-background px-4 py-2 font-medium capitalize text-foreground/70 transition-colors hover:bg-transparent hover:text-accent-foreground focus:bg-accent/80 focus:text-accent-foreground focus:outline-none disabled:pointer-events-none disabled:opacity-50 data-[active]:bg-accent/80 data-[state=open]:bg-accent/80",
+                  isActive(link.href) ? "text-secondary-foreground" : "",
+                )}
+              >
+                <Link href={link.href}>{link.title}</Link>
+              </NavigationMenuLink>
             </NavigationMenuItem>
           ))}
         </NavigationMenuList>
 
-        <Button>
-          <Link href="/contact">Contact us</Link>
-        </Button>
+        <div className="flex items-center gap-4">
+          <LanguageToggle />
+
+          <Button>
+            <Link href="/contact">{t("contact")}</Link>
+          </Button>
+        </div>
       </NavigationMenu>
     </header>
   );

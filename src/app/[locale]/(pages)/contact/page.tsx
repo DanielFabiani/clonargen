@@ -55,7 +55,11 @@ export default function ContactPage() {
                 Write us at
               </h2>
               <Button variant={"link"} asChild className="w-fit p-0 text-lg">
-                <Link href="mailto:info@clonargen.com" target="_blank">
+                <Link
+                  href="mailto:info@clonargen.com"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
                   <IconMail size={20} className="mr-2" /> info@clonargen.com
                 </Link>
               </Button>
@@ -77,6 +81,7 @@ export default function ContactPage() {
                       <Link
                         href={"https://www.instagram.com/clonargen/"}
                         target="_blank"
+                        rel="noopener noreferrer"
                       >
                         <IconBrandInstagram size={20} />
                       </Link>
@@ -85,12 +90,17 @@ export default function ContactPage() {
                       <Link
                         href={"https://www.facebook.com/Clonargenbiotech"}
                         target="_blank"
+                        rel="noopener noreferrer"
                       >
                         <IconBrandFacebook size={18} />
                       </Link>
                     </Button>
                     <Button variant={"outline"} asChild size={"icon"}>
-                      <Link href={"https://www.instagram.com/"} target="_blank">
+                      <Link
+                        href={"https://www.instagram.com/"}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                      >
                         <IconBrandLinkedin size={18} />
                       </Link>
                     </Button>
@@ -133,6 +143,7 @@ export default function ContactPage() {
                         "https://www.google.com.ar/maps/place/Clonargen+Biotech/@-34.5658242,-59.048096,13z/data=!4m6!3m5!1s0x95bc87d848ffafed:0x8cdfb51800a24d58!8m2!3d-34.5559838!4d-59.0300529!16s%2Fg%2F11sw6g8k00?entry=ttu&g_ep=EgoyMDI0MTExMi4wIKXMDSoASAFQAw%3D%3D"
                       }
                       target="_blank"
+                      rel="noopener noreferrer"
                     >
                       Open in maps <ExternalLinkIcon className="ml-2 h-4 w-4" />
                     </Link>

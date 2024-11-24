@@ -1,3 +1,5 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
 import { Button } from "./button";
@@ -39,6 +41,7 @@ export const Footer = () => {
               <Link
                 href={"https://www.instagram.com/clonargen/"}
                 target="_blank"
+                rel="noopener noreferrer"
               >
                 <IconBrandInstagram size={18} />
               </Link>
@@ -47,12 +50,17 @@ export const Footer = () => {
               <Link
                 href={"https://www.facebook.com/Clonargenbiotech"}
                 target="_blank"
+                rel="noopener noreferrer"
               >
                 <IconBrandFacebook size={18} />
               </Link>
             </Button>
             <Button variant={"outline"} asChild size={"icon"}>
-              <Link href={"https://www.instagram.com/"} target="_blank">
+              <Link
+                href={"https://www.instagram.com/"}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <IconBrandLinkedin size={18} />
               </Link>
             </Button>
@@ -64,6 +72,7 @@ export const Footer = () => {
         <Link
           href={"https://danielfabiani.vercel.app/"}
           target="_blank"
+          rel="noopener noreferrer"
           className="text-center text-xs text-foreground/50 hover:text-foreground"
         >
           Created by Daniel Fabiani, 2024

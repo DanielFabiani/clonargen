@@ -1,0 +1,35 @@
+{
+  "Metadata": {
+    "title": "Clonargen Biotech - Cloning Equine",
+    "description": "Explore cloning solutions for equine excellence."
+  },
+  "navBar": {
+    "menu": "Menu",
+    "home": "Home",
+    "about-us": "About us",
+    "our-services": "Our services",
+    "contact": "Contact"
+  },
+  "HomePage": {
+    "hero-h1-title": "Leading the Future of Equine Cloning",
+    "hero-description": "We are a team of professionals pioneering the field of equine cloning, dedicated to preserving and enhancing the legacy of horses with exceptional genetic characteristics.",
+    "hero-button-title": "our Services",
+    "20-years-title": "20 year",
+    "20-years-subtitle": "of cloning experience",
+    "20-years-description": "In 2007, we successfully cloned Ciruelo, the 2006 Palermo Grand Champion Bull of the Brangus Colorado breed, marking a key milestone in our journey. This breakthrough led to the establishment of Clonargen Biotech in 2011, making us Argentina’s first equine cloning company. In 2013, we further cemented our leadership with the birth of Clone 01 of Hannah Montana, the first Polo Argentino horse clone.",
+    "preserving-equine-genetic-title": "Preserving Equine Genetic Excellence",
+    "preserving-equine-genetic-subtitle": "Innovation in Cloning and Reproductive Biotechnology",
+    "preserving-equine-genetic-description": "At Clonargen Biotech, we are committed to advancing the development and application of reproductive biotechnologies, particularly in equine cloning and stem cell research. Our goal is to preserve and enhance the genetic legacy of horses with exceptional traits by providing innovative solutions and collaborating on cutting-edge research projects worldwide. Our mission is to transform animal breeding, ensuring that the genetic excellence of the finest horses endures. We take pride in being the first equine cloning center in Argentina and in partnering with organizations around the globe to explore new frontiers in animal genetics.",
+    "services-title": "our services",
+    "services-description": "At Clonargen Biotech, we offer a range of equine reproductive biotechnology services focused on preserving and replicating genetic excellence. Our services include cloning, genetic preservation, neonatal care, and the global distribution of genetic material. We are committed to supporting each horse's development and ensuring the future of high-performance equine genetics.",
+    "contact-button-title": "contact us"
+  },
+  "ServicesHomeSection": {
+    "genetic-bank-title": "Genetic Bank",
+    "genetic-bank-description": "Biopsy Collection and Genetic Preservation. Storage of over 400 historically significant equine specimens.",
+    "embryo-cryopreservation": "Embryo Cryopreservation",
+    "embryo-cryopreservation-description": "Embryo preservation is a powerful tool that allows the decoupling of production timing and location from the transfer process.",
+    "stem-cell": "Stem Cell Generation and Cryopreservation",
+    "stem-cell-description": "We develop and apply cutting-edge protocols to generate stem cells for use in cloning and regenerative therapies"
+  }
+}

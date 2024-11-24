@@ -1,4 +1,10 @@
-import { Hero } from "@/components/hero";
+import Image from "next/image";
+import Link from "next/link";
+
+import { setRequestLocale } from "next-intl/server";
+import { useTranslations } from "next-intl";
+
+import { HeroEffect } from "@/components/heroEffect";
 import { ServicesBentoGrid } from "@/components/services-bento-grid";
 import { Button } from "@/components/ui/button";
 import {
@@ -10,31 +16,33 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { IconQuotes } from "@tabler/icons-react";
-import Image from "next/image";
-import Link from "next/link";
 
-export default function Home() {
+export default function HomePage({
+  params: { locale },
+}: {
+  params: { locale: string };
+}) {
+  // Enable static rendering, debe ir en cada page
+  setRequestLocale(locale);
+
+  const t = useTranslations("HomePage");
   return (
     <main className="pt-8 md:mb-20">
-      <Hero />
+      <HeroEffect />
 
       {/* About */}
-      <section className="mt-24 flex flex-col gap-8 py-16 md:flex-row md:py-24">
+      <section className="flex flex-col gap-8 py-16 md:flex-row md:py-24">
         <div className="max-w-lg space-y-8">
-          <p className="flex flex-col text-left text-xl font-semibold leading-6 md:text-4xl">
-            <span className="text-3xl font-bold text-primary md:text-7xl">
-              20 YEARS
+          <div className="flex flex-col text-center md:text-left">
+            <span className="text-5xl font-bold uppercase text-primary md:text-7xl">
+              {t("20-years-title")}
             </span>{" "}
-            of Cloning Experience
-          </p>
+            <span className="text-2xl font-semibold leading-6">
+              {t("20-years-subtitle")}
+            </span>
+          </div>
           <p className="text-justify text-sm md:text-base">
-            In 2007, we successfully cloned Ciruelo, the 2006 Palermo Grand
-            Champion Bull of the Brangus Colorado breed, marking a key milestone
-            in our journey. This breakthrough led to the establishment of
-            Clonargen Biotech in 2011, making us Argentina’s first equine
-            cloning company. In 2013, we further cemented our leadership with
-            the birth of Clone 01 of Hannah Montana, the first Polo Argentino
-            horse clone.
+            {t("20-years-description")}
           </p>
         </div>
         {/* desktop */}
@@ -60,26 +68,17 @@ export default function Home() {
       </section>
 
       <section className="flex flex-col gap-8 py-16 md:flex-row-reverse md:py-24">
-        <div className="max-w-lg space-y-8 text-left">
+        <div className="max-w-lg space-y-8 text-center md:text-left">
           <div className="flex flex-col space-y-2">
-            <span className="text-3xl font-bold text-primary md:text-4xl">
-              Preserving Equine Genetic Excellence
+            <span className="text-4xl font-bold text-primary md:text-4xl">
+              {t("preserving-equine-genetic-title")}
             </span>{" "}
-            <span className="text-xl font-semibold md:text-2xl">
-              Innovation in Cloning and Reproductive Biotechnology
+            <span className="text-2xl font-semibold md:text-2xl">
+              {t("preserving-equine-genetic-subtitle")}
             </span>
           </div>
           <p className="text-justify text-sm md:text-base">
-            At Clonargen Biotech, we are committed to advancing the development
-            and application of reproductive biotechnologies, particularly in
-            equine cloning and stem cell research. Our goal is to preserve and
-            enhance the genetic legacy of horses with exceptional traits by
-            providing innovative solutions and collaborating on cutting-edge
-            research projects worldwide. Our mission is to transform animal
-            breeding, ensuring that the genetic excellence of the finest horses
-            endures. We take pride in being the first equine cloning center in
-            Argentina and in partnering with organizations around the globe to
-            explore new frontiers in animal genetics.
+            {t("preserving-equine-genetic-description")}
           </p>
         </div>
         <div className="hidden py-6 md:flex md:py-0">
@@ -106,15 +105,12 @@ export default function Home() {
       {/* Services */}
       <section className="flex flex-col gap-8 py-16 md:py-24">
         <div className="flex w-full flex-col items-center justify-center gap-4 text-center">
-          <h2 className="text-4xl font-bold md:text-6xl">Our Services</h2>
+          <h2 className="text-4xl font-bold capitalize md:text-6xl">
+            {t("services-title")}
+          </h2>
           {/* <span className="text-primary">for Equine Excellence</span> */}
           <p className="max-w-2xl leading-relaxed">
-            At Clonargen Biotech, we offer a range of equine reproductive
-            biotechnology services focused on preserving and replicating genetic
-            excellence. Our services include cloning, genetic preservation,
-            neonatal care, and the global distribution of genetic material. We
-            are committed to supporting each horse&apos;s development and
-            ensuring the future of high-performance equine genetics.
+            {t("services-description")}
           </p>
           <Button
             variant={"secondary"}
@@ -122,7 +118,7 @@ export default function Home() {
             asChild
             className="mt-4 capitalize"
           >
-            <Link href="/contact">contact us</Link>
+            <Link href="/contact">{t("contact-button-title")}</Link>
           </Button>
         </div>
         <div className="py-6 md:py-12">

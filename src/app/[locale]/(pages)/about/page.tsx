@@ -321,31 +321,45 @@ export default function AboutPage({
           </Card>
 
           <Card className="flex flex-col border border-foreground bg-transparent">
-            <CardHeader className="">
-              <CardTitle className="text-lg font-bold text-accent md:text-2xl">
-                SORIANO, MERCEDES
-              </CardTitle>
-              <CardDescription>
-                Head of the Neonatal Unit and Foal Clinic
-              </CardDescription>
+            <CardHeader className="flex flex-row items-center justify-start gap-4">
+              <Avatar>
+                <AvatarImage
+                  src="/about/SORIANO-MERCEDES.webp"
+                  className="object-cover"
+                />
+                <AvatarFallback>HL</AvatarFallback>
+              </Avatar>
+
+              <div>
+                <CardTitle className="text-lg font-bold text-accent md:text-2xl">
+                  {t("soriano-title")}
+                </CardTitle>
+                <CardDescription>{t("soriano-description")}</CardDescription>
+              </div>
             </CardHeader>
             <CardContent className="text-base">
-              Veterinary Medicine Degree, Grand Master in Equine Veterinary
-              Medicine from Tech Technological University of Spain.
+              {t("soriano-content")}
             </CardContent>
           </Card>
+
           <Card className="flex flex-col border border-foreground bg-transparent">
-            <CardHeader className="">
-              <CardTitle className="text-lg font-bold text-accent md:text-2xl">
-                SORIANO, MERCEDES
-              </CardTitle>
-              <CardDescription>
-                Head of the Neonatal Unit and Foal Clinic
-              </CardDescription>
+            <CardHeader className="flex flex-row items-center justify-start gap-4">
+              <Avatar>
+                <AvatarImage
+                  src="/about/MERTIAN-JULIETA.webp"
+                  className="object-cover object-center"
+                />
+                <AvatarFallback>HL</AvatarFallback>
+              </Avatar>
+              <div>
+                <CardTitle className="text-lg font-bold text-accent md:text-2xl">
+                  {t("mertian-title")}
+                </CardTitle>
+                <CardDescription>{t("mertian-description")}</CardDescription>
+              </div>
             </CardHeader>
             <CardContent className="text-base">
-              Veterinary Medicine Degree, Grand Master in Equine Veterinary
-              Medicine from Tech Technological University of Spain.
+              {t("mertian-content")}
             </CardContent>
           </Card>
         </section>
@@ -354,90 +368,88 @@ export default function AboutPage({
       {/* partners */}
       <section className="flex flex-col gap-8 py-16 md:py-24">
         <div className="flex w-full flex-col items-center justify-center gap-4 text-center">
-          <h2 className="text-4xl font-bold md:text-6xl">
-            Partnerships and Academic Collaborations
+          <h2 className="text-5xl font-bold md:text-6xl">
+            {t("partnerships-title")}
           </h2>
 
           <div className="mx-auto flex w-full max-w-6xl flex-col items-start justify-center gap-20 md:flex-row">
             <ul className="max-w-md space-y-3 text-left">
               <p className="pt-6 text-xl font-semibold text-accent">
-                Partnerships with national academic institutions:
+                {t("partnerships-national-academic")}
               </p>
               <li className="flex">
                 <IconPoint />
-                National Institute of Agricultural, Food, and Environmental
-                Research (France)
+                {t("partnerships-national-academic-1")}
               </li>
               <li className="flex">
                 <IconPoint />
-                National Institute of Agricultural Technology (Argentina, in
-                preparation)
+                {t("partnerships-national-academic-2")}
               </li>
               <li className="flex">
                 <IconPoint />
-                Cell Cultures Laboratory, Autonomous University of Barcelona
-                (Agreement)
+                {t("partnerships-national-academic-3")}
               </li>
               <li className="flex">
                 <IconPoint />
-                Ovohorse, Equine Reproduction Center in Marbella.
+                {t("partnerships-national-academic-4")}
               </li>
               <li className="flex">
                 <IconPoint />
-                Equine Reproductive Clinic, Gainesville, Florida (Florida
-                University)
+                {t("partnerships-national-academic-5")}
               </li>
             </ul>
+
             <ul className="max-w-lg space-y-3 text-left">
               <p className="pt-6 text-xl font-semibold text-accent">
-                Academic partnerships abroad:
+                {t("academic-partnerships-abroad")}
               </p>
               <li className="flex">
                 <IconPoint />
-                Universidad de la República (Uruguay)
+                {t("academic-partnerships-abroad-1")}
               </li>
               <li className="flex">
                 <IconPoint />
-                Zamorano University (Honduras)
+                {t("academic-partnerships-abroad-2")}
               </li>
               <li className="flex">
                 <IconPoint />
-                Florida University (USA)
+                {t("academic-partnerships-abroad-3")}
               </li>
+
               <p className="pt-6 text-xl font-semibold text-accent">
-                academic partnership in argentina:
+                {t("academic-partnership-argentina")}
               </p>
               <li className="flex">
                 <IconPoint />
-                National University of Río Cuarto
+                {t("academic-partnership-argentina-1")}
               </li>
               <li className="flex">
                 <IconPoint />
-                National University of La Plata
+                {t("academic-partnership-argentina-2")}
               </li>
               <li className="flex">
                 <IconPoint />
-                National University of Buenos Aires
+                {t("academic-partnership-argentina-3")}
               </li>
               <li className="flex">
                 <IconPoint />
-                Catholic University of Cuyo
+                {t("academic-partnership-argentina-4")}
               </li>
               <li className="flex">
                 <IconPoint />
-                Catholic University of Córdoba
+                {t("academic-partnership-argentina-5")}
               </li>
               <li className="flex">
                 <IconPoint />
-                National University of Río Negro
+                {t("academic-partnership-argentina-6")}
               </li>
               <li className="flex">
                 <IconPoint />
-                Universidad del Salvador
+                {t("academic-partnership-argentina-7")}
               </li>
               <li className="flex">
                 <IconPoint />
-                National University of the Center
+                {t("academic-partnership-argentina-8")}
               </li>
             </ul>
           </div>

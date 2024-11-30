@@ -1,7 +1,10 @@
 {
   "Metadata": {
     "title": "Clonargen Biotech - Cloning Equine",
-    "description": "Explore cloning solutions for equine excellence."
+    "description": "Explore cloning solutions for equine excellence.",
+    "title-about": "Equine Cloning by Clonargen Biotech: Advancing Horse Cloning Technology",
+    "description-about": "Discover how Clonargen Biotech is leading advancements in equine cloning. Learn about horse cloning, its benefits, and its impact on equine genetics. Explore the future of cloning horses with cutting-edge technology.",
+    "keywords": "cloning, equine, cloning equine, cloning horse, cloning horses, horse, horses, cloning, equine cloning, horse cloning, cloning horse, cloning horses, horse cloning, equine cloning, horse cloning"
   },
   "navBar": {
     "menu": "Menu",
@@ -17,7 +20,6 @@
   "HomePage": {
     "hero-h1-title": "Leading the Future of Equine Cloning",
     "hero-description": "We are a team of professionals pioneering the field of equine cloning, dedicated to preserving and enhancing the legacy of horses with exceptional genetic characteristics.",
-    "hero-button-title": "our Services",
     "20-years-title": "20 year",
     "20-years-subtitle": "of cloning experience",
     "20-years-description": "In 2007, we successfully cloned Ciruelo, the 2006 Palermo Grand Champion Bull of the Brangus Colorado breed, marking a key milestone in our journey. This breakthrough led to the establishment of Clonargen Biotech in 2011, making us Argentina’s first equine cloning company. In 2013, we further cemented our leadership with the birth of Clone 01 of Hannah Montana, the first Polo Argentino horse clone.",
@@ -26,6 +28,7 @@
     "preserving-equine-genetic-description": "At Clonargen Biotech, we are committed to advancing the development and application of reproductive biotechnologies, particularly in equine cloning and stem cell research. Our goal is to preserve and enhance the genetic legacy of horses with exceptional traits by providing innovative solutions and collaborating on cutting-edge research projects worldwide. Our mission is to transform animal breeding, ensuring that the genetic excellence of the finest horses endures. We take pride in being the first equine cloning center in Argentina and in partnering with organizations around the globe to explore new frontiers in animal genetics.",
     "services-title": "our services",
     "services-description": "At Clonargen Biotech, we offer a range of equine reproductive biotechnology services focused on preserving and replicating genetic excellence. Our services include cloning, genetic preservation, neonatal care, and the global distribution of genetic material. We are committed to supporting each horse's development and ensuring the future of high-performance equine genetics.",
+    "hero-button-title": "our Services",
     "contact-button-title": "contact us",
     "about-button-title": "about us",
     "quote": "Every horse is a story worth listening to, but more importantly, a new story to be told.",
@@ -56,5 +59,45 @@
     "neonatal-care-description": "Management of foals from birth through weaning with a dedicated Equine Neonatology Unit and expansive green spaces for optimal care.",
     "icsi": "ICSI (Intracytoplasmic Sperm Injection)",
     "icsi-description": "ICSI is a powerful tool for producing embryos from high-value donors. It offers numerous advantages, including the ability to produce embryos year-round and use sexed semen. For every 100 embryos produced through ICSI, we achieve a 75% pregnancy success rate."
+  },
+  "AboutPage": {
+    "who-we-are": "Who We Are",
+    "h1-title-about": "We are a team of professionals pioneering the field of equine cloning dedicated to preserving and enhancing the legacy of horses with exceptional genetic characteristics.",
+    "h3-subtitle-about": "We are the time machine that brings the best of the past into the future.",
+    "hero-button-title": "our Services",
+    "contact-button-title": "contact us",
+    "about-button-title": "about us",
+    "mission": "Mission",
+    "mission-description": "Our mission is to lead the development and application of reproductive biotechnologies, specializing in horse cloning and the use of stem cells. We strive to provide innovative solutions and collaborate in groundbreaking research projects on a global scale.",
+    "vision": "Vision",
+    "vision-description": "Our vision is to be the global leader in reproductive biotechnologies, charting the future course of equine reproduction worldwide.",
+    "h2-experience": "20 YEARS of Cloning Experience",
+    "experience-description": "In 2007, we successfully cloned Ciruelo, the 2006 Palermo Grand Champion Bull of the Brangus Colorado breed, marking a key milestone in our journey. This breakthrough led to the establishment of Clonargen Biotech in 2011, making us Argentina’s first equine cloning company. In 2013, we further cemented our leadership with the birth of Clone 01 of Hannah Montana, the first Polo Argentino horse clone.",
+    "ciruelo-image-alt": "Ciruelo, Palermo Grand Champion Bull of the Brangus Colorado.",
+    "hannah-montana": "Hannah Montana, the first Polo Argentino horse clone.",
+    "statistics-title": "Looking towards the future",
+    "statistics-clone": "Clones produced annually.",
+    "statistics-growth": "Annual growth rate in productivity.",
+    "statistics-growth-rate": "Growth rate across all productivity indices.",
+    "statistics-birthing-success": "Birthing success.",
+    "why-we-do": "Why We Do",
+    "what-we-do": "what We Do",
+    "do-description": "We recognize the profound impact that an animal can have on a person’s life. It is our pride to offer a second chance to animals once thought lost by preserving their genetic legacy. Cloning has revolutionized the production of elite horses, allowing us to bring the best of the past into the future.",
+    "milestones-title": "Milestones",
+    "milestones-description": "Our team has made significant contributions to biotechnology,achieving breakthroughs in the cloning of various species. We have received international recognition for our scientific publications and are leaders in training undergraduate and postgraduate students through global partnerships.",
+    "scientific-publications": "Scientific publications recognized internationally",
+    "academic-framework-agreements": "Academic Framework Agreements",
+    "research-agreements": "Research Agreements",
+    "team-title": "Our Professionals",
+    "team-description": "Our scientific and technical team is recognized worldwide for their expertise in cloning, research, and education. Led by Dr. Nicolás Mucci and supported by experts such as Dr. Germán Kiser and Dr. Mercedes Soriano, our team is at the forefront of equine cloning and neonatal care.",
+    "mucci-title": "MUCCI, NICOLÁS",
+    "mucci-description": "Director of Clonargen Biotech",
+    "mucci-content": "Veterinary Medicine Degree from the National University of La Plata. Master's degree in Animal Production. Scientific background in Reproductive Biotechnologies (IVF, ICSI, Cloning and Gene Editing). Professor at the National University of San Martín, specializing in Cloning and Genetic Improvement. Member of the Latin American Biotechnology Advisory Committee by invitation of Argentina's Ministry of Science, Technology, and Innovation. Scientific publication reviewer. Recipient of 10 national and international awards for achievements in cloning and genetically modified organisms (GMOs).",
+    "kiser-title": "KISER, GERMÁN",
+    "kiser-description": "Head of Laboratory",
+    "kiser-content": "Veterinary Degree from the National University of the Center of Animal Health. Scientific background in Reproductive Biotechnologies (IVF, ICSI, Cloning and Gene Editing). Recipient of 10 national and international awards for achievements in cloning and genetically modified organisms (GMOs).",
+    "soriano-title": "SORIANO, MERCEDES",
+    "soriano-description": "Head of the Neonatal Unit and Foal Clinic",
+    "soriano-content": "Veterinary Medicine Degree, Grand Master in Equine Veterinary Medicine from Tech Technological University of Spain."
   }
 }

@@ -1,7 +1,9 @@
 {
   "Metadata": {
     "title": "Clonargen Biotech - Clonación Equina",
-    "description": "Explorar soluciones de clonación para la excelencia equina."
+    "description": "Explorar soluciones de clonación para la excelencia equina.",
+    "title-about": "Clonación Equina de Clonargen Biotech: Avanzando la Tecnología de Clonación de Caballos",
+    "description-about": "Descubre cómo Clonargen Biotech lidera los avances en clonación equina. Conoce los beneficios de la clonación de caballos y su impacto en la genética equina. Explora el futuro de la clonación de caballos con tecnología de vanguardia."
   },
   "navBar": {
     "menu": "Menú",
@@ -17,7 +19,6 @@
   "HomePage": {
     "hero-h1-title": "Liderando el futuro de la clonación equina",
     "hero-description": "Somos un equipo de profesionales, pioneros en el camino de la clonación para preservar y mejorar el legado de caballos con características genéticas excepcionales.",
-    "hero-button-title": "Nuestros Servicios",
     "20-years-title": "20 AÑOS",
     "20-years-subtitle": "de experiencia en clonación",
     "20-years-description": "En 2007, nació el primer clon de Ciruelo, el toro Gran Campeón Macho Palermo de la Raza Brangus Colorado 2006, marcando un hito en nuestra trayectoria. Este logro nos llevó a fundar Clonargen Biotech en 2011, convirtiéndonos en la primera compañía Argentina especializada en clonación equina. En 2013, celebramos otro éxito con el nacimiento del Clon 01 de Hannah Montana, primero de la raza Polo Argentino en el país.",
@@ -27,6 +28,7 @@
     "services-title": "nuestros servicios",
     "services-description": "En Clonargen Biotech, ofrecemos un amplio rango de servicios de biotecnología reproductiva enfocados en la preservación y la replicación de la excelencia genética. Nuestros servicios incluyen clonación, preservación genética, atención neonatal y la distribución global de material genético. Estamos comprometidos en apoyar el desarrollo de cada caballo y asegurar el futuro de la genética de alto rendimiento equino.",
     "contact-button-title": "contáctenos",
+    "hero-button-title": "Nuestros Servicios",
     "about-button-title": "Nosotros",
     "services-button-title": "nuestros servicios",
     "quote": "Para Clonargen Biotech, cada caballo es una historia para escuchar, pero fundamentalmente una nueva por contar.",
@@ -57,5 +59,43 @@
     "neonatal-care-description": "Gestión de potros desde el nacimiento hasta el destete con una Unidad de Neonatología Equina especializada y amplios espacios verdes para un cuidado óptimo.",
     "icsi": "ICSI (Inyección Intracitoplasmática de Espermatozoides)",
     "icsi-description": "La ICSI constituye una poderosa herramienta para producir embriones a partir de donantes de ovocitos de alto valor y machos de probado desempeño."
+  },
+  "AboutPage": {
+    "who-we-are": "Quienes Somos",
+    "h1-title-about": "Somos un equipo de profesionales, pioneros en el camino de la clonación para preservar y mejorar el legado de caballos con características genéticas excepcionales.",
+    "h3-subtitle-about": "Somos la máquina del tiempo que pone en el futuro lo mejor del pasado.",
+    "contact-button-title": "contáctenos",
+    "hero-button-title": "Nuestros Servicios",
+    "about-button-title": "Nosotros",
+    "services-button-title": "nuestros servicios",
+    "mission": "Misión",
+    "mission-description": "Nuestra misión es liderar el desarrollo el desarrollo y aplicación de biotécnicas asociadas a la reproducción animal, con la especialización en clonación de caballos y el uso de células madre.",
+    "vision": "Visión",
+    "vision-description": "Ser la empresa líder a nivel mundial en biotecnologías reproductivas, trazando un camino de éxito en el futuro de la reproducción animal a nivel mundial.",
+    "h2-experience": "20 AÑOS de Experiencia en Clonación",
+    "experience-description": "En 2007, nació el primer clon de Ciruelo, el toro Gran Campeón Macho Palermo de la Raza Brangus Colorado 2006, marcando un hito en nuestra trayectoria. Este logro nos llevó a fundar Clonargen Biotech en 2011, convirtiéndonos en la primera compañía Argentina especializada en clonación equina. En 2013, celebramos otro éxito con el nacimiento del Clon 01 de Hannah Montana, primero de la raza Polo Argentino en el país.",
+    "ciruelo-image-alt": "Ciruelo, Gran Campeón Macho Palermo de la Raza Hannah Montana, primero de la raza Polo Argentino en el país. Brangus Colorado.",
+    "hannah-montana": "Hannah Montana, primero de la raza Polo Argentino en el país.",
+    "statistics-title": "Mirando hacia el futuro",
+    "statistics-clone": "Son los clones que produciremos por año.",
+    "statistics-growth": "Es el ritmo anual de crecimiento.",
+    "statistics-growth-rate": "De todos nuestros Índices de productividad.",
+    "statistics-birthing-success": "De eficiencia en los partos.",
+    "why-we-do": "Porque hacemos",
+    "what-we-do": "lo que hacemos",
+    "do-description": "Somos conscientes del impacto trascendental y la huella que deja un animal en la vida de una persona. Nos llena de orgullo poder darle una segunda oportunidad a la genética de un animal que se creía perdido. Somos testigos activos de los resultados deportivos y reproductivos de la clonación y generamos un cambio sin precedentes en el modo de producir caballos de élite.",
+    "milestones-title": "Hitos a lo largo de la historia",
+    "milestones-description": "Nuestro equipo forma parte de la historia de la biotecnología por haber obtenido logros científicos y tecnológicos en clonación de distintas especies, siendo acreedores de premios nacionales e internacionales en esta temática.",
+    "scientific-publications": "Publicaciones científicas, reconocidas internacionalmente.",
+    "academic-framework-agreements": "Convenios de Convenios de marco académico",
+    "research-agreements": "Convenios de investigación",
+    "team-title": "Nuestros profesionales",
+    "team-description": "Nuestro equipo científico y técnico es reconocido mundialmente por su experiencia en clonación, investigación y educación. Dirigido por el Dr. Nicolás Mucci y apoyado por expertos como el Dr. Germán Kiser y la Dra. Mercedes Soriano, nuestro equipo está a la vanguardia de la clonación equina y los cuidados neonatales.",
+    "mucci-title": "MUCCI, NICOLÁS",
+    "mucci-description": "Director de Clonargen Biotech",
+    "mucci-content": "Graduado en Veterinaria por la Universidad Nacional de La Plata. Máster en Producción Animal. Experiencia científica en biotecnologías reproductivas (IVF, ICSI, clonación y edición génica). Profesor de la Universidad Nacional de San Martín, especializado en clonación y mejora genética. Miembro del Comité Asesor de Biotecnología de Latinoamérica, por invitación del Ministerio de Ciencia, Tecnología e Innovación de Argentina. Revisor de publicaciones científicas. Ha recibido 10 premios nacionales e internacionales por sus logros en clonación y organismos modificados genéticamente (OMG).",
+    "kiser-title": "KISER, GERMÁN",
+    "kiser-description": "Jefe de laboratorio",
+    "kiser-content": "Título de Veterinaria de la Universidad Nacional del Centro de Tandil. Maestría en Producción Animal. Especialización en Salud Animal. Trayectoria científica en Biotecnologías Reproductivas (FIV, ICSI, Clonación y Edición Genética). Ganador de 10 premios nacionales e internacionales por logros en clonación y organismos genéticamente modificados (OGMs)."
   }
 }

@@ -1,9 +1,22 @@
 import { Metadata } from "next";
+import { getTranslations } from "next-intl/server";
 
-export const metadata: Metadata = {
-  title: "About | Clonargen Biotech",
-  description: "Cloning Equine",
-};
+export async function generateMetadata({
+  params: { locale },
+}: {
+  params: { locale: string };
+}): Promise<Metadata> {
+  // Obtener las traducciones para los metadatos desde el namespace "Metadata"
+  const t = await getTranslations({ locale, namespace: "Metadata" });
+
+  return {
+    title: t("title-about"),
+    description: t("description-about"),
+    twitter: {
+      card: "summary_large_image",
+    },
+  };
+}
 
 export default function AboutLayout({
   children,

@@ -3,7 +3,11 @@
     "title": "Clonargen Biotech - Clonación Equina",
     "description": "Explorar soluciones de clonación para la excelencia equina.",
     "title-about": "Clonación Equina de Clonargen Biotech: Avanzando la Tecnología de Clonación de Caballos",
-    "description-about": "Descubre cómo Clonargen Biotech lidera los avances en clonación equina. Conoce los beneficios de la clonación de caballos y su impacto en la genética equina. Explora el futuro de la clonación de caballos con tecnología de vanguardia."
+    "description-about": "Descubre cómo Clonargen Biotech lidera los avances en clonación equina. Conoce los beneficios de la clonación de caballos y su impacto en la genética equina. Explora el futuro de la clonación de caballos con tecnología de vanguardia.",
+    "title-services": "Servicios | Clonargen Biotech",
+    "description-services": "Clonación Equina",
+    "title-contact": "Contáctenos | Clonargen Biotech",
+    "description-contact": "Contáctenos"
   },
   "navBar": {
     "menu": "Menú",
@@ -123,5 +127,46 @@
     "academic-partnership-argentina-6": "Universidad Nacional de Río Negro",
     "academic-partnership-argentina-7": "Universidad del Salvador",
     "academic-partnership-argentina-8": "Universidad del Centro"
+  },
+  "ServicesPage": {
+    "contact-button-title": "contáctenos",
+    "services-title": "Lo que hacemos",
+    "h1-title-services": "Somos el único Centro de Clonación de Argentina equipado con una Unidad de Neonatología Equina exclusiva para clones y una superficie verde de 50 hectáreas para el manejo de las crías desde el nacimiento hasta el destete.",
+    "h2-title-services": "Servicio de punta a punta: desde el laboratorio hasta el momento del parto cuidamos la salud del clon y de la yegua receptora.",
+    "our-services": "Nuestros servicios",
+    "services-description": "En Clonargen Biotech, ofrecemos un amplio rango de servicios de biotecnología reproductiva enfocados en la preservación y la replicación de la excelencia genética. Nuestros servicios incluyen clonación, preservación genética, atención neonatal y la distribución global de material genético. Estamos comprometidos en apoyar el desarrollo de cada caballo y asegurar el futuro de la genética de alto rendimiento equino.",
+    "cloning-title": "Clonación",
+    "cloning-description": "El clon es una copia genéticamente idéntica al original que permite continuar el legado de excelencia. Actualmente trabajamos con todas las disciplinas equinas.",
+    "genetic-editing-title": "Edición genética",
+    "genetic-editing-description": "Nuestro equipo de profesionales cuenta con experiencia en la generación de animales modificados genéticamente por técnicas de transgénesis y edición génica. Además, apostamos no solo a mejorar la producción animal sino también a generar alternativas utilizables en medicina humana.",
+    "genetic-bank-title": "Banco genético",
+    "genetic-bank-description": "Brindamos el servicio de toma de muestras (biopsias) de diversos tejidos, generación de cultivos celulares primarios y su posterior preservación (congelación) en nuestro criobanco. De este modo, se perpetúa la genética del animal y el propietario puede decidir con tiempo cuándo iniciar el proceso de clonación. Tenemos más de400 ejemplares, de los más importantes de la producción equina mundial, almacenados en nuestro banco genético.",
+    "embryo-cryopreservation-title": "Criopreservación de embriones",
+    "embryo-cryopreservation-description": "La conservación de embriones constituye una poderosa herramienta que permite independizar en tiempo y espacio su producción del lugar y momento de transferencia. Nuestros resultados, a cargo de científicos experimentados en vitrificación y congelación de embriones, aseguran la viabilidad de los embriones criopreservados, permitiendo tasas de gestación y nacimientos iguales a los obtenidos en fresco (sin criopreservar).",
+    "stem-cell-title": "Generación de células madre",
+    "stem-cell-description": "Desarrollamos y adaptamos protocolos que nos permiten obtener células madre de distintos orígenes para ser utilizadas en clonación o en terapias regenerativas aplicadas a caballos de alto rendimiento deportivo. \nContamos con un criobanco de células madre de genética propia y un equipo de profesionales entrenados para la toma de muestras en caso de requerirse la aplicación de células autólogas (del propio animal lesionado). \nEn Clonargen Biotech contamos con infraestructura para el mantenimiento de donantes durante el programa de producción de embriones y un equipo de profesionales entrenado para la obtención de ovocitos en forma remota (Ovum Pick Up, OPU). Una vez obtenidos los embriones, estos son almacenados en nuestro criobanco hasta el momento de ser transferidos.",
+    "icsi-title": "ICSI",
+    "icsi-description": "La ICSI constituye una poderosa herramienta para producir embriones a partir de donantes de ovocitos de alto valor y machos de probado desempeño. Además, representa ventajas comparativas respecto a la obtención in vivo, dentro de las cuales se destacan: \n- Obtención de ovocitos de yeguas viejas o con problemas reproductivos. \n- Producción de embriones durante todo el año. \n- Utilización de padrillos que por distintas razones no pueden dar servicios. \n- Posibilidad de utilizar de semen sexado Mayor cantidad de producción de potrillos por año por cada donante.\n \nProduciendo los embriones con la técnica ICSI, de cada 100 embriones se preñan 75 yeguas.",
+    "neonatal-care-title": "Cuidados neonatales para clones",
+    "neonatal-care-description": "Gestión de potros desde el nacimiento hasta el destete con una Unidad de Neonatología Equina especializada y amplios espacios verdes para un cuidado óptimo.",
+    "distribution-title": "Canales de distribución",
+    "distribution-description": "Gracias a nuestros convenios estratégicos, ofrecemos nuestros servicios en cualquier país. \nHoy, no hay fronteras ni punto geográfico donde no podamos ofrecer nuestros servicios con garantía de cumplimiento. Se ofrece el servicio desde y hacia cualquier lugar del mundo. \nLa gran variedad de convenios y acuerdos garantizan la disponibilidad de la tecnología para generar o iniciar la producción de bancos genéticos con los cuales asegurar la integridad del material genético de interés. La disponibilidad de instalaciones para generar clones, criarlos y entrenarlos para ser manejados en transportes a distancia (dentro y fuera del país) garantizan la entrega independientemente del lugar."
+  },
+  "ContactPage": {
+    "contact-title": "¿Listo para contactarnos?",
+    "write-us": "Escríbanos a",
+    "contact-us": "Contact us",
+    "phone": "Teléfono",
+    "email": "Email",
+    "follow-us": "Síguenos en",
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "linkedin": "Linkedin",
+    "copy-to-clipboard": "Copiado en el portapapeles",
+    "location-title": "Ubicación",
+    "location-description": "Estamos aquí para ayudarte con tus necesidades de clonación de caballos.",
+    "address-title": "Dirección",
+    "address-description": "RP34 Luján, Buenos Aires, Argentina.",
+    "open-map": "Abrir en Maps"
   }
 }

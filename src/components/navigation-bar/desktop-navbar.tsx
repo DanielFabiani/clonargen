@@ -33,7 +33,10 @@ export const DesktopNavbar = () => {
     { title: t("contact"), href: "/contact" },
   ];
   const currentPath = usePathname();
-  const isActive = (href: string) => currentPath === href;
+  const isActive = (href: string) => {
+    const normalizedPath = currentPath.replace(/^\/[a-z]{2}/, "");
+    return normalizedPath === href;
+  };
 
   const filteredLinks = links.filter((link) => link.href !== "/contact");
 

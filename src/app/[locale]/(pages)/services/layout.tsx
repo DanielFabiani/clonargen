@@ -1,11 +1,25 @@
 import { Metadata } from "next";
 
-export const metadata: Metadata = {
-  title: "Services | Clonargen Biotech",
-  description: "Cloning Equine",
-};
+import { getTranslations } from "next-intl/server";
 
-export default function ContactLayout({
+export async function generateMetadata({
+  params: { locale },
+}: {
+  params: { locale: string };
+}): Promise<Metadata> {
+  // Obtener las traducciones para los metadatos desde el namespace "Metadata"
+  const t = await getTranslations({ locale, namespace: "Metadata" });
+
+  return {
+    title: t("title-services"),
+    description: t("description-services"),
+    twitter: {
+      card: "summary_large_image",
+    },
+  };
+}
+
+export default function ServicesLayout({
   children,
 }: {
   children: React.ReactNode;

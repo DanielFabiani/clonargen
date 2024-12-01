@@ -4,6 +4,10 @@
     "description": "Explore cloning solutions for equine excellence.",
     "title-about": "Equine Cloning by Clonargen Biotech: Advancing Horse Cloning Technology",
     "description-about": "Discover how Clonargen Biotech is leading advancements in equine cloning. Learn about horse cloning, its benefits, and its impact on equine genetics. Explore the future of cloning horses with cutting-edge technology.",
+    "title-services": "Services | Clonargen Biotech",
+    "description-services": "Cloning Equine",
+    "title-contact": "Contact | Clonargen Biotech",
+    "description-contact": "Contact us",
     "keywords": "cloning, equine, cloning equine, cloning horse, cloning horses, horse, horses, cloning, equine cloning, horse cloning, cloning horse, cloning horses, horse cloning, equine cloning, horse cloning"
   },
   "navBar": {
@@ -122,5 +126,45 @@
     "academic-partnership-argentina-6": "National University of Río Negro",
     "academic-partnership-argentina-7": "Universidad del Salvador",
     "academic-partnership-argentina-8": "National University of the Center"
+  },
+  "ServicesPage": {
+    "contact-button-title": "contact us",
+    "services-title": "What We Do",
+    "h1-title-services": "We are the only cloning center in Argentina equipped with an exclusive Equine Neonatology Unit for clones and 50 hectares of green space to manage foals from birth until weaning.",
+    "h2-title-services": "From laboratory to delivery, we care for the health of both the clone and the recipient mare.",
+    "our-services": "Our services",
+    "services-description": "At Clonargen Biotech, we lead the way in reproductive biotechnologies, offering advanced equine cloning, gene editing, stem cell preservation and embryo cryopreservation techniques. Our expert team and specialized facilities allow us to provide comprehensive care from laboratory to clone delivery, ensuring the preservation and advancement of the best equine lineages globally.",
+    "cloning-title": "Cloning",
+    "cloning-description": "We create genetically identical clones, allowing for the preservation of excellence across equine disciplines. We work with all equine disciplines.",
+    "genetic-editing-title": "Genetic Editing",
+    "genetic-editing-description": "We utilize advanced transgenesis and gene-editing techniques to improve animal genetics and develop solutions for human medicine.",
+    "genetic-bank-title": "Genetic Bank",
+    "genetic-bank-description": "We offer comprehensive biopsy collection services and genetic preservation through cryobanking, storing over 400 equine specimens of historical significance. We have more than 400 specimens, among the most important in global equine production, stored in our genetic bank.",
+    "embryo-cryopreservation-title": "Embryo Cryopreservation",
+    "embryo-cryopreservation-description": "Embryo preservation is a powerful tool that allows the decoupling of production timing and location from the transfer process. Our expertise in vitrification and cryopreservation ensures optimal embryo viability, achieving birth rates comparable to those of fresh embryos.",
+    "stem-cell-title": "Stem Cell Generation",
+    "stem-cell-description": "We develop and adapt protocols that allow us to obtain stem cells from different origins to be used in cloning or in regenerative therapies applied to high performance sport horses. \nWe have a cryobank of stem cells from our own genetics and a team of professionals trained to take samples in case the application of autologous cells (from the injured animal itself) is required. \nAt Clonargen Biotech we have infrastructure for the maintenance of donors during the embryo production program and a team of professionals trained to obtain oocytes remotely (Ovum Pick Up, OPU). \nOnce the embryos are obtained, they are stored in our cryobank until they are transferred.",
+    "icsi-title": "ICSI",
+    "icsi-description": "ICSI (Intracytoplasmic Sperm Injection) is a powerful tool to produce embryos from high value oocyte donors and males of proven performance. \nIn addition, it represents comparative advantages with respect to in vivo procurement, among which the following stand out: \n- Obtaining oocytes from old mares or mares with reproductive problems. \n- Embryo production throughout the year. \n- Utilization of stallions that for different reasons are unable to provide services. \n- Possibility of using sexed semen. \n- More foal production per year per donor. \n \n By producing embryos with the ICSI technique, 75 mares are pregnant out of every 100 embryos.",
+    "neonatal-care-title": "Neonatal Care for Clones",
+    "neonatal-care-description": "Management of foals from birth through weaning with a dedicated Equine Neonatology Unit and expansive green spaces for optimal care.",
+    "distribution-title": "Distribution Channels",
+    "distribution-description": "Thanks to our strategic agreements, we offer our services in any country. \nToday, there are no borders or geographical point where we cannot offer our services with guaranteed compliance. The service is offered from and to any place in the world. \nThe wide variety of agreements and arrangements guarantee the availability of the technology to generate or initiate the production of genetic banks with which to ensure the integrity of the genetic material of interest. \nThe availability of facilities to generate clones, breed them and train them to be handled in long distance transports (inside and outside the country) guarantee delivery regardless of the location."
+  },
+  "ContactPage": {
+    "contact-title": "Ready to contact us?",
+    "write-us": "Write us at",
+    "phone": "Phone",
+    "email": "Email",
+    "follow-us": "Follow us on",
+    "instagram": "Instagram",
+    "facebook": "Facebook",
+    "linkedin": "Linkedin",
+    "copy-to-clipboard": "Copy to clipboard",
+    "location-title": "Location",
+    "location-description": "We are here to help you with your equine cloning needs.",
+    "address-title": "Address",
+    "address-description": "RP34 Luján, Buenos Aires, Argentina.",
+    "open-map": "Open in maps"
   }
 }

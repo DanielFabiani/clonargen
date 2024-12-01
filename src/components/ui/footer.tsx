@@ -1,3 +1,5 @@
+"use client";
+
 import Image from "next/image";
 import Link from "next/link";
 import { Button } from "./button";
@@ -8,8 +10,10 @@ import {
   IconMail,
 } from "@tabler/icons-react";
 import { Separator } from "./separator";
+import { useTranslations } from "next-intl";
 
 export const Footer = () => {
+  const t = useTranslations("footer");
   return (
     <footer className="mx-auto w-full max-w-screen-2xl px-20 py-10">
       <div className="flex w-full flex-col-reverse items-center justify-between text-sm md:flex-row">
@@ -25,7 +29,7 @@ export const Footer = () => {
             height={50}
           />
           Clonargen Biotech.
-          <span className="pl-1 text-xs font-light">All rights reserved.</span>
+          <span className="pl-1 text-xs font-light">{t("rights")}</span>
         </Link>
 
         <div className="flex flex-col gap-2 md:flex-row md:gap-4">
@@ -39,6 +43,7 @@ export const Footer = () => {
               <Link
                 href={"https://www.instagram.com/clonargen/"}
                 target="_blank"
+                rel="noopener noreferrer"
               >
                 <IconBrandInstagram size={18} />
               </Link>
@@ -47,12 +52,17 @@ export const Footer = () => {
               <Link
                 href={"https://www.facebook.com/Clonargenbiotech"}
                 target="_blank"
+                rel="noopener noreferrer"
               >
                 <IconBrandFacebook size={18} />
               </Link>
             </Button>
             <Button variant={"outline"} asChild size={"icon"}>
-              <Link href={"https://www.instagram.com/"} target="_blank">
+              <Link
+                href={"https://www.instagram.com/"}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
                 <IconBrandLinkedin size={18} />
               </Link>
             </Button>
@@ -64,9 +74,10 @@ export const Footer = () => {
         <Link
           href={"https://danielfabiani.vercel.app/"}
           target="_blank"
+          rel="noopener noreferrer"
           className="text-center text-xs text-foreground/50 hover:text-foreground"
         >
-          Created by Daniel Fabiani, 2024
+          {t("created-by")}
         </Link>
       </div>
     </footer>

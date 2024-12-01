@@ -3,7 +3,9 @@ import { cn } from "@/lib/utils";
 import { motion, MotionValue } from "framer-motion";
 import React from "react";
 import { Button } from "./button";
-import Link from "next/link";
+
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/routing";
 
 const transition = {
   duration: 0,
@@ -12,34 +14,36 @@ const transition = {
 
 export const GoogleGeminiEffect = ({
   pathLengths,
+  name,
   title,
   description,
   className,
 }: {
   pathLengths: MotionValue[];
+  name?: string;
   title?: string;
   description?: string;
   className?: string;
 }) => {
+  const t = useTranslations("HomePage");
   return (
     <div className={cn("sticky top-44", className)}>
       <h2 className="bg-gradient-to-b from-neutral-100 to-neutral-300 bg-clip-text pb-5 text-center text-2xl font-semibold text-transparent md:text-3xl">
-        {title || `Clonargen Biotech`}
+        {name || `Clonargen Biotech`}
       </h2>
-      <h1 className="mb-4 bg-gradient-to-b from-neutral-100 to-neutral-300 bg-clip-text text-center text-lg font-semibold text-transparent md:pb-6 md:text-6xl">
-        {title || `Leading the Future of Equine Cloning`}
+      <h1 className="mb-4 bg-gradient-to-b from-neutral-100 to-neutral-400 bg-clip-text text-center text-3xl font-semibold text-transparent md:pb-2 md:text-6xl">
+        {title || t("hero-h1-title")}
       </h1>
-      <h2 className="mx-auto mt-4 max-w-lg text-center text-xs font-normal text-neutral-400 md:text-xl">
-        {description ||
-          `We are a team of professionals pioneering the field of equine cloning, dedicated to preserving and enhancing the legacy of horses with exceptional genetic characteristics.`}
+      <h2 className="mx-auto mt-2 max-w-lg text-center text-xs font-normal text-neutral-400 md:text-lg">
+        {description || t("hero-description")}
       </h2>
-      <div className="bg-red-transparent absolute -top-60 flex h-[890px] w-full items-center justify-center md:-top-[120px]">
+      <div className="bg-red-transparent absolute -top-56 flex h-[890px] w-full items-center justify-center md:-top-[120px]">
         <Button
           asChild
           variant={"outline"}
           className="z-30 mx-auto mt-8 w-fit bg-secondary-foreground font-normal text-secondary hover:bg-foreground/90 hover:text-muted md:h-10 md:rounded-md md:px-8 md:text-lg"
         >
-          <Link href="/services">Our Services</Link>
+          <Link href="/services">{t("hero-button-title")}</Link>
         </Button>
       </div>
       <svg
@@ -47,7 +51,7 @@ export const GoogleGeminiEffect = ({
         height="890"
         viewBox="0 0 1440 890"
         xmlns="http://www.w3.org/2000/svg"
-        className="absolute -top-60 w-full md:-top-40"
+        className="absolute -top-56 w-full md:-top-40"
       >
         <motion.path
           d="M0 663C145.5 663 191 666.265 269 647C326.5 630 339.5 621 397.5 566C439 531.5 455 529.5 490 523C509.664 519.348 521 503.736 538 504.236C553.591 504.236 562.429 514.739 584.66 522.749C592.042 525.408 600.2 526.237 607.356 523.019C624.755 515.195 641.446 496.324 657 496.735C673.408 496.735 693.545 519.572 712.903 526.769C718.727 528.934 725.184 528.395 730.902 525.965C751.726 517.115 764.085 497.106 782 496.735C794.831 496.47 804.103 508.859 822.469 518.515C835.13 525.171 850.214 526.815 862.827 520.069C875.952 513.049 889.748 502.706 903.5 503.736C922.677 505.171 935.293 510.562 945.817 515.673C954.234 519.76 963.095 522.792 972.199 524.954C996.012 530.611 1007.42 534.118 1034 549C1077.5 573.359 1082.5 594.5 1140 629C1206 670 1328.5 662.5 1440 662.5"

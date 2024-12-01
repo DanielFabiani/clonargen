@@ -1,6 +1,12 @@
 "use client";
 
 import { usePathname } from "next/navigation";
+import Image from "next/image";
+import { cn } from "@/lib/utils";
+
+import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/routing";
+
 import {
   Drawer,
   DrawerClose,
@@ -14,24 +20,23 @@ import {
 import { Button } from "../ui/button";
 import { useState } from "react";
 import Hamburger from "hamburger-react";
-import Link from "next/link";
-import Image from "next/image";
-import { cn } from "@/lib/utils";
 
-const links = [
-  { title: "home", href: "/" },
-  {
-    title: "about us",
-    href: "/about",
-  },
-  {
-    title: "our services",
-    href: "/services",
-  },
-  { title: "contact", href: "/contact" },
-];
+import { LanguageToggle } from "../ui/language-toggle";
 
 export const MobileNavbar = () => {
+  const t = useTranslations("navBar");
+  const links = [
+    { title: t("home"), href: "/" },
+    {
+      title: t("about-us"),
+      href: "/about",
+    },
+    {
+      title: t("our-services"),
+      href: "/services",
+    },
+    { title: t("contact"), href: "/contact" },
+  ];
   const currentPath = usePathname();
   const isActive = (href: string) => currentPath === href;
 
@@ -58,10 +63,12 @@ export const MobileNavbar = () => {
           </DrawerTrigger>
           <DrawerContent className="gap-4">
             <DrawerHeader>
-              <DrawerTitle className="text-2xl font-semibold">Menú</DrawerTitle>
-              {/* <DrawerDescription>
-                This action cannot be undone.
-              </DrawerDescription> */}
+              <DrawerTitle className="mb-2 text-2xl font-semibold">
+                {t("menu")}
+              </DrawerTitle>
+              <DrawerDescription>
+                <LanguageToggle />
+              </DrawerDescription>
             </DrawerHeader>
             <div className="flex flex-col items-start justify-start gap-3 px-4 capitalize">
               {filteredLinks.map((link) => (
@@ -82,7 +89,7 @@ export const MobileNavbar = () => {
             <DrawerFooter className="pb-4">
               <DrawerClose>
                 <Button className="te w-full">
-                  <Link href="/contact">Contact us</Link>
+                  <Link href="/contact">{t("contact")}</Link>
                 </Button>
               </DrawerClose>
             </DrawerFooter>

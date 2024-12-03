@@ -32,7 +32,7 @@ export default function HomePage({
 
       {/* About */}
       <section className="flex flex-col gap-8 py-16 md:flex-row md:py-24">
-        <div className="max-w-lg space-y-8">
+        <div className="max-w-lg space-y-5">
           <div className="flex flex-col text-center md:text-left">
             <span className="text-5xl font-bold uppercase text-primary md:text-7xl">
               {t("20-years-title")}
@@ -41,7 +41,7 @@ export default function HomePage({
               {t("20-years-subtitle")}
             </span>
           </div>
-          <p className="text-justify text-sm md:text-base">
+          <p className="whitespace-pre-wrap text-justify text-sm md:text-base">
             {t("20-years-description")}
           </p>
         </div>
@@ -68,8 +68,8 @@ export default function HomePage({
       </section>
 
       <section className="flex flex-col gap-8 py-16 md:flex-row-reverse md:py-24">
-        <div className="max-w-lg space-y-8 text-center md:text-left">
-          <div className="flex flex-col space-y-2">
+        <div className="max-w-lg space-y-4 text-center md:text-left">
+          <div className="flex flex-col gap-2">
             <span className="text-4xl font-bold text-primary md:text-4xl">
               {t("preserving-equine-genetic-title")}
             </span>{" "}
@@ -77,7 +77,7 @@ export default function HomePage({
               {t("preserving-equine-genetic-subtitle")}
             </span>
           </div>
-          <p className="text-justify text-sm md:text-base">
+          <p className="text whitespace-pre-wrap text-justify text-sm md:text-base">
             {t("preserving-equine-genetic-description")}
           </p>
         </div>
@@ -87,7 +87,7 @@ export default function HomePage({
             alt="Preserving-Equine Genetic"
             width={800}
             height={400}
-            className="aspect-video h-full w-full rounded-xl object-cover"
+            className="aspect-auto h-full w-full rounded-xl object-cover"
           />
         </div>
         {/* mobile */}
@@ -212,7 +212,7 @@ export default function HomePage({
             <h2 className="max-w-3xl pb-6 text-4xl font-bold md:text-6xl">
               {t("philosophy")}
             </h2>
-            <p className="text-justify text-lg leading-relaxed">
+            <p className="text-justify text-lg">
               {t("philosophy-description")}
             </p>
           </div>
@@ -237,10 +237,6 @@ export default function HomePage({
           </div>
         </div>
       </section>
-      {/* Contact, lo mismo que en la pagina */}
-      {/* <section className="flex flex-col gap-8 py-16 md:py-24" id="contact">
-        Contacto
-      </section> */}
     </main>
   );
 }

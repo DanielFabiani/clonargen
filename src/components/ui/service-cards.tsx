@@ -41,7 +41,7 @@ export function ServiceCards() {
     {
       title: t("neonatal-care-title"),
       description: t("neonatal-care-description"),
-      header: "/home/services/Neonatal-Care.webp",
+      header: "/about/vision.webp",
     },
     {
       title: t("distribution-title"),

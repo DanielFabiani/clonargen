@@ -50,13 +50,13 @@ export const BentoGridItem = ({
         />
       )}
       <div className={cn("flex h-full flex-col justify-start")}>
-        <div className="flex h-[90px] flex-col">
+        <div className="flex h-[80px] flex-col">
           {icon}
-          <h2 className="mt-2 font-sans text-xl font-bold text-neutral-600 dark:text-secondary-foreground">
+          <h3 className="mt-1 font-sans text-xl font-bold text-neutral-600 dark:text-secondary-foreground">
             {title}
-          </h2>
+          </h3>
         </div>
-        <div className="text-start font-sans text-base font-normal text-neutral-600 dark:text-foreground">
+        <div className="whitespace-pre-wrap text-start font-sans text-sm font-normal text-neutral-600 dark:text-foreground">
           {description}
         </div>
       </div>

@@ -66,9 +66,7 @@ export default function ServicesPage({
         <div className="flex w-full flex-col items-center justify-center gap-4 text-center">
           <p className="text-4xl font-bold md:text-6xl">{t("our-services")}</p>
 
-          <h3 className="max-w-4xl text-lg leading-relaxed">
-            {t("services-description")}
-          </h3>
+          <h3 className="max-w-4xl text-lg">{t("services-description")}</h3>
         </div>
         <ServiceCards />
       </section>

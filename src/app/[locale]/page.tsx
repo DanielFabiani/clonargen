@@ -27,13 +27,13 @@ export default function HomePage({
 
   const t = useTranslations("HomePage");
   return (
-    <main className="pt-8 md:mb-20">
+    <main className="pt-2 md:mb-20">
       <HeroEffect />
 
       {/* About */}
-      <section className="flex flex-col gap-8 py-16 md:flex-row md:py-24">
-        <div className="max-w-lg space-y-5">
-          <div className="flex flex-col text-center md:text-left">
+      <section className="mt-10 flex flex-col gap-8 pb-16 md:py-24 lg:flex-row">
+        <div className="space-y-5 lg:max-w-lg">
+          <div className="flex flex-col text-center lg:text-left">
             <span className="text-5xl font-bold uppercase text-primary md:text-7xl">
               {t("20-years-title")}
             </span>{" "}
@@ -67,8 +67,8 @@ export default function HomePage({
         </div>
       </section>
 
-      <section className="flex flex-col gap-8 py-16 md:flex-row-reverse md:py-24">
-        <div className="max-w-lg space-y-4 text-center md:text-left">
+      <section className="flex flex-col gap-8 py-16 md:py-24 lg:flex-row-reverse">
+        <div className="space-y-4 text-center lg:max-w-lg lg:text-left">
           <div className="flex flex-col gap-2">
             <span className="text-4xl font-bold text-primary md:text-4xl">
               {t("preserving-equine-genetic-title")}
@@ -147,7 +147,7 @@ export default function HomePage({
             {t("partnerships-description")}
           </span>
         </div>
-        <div className="grid grid-cols-1 gap-6 py-6 md:grid-cols-3 md:py-12">
+        <div className="grid grid-cols-1 gap-6 py-6 md:py-12 lg:grid-cols-3">
           <Card className="flex flex-col border border-foreground bg-transparent">
             <CardHeader className="h-1/5">
               <CardTitle className="text-lg font-bold text-accent md:text-2xl">
@@ -207,8 +207,8 @@ export default function HomePage({
 
       {/* Impact and Philosophy */}
       <section className="flex flex-col gap-8 py-16 md:py-24">
-        <div className="flex w-full flex-col items-center justify-between gap-8 md:flex-row">
-          <div className="max-w-lg text-left">
+        <div className="flex w-full flex-col items-center justify-between gap-8 lg:flex-row">
+          <div className="text-left lg:max-w-lg">
             <h2 className="max-w-3xl pb-6 text-4xl font-bold md:text-6xl">
               {t("philosophy")}
             </h2>

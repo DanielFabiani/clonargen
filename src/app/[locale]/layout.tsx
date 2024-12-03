@@ -17,11 +17,6 @@ import { Toaster } from "@/components/ui/toaster";
 
 const fontSans = FontSans({ subsets: ["latin"], variable: "--font-sans" });
 
-/* export const metadata: Metadata = {
-  title: "Clonargen Biotech | Cloning Equine",
-  description: "Cloning Equine",
-}; */
-
 export async function generateMetadata({
   params: { locale },
 }: {

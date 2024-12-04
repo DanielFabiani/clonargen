@@ -28,8 +28,8 @@ export default function ServicesPage({
         />
       </section>
 
-      <section className="z-20 py-16 md:py-24">
-        <div className="flex w-full flex-col items-center justify-between md:flex-row">
+      <section className="z-20 pb-16 lg:py-24">
+        <div className="flex w-full flex-col items-center justify-between gap-8 lg:flex-row">
           <div className="flex h-full max-w-2xl flex-col items-start justify-center gap-4 md:py-0">
             <p className="bg-gradient-to-b from-neutral-200 to-neutral-500 bg-clip-text pb-8 text-4xl font-bold text-transparent sm:text-7xl">
               {/* //- title */}
@@ -46,7 +46,7 @@ export default function ServicesPage({
             <Button
               asChild
               variant={"secondary"}
-              className="mt-4 w-full capitalize md:w-fit"
+              className="mt-4 w-full capitalize lg:w-fit"
             >
               <Link href="/contact">{t("contact-button-title")}</Link>
             </Button>
@@ -63,7 +63,7 @@ export default function ServicesPage({
       </section>
 
       <section className="py-16 md:py-24">
-        <div className="flex w-full flex-col items-center justify-center gap-4 text-center">
+        <div className="flex w-full flex-col items-center justify-center gap-4 text-justify lg:text-center">
           <p className="text-4xl font-bold md:text-6xl">{t("our-services")}</p>
 
           <h3 className="max-w-4xl text-lg">{t("services-description")}</h3>

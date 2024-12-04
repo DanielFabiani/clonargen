@@ -16,10 +16,10 @@ export const Footer = () => {
   const t = useTranslations("footer");
   return (
     <footer className="mx-auto w-full max-w-screen-2xl px-20 py-10">
-      <div className="flex w-full flex-col-reverse items-center justify-between text-sm md:flex-row">
+      <div className="flex w-full flex-col-reverse items-center justify-between text-sm lg:flex-row">
         <Link
           href={"/"}
-          className="flex flex-col items-center gap-2 py-2 text-sm font-semibold md:flex-row md:justify-center md:py-0"
+          className="flex flex-col items-center gap-2 py-2 text-sm font-semibold lg:flex-row lg:justify-center lg:py-0"
         >
           <Image
             src={"/logo/clg-logo-gris.png"}
@@ -32,13 +32,13 @@ export const Footer = () => {
           <span className="pl-1 text-xs font-light">{t("rights")}</span>
         </Link>
 
-        <div className="flex flex-col gap-2 md:flex-row md:gap-4">
+        <div className="flex flex-col gap-2 lg:flex-row lg:gap-4">
           <Button variant={"link"} asChild className="text-lg">
             <Link href="mailto:info@clonargen.com" target="_blank">
               <IconMail size={20} className="mr-2" /> info@clonargen.com
             </Link>
           </Button>
-          <div className="flex justify-between gap-2 py-3 md:justify-end md:py-0">
+          <div className="flex justify-between gap-2 py-3 lg:justify-end lg:py-0">
             <Button variant={"outline"} asChild size={"icon"}>
               <Link
                 href={"https://www.instagram.com/clonargen/"}

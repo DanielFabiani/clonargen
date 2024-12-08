@@ -77,7 +77,7 @@ export default function ContactPage({
                 </div>
                 <div className="flex flex-col gap-1">
                   <span className="text-xl font-bold">{t("follow-us")}</span>
-                  <div className="flex justify-around gap-6 py-4 md:justify-start">
+                  <div className="flex justify-start gap-6 py-4 md:justify-start">
                     <Button variant={"outline"} asChild size={"icon"}>
                       <Link
                         href={"https://www.instagram.com/clonargen/"}

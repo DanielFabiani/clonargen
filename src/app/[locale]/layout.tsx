@@ -28,9 +28,9 @@ export async function generateMetadata({
   return {
     title: t("title"),
     description: t("description"),
-    twitter: {
+    /* twitter: {
       card: "summary_large_image",
-    },
+    }, */
   };
 }
 

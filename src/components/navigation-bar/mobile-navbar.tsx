@@ -38,7 +38,10 @@ export const MobileNavbar = () => {
     { title: t("contact"), href: "/contact" },
   ];
   const currentPath = usePathname();
-  const isActive = (href: string) => currentPath === href;
+  const isActive = (href: string) => {
+    const normalizedPath = currentPath.replace(/^\/[a-z]{2}/, "");
+    return normalizedPath === href;
+  };
 
   const filteredLinks = links.filter((link) => link.href !== "/contact");
 
@@ -88,7 +91,7 @@ export const MobileNavbar = () => {
             </div>
             <DrawerFooter className="pb-4">
               <DrawerClose>
-                <Button className="te w-full">
+                <Button className="w-full">
                   <Link href="/contact">{t("contact")}</Link>
                 </Button>
               </DrawerClose>

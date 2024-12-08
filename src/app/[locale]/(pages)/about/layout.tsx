@@ -12,9 +12,9 @@ export async function generateMetadata({
   return {
     title: t("title-about"),
     description: t("description-about"),
-    /* twitter: {
+    twitter: {
       card: "summary_large_image",
-    }, */
+    },
   };
 }
 

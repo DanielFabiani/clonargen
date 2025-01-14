@@ -22,22 +22,28 @@ export function ServicesBentoGrid() {
       icon: <IconBuildingBank className="h-4 w-4 text-neutral-500" />,
     },
     {
-      title: t("embryo-cryopreservation"),
-      description: t("embryo-cryopreservation-description"),
-      header: "/home/services/Embryo-Cryopreservation.webp",
-      icon: <IconBrandSnowflake className="h-4 w-4 text-neutral-500" />,
-    },
-    {
       title: t("stem-cell"),
       description: t("stem-cell-description"),
       header: "/home/services/celulas-madre.webp",
       icon: <IconCell className="h-4 w-4 text-neutral-500" />,
     },
     {
+      title: t("icsi"),
+      description: t("icsi-description"),
+      header: "/home/services/ICSI.webp",
+      icon: <IconVaccine className="h-4 w-4 text-neutral-500" />,
+    },
+    {
       title: t("equine-cloning"),
       description: t("equine-cloning-description"),
       header: "/home/services/Equine-Cloning.webp",
       icon: <IconDna2 className="h-4 w-4 text-neutral-500" />,
+    },
+    {
+      title: t("embryo-cryopreservation"),
+      description: t("embryo-cryopreservation-description"),
+      header: "/home/services/Embryo-Cryopreservation.webp",
+      icon: <IconBrandSnowflake className="h-4 w-4 text-neutral-500" />,
     },
     {
       title: t("genetic-editing"),
@@ -50,12 +56,6 @@ export function ServicesBentoGrid() {
       description: t("neonatal-care-description"),
       header: "/home/services/Neonatal-Care.webp",
       icon: <IconHorse className="h-4 w-4 text-neutral-500" />,
-    },
-    {
-      title: t("icsi"),
-      description: t("icsi-description"),
-      header: "/home/services/ICSI.webp",
-      icon: <IconVaccine className="h-4 w-4 text-neutral-500" />,
     },
   ];
 

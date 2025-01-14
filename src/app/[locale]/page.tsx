@@ -109,7 +109,7 @@ export default function HomePage({
             {t("services-title")}
           </h2>
           {/* <span className="text-primary">for Equine Excellence</span> */}
-          <p className="max-w-2xl leading-relaxed">
+          <p className="max-w-3xl whitespace-pre-wrap leading-relaxed">
             {t("services-description")}
           </p>
           <Button

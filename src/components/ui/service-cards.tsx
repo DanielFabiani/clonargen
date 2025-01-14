@@ -9,24 +9,9 @@ export function ServiceCards() {
 
   const service = [
     {
-      title: t("cloning-title"),
-      description: t("cloning-description"),
-      header: "/home/services/Equine-Cloning.webp",
-    },
-    {
-      title: t("genetic-editing-title"),
-      description: t("genetic-editing-description"),
-      header: "/home/services/Genetic-Editing.webp",
-    },
-    {
       title: t("genetic-bank-title"),
       description: t("genetic-bank-description"),
       header: "/home/services/Genetic-Bank.webp",
-    },
-    {
-      title: t("embryo-cryopreservation-title"),
-      description: t("embryo-cryopreservation-description"),
-      header: "/home/services/Embryo-Cryopreservation.webp",
     },
     {
       title: t("stem-cell-title"),
@@ -39,10 +24,27 @@ export function ServiceCards() {
       header: "/home/services/ICSI.webp",
     },
     {
+      title: t("cloning-title"),
+      description: t("cloning-description"),
+      header: "/home/services/Equine-Cloning.webp",
+    },
+    {
+      title: t("embryo-cryopreservation-title"),
+      description: t("embryo-cryopreservation-description"),
+      header: "/home/services/Embryo-Cryopreservation.webp",
+    },
+    {
       title: t("neonatal-care-title"),
       description: t("neonatal-care-description"),
       header: "/about/vision.webp",
     },
+
+    {
+      title: t("genetic-editing-title"),
+      description: t("genetic-editing-description"),
+      header: "/home/services/Genetic-Editing.webp",
+    },
+
     {
       title: t("distribution-title"),
       description: t("distribution-description"),

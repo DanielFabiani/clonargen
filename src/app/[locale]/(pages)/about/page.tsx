@@ -33,7 +33,7 @@ export default function AboutPage({
           {/* Radial gradient for the container to give a faded look */}
           <div className="pointer-events-none absolute inset-0 flex items-center justify-center bg-white [mask-image:radial-gradient(ellipse_at_center,transparent_20%,black)] dark:bg-background"></div>
 
-          <div className="relative z-20 flex h-full max-w-2xl flex-col items-center justify-center gap-4 sm:items-start md:py-0">
+          <div className="relative z-20 flex h-full max-w-2xl flex-col items-center justify-center gap-4 sm:items-start md:mr-6 md:py-0">
             <h2 className="bg-gradient-to-b from-neutral-200 to-neutral-500 bg-clip-text pb-8 text-5xl font-bold text-transparent sm:text-7xl">
               {t("who-we-are")}
             </h2>
@@ -136,6 +136,7 @@ export default function AboutPage({
 
           <p className="max-w-4xl text-lg leading-relaxed">
             {t("experience-description")}
+            {/*  "experience-description":"experience-description": "En 2007, nació el primer clon de Ciruelo, el toro Gran Campeón Macho Palermo de la Raza Brangus Colorado 2006, marcando un hito en nuestra trayectoria. Este logro nos llevó a fundar Clonargen Biotech en 2011, convirtiéndonos en la primera compañía Argentina especializada en clonación equina. En 2013, celebramos otro éxito con el nacimiento del Clon 01 de Hannah Montana, primero de la raza Polo Argentino en el país." */}
           </p>
         </div>
         <div className="flex flex-col gap-20 py-6 md:py-12">
@@ -218,19 +219,19 @@ export default function AboutPage({
       <section className="flex flex-col justify-between gap-20 py-16 md:py-24">
         <div className="flex flex-col gap-20 lg:flex-row">
           <div className="flex flex-col justify-start text-center lg:w-1/2">
-            <p className="flex flex-col text-5xl font-bold md:text-6xl lg:h-32">
+            <div className="flex w-full flex-col text-5xl font-bold md:text-6xl lg:h-60 xl:h-fit">
               <span>{t("why-we-do")}</span>
               <span>{t("what-we-do")}</span>
-            </p>
-            <p className="pt-6 text-justify text-base md:text-lg">
+            </div>
+            <p className="whitespace-pre-wrap pt-6 text-justify text-base md:text-lg">
               {t("do-description")}
             </p>
           </div>
           <div className="flex flex-col justify-start text-center lg:w-1/2">
-            <span className="text-5xl font-bold md:text-6xl lg:h-32">
+            <span className="text-5xl font-bold md:text-6xl lg:h-60 xl:h-fit">
               {t("milestones-title")}
             </span>
-            <p className="pt-6 text-justify text-base md:text-lg">
+            <p className="whitespace-pre-wrap pt-6 text-justify text-base md:text-lg">
               {t("milestones-description")}
             </p>
           </div>
@@ -294,7 +295,7 @@ export default function AboutPage({
                 </CardDescription>
               </div>
             </CardHeader>
-            <CardContent className="text-base">
+            <CardContent className="whitespace-pre-wrap text-base">
               {t("mucci-content")}
             </CardContent>
           </Card>
@@ -315,7 +316,7 @@ export default function AboutPage({
                 <CardDescription>{t("kiser-description")}</CardDescription>
               </div>
             </CardHeader>
-            <CardContent className="text-base">
+            <CardContent className="whitespace-pre-wrap text-base">
               {t("kiser-content")}
             </CardContent>
           </Card>
@@ -337,7 +338,7 @@ export default function AboutPage({
                 <CardDescription>{t("soriano-description")}</CardDescription>
               </div>
             </CardHeader>
-            <CardContent className="text-base">
+            <CardContent className="whitespace-pre-wrap text-base">
               {t("soriano-content")}
             </CardContent>
           </Card>
@@ -358,7 +359,7 @@ export default function AboutPage({
                 <CardDescription>{t("mertian-description")}</CardDescription>
               </div>
             </CardHeader>
-            <CardContent className="text-base">
+            <CardContent className="whitespace-pre-wrap text-base">
               {t("mertian-content")}
             </CardContent>
           </Card>
@@ -378,24 +379,36 @@ export default function AboutPage({
                 {t("partnerships-national-academic")}
               </p>
               <li className="flex">
-                <IconPoint />
+                <IconPoint size={34} />
                 {t("partnerships-national-academic-1")}
               </li>
               <li className="flex">
-                <IconPoint />
+                <IconPoint size={30} />
                 {t("partnerships-national-academic-2")}
-              </li>
-              <li className="flex">
-                <IconPoint />
-                {t("partnerships-national-academic-3")}
               </li>
               <li className="flex">
                 <IconPoint />
                 {t("partnerships-national-academic-4")}
               </li>
+
+              <p className="pt-6 text-xl font-semibold text-accent">
+                {t("comercial-partnerships")}
+              </p>
+              <li className="flex">
+                <IconPoint size={30} />
+                {t("comercial-partnerships-1")}
+              </li>
               <li className="flex">
                 <IconPoint />
-                {t("partnerships-national-academic-5")}
+                {t("comercial-partnerships-2")}
+              </li>
+              <li className="flex">
+                <IconPoint size={30} />
+                {t("comercial-partnerships-3")}
+              </li>
+              <li className="flex">
+                <IconPoint />
+                {t("comercial-partnerships-4")}
               </li>
             </ul>
 

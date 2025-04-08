@@ -1,5 +1,5 @@
 import Image from "next/image";
-import Link from "next/link";
+import { Link } from "@/i18n/routing";
 
 import { setRequestLocale } from "next-intl/server";
 import { useTranslations } from "next-intl";
@@ -15,7 +15,8 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
-import { IconQuotes } from "@tabler/icons-react";
+import { IconCopy, IconQuotes } from "@tabler/icons-react";
+import CopyToClipboard from "@/components/copyToClipboard";
 
 export default function HomePage({
   params: { locale },
@@ -112,12 +113,7 @@ export default function HomePage({
           <p className="max-w-3xl whitespace-pre-wrap leading-relaxed">
             {t("services-description")}
           </p>
-          <Button
-            variant={"secondary"}
-            size={"lg"}
-            asChild
-            className="mt-4 capitalize"
-          >
+          <Button asChild variant={"secondary"} size={"lg"} className="mt-4">
             <Link href="/contact">{t("contact-button-title")}</Link>
           </Button>
         </div>
@@ -160,9 +156,7 @@ export default function HomePage({
             </CardContent>
             <CardFooter>
               <Button asChild variant={"secondary"} className="w-full">
-                <Link href="/about" className="capitalize">
-                  {t("about-button-title")}
-                </Link>
+                <Link href="/about">{t("about-button-title")}</Link>
               </Button>
             </CardFooter>
           </Card>
@@ -177,10 +171,8 @@ export default function HomePage({
               {t("card-content-2")}
             </CardContent>
             <CardFooter>
-              <Button asChild variant={"default"} className="w-full">
-                <Link href="/contact" className="capitalize">
-                  {t("contact-button-title")}
-                </Link>
+              <Button className="w-full" asChild>
+                <Link href="/contact">{t("contact-button-title")}</Link>
               </Button>
             </CardFooter>
           </Card>
@@ -200,6 +192,26 @@ export default function HomePage({
                   {t("services-button-title")}
                 </Link>
               </Button>
+            </CardFooter>
+          </Card>
+          <Card className="flex flex-col justify-between border border-foreground bg-transparent lg:col-span-3">
+            <CardHeader className="h-1/5">
+              <CardTitle className="text-lg font-bold text-accent md:text-2xl">
+                {t("card-title-4")}
+              </CardTitle>
+              {/* <CardDescription>Card Description</CardDescription> */}
+            </CardHeader>
+            <CardContent className="h-4/5 text-lg">
+              {t("card-content-4")}
+            </CardContent>
+            <CardFooter>
+              <CopyToClipboard
+                textToCopy="cinterna@rockpile.com"
+                textToast={t("copy")}
+              >
+                {t("internship-button-title")} cinterna@rockpile.com{"  "}
+                <IconCopy className="ml-3 h-5 w-5" />
+              </CopyToClipboard>
             </CardFooter>
           </Card>
         </div>

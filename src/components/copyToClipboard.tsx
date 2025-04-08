@@ -2,6 +2,7 @@
 
 import React, { ReactNode } from "react";
 import { useToast } from "@/hooks/use-toast";
+import { Button } from "./ui/button";
 
 interface CopyToClipboardProps {
   textToCopy: string; // Texto que será copiado al portapapeles
@@ -31,9 +32,14 @@ const CopyToClipboard: React.FC<CopyToClipboardProps> = ({
   };
 
   return (
-    <span onClick={handleCopy} className="flex cursor-pointer items-center">
+    <Button
+      variant={"link"}
+      size={"lg"}
+      onClick={handleCopy}
+      className="flex cursor-pointer items-center justify-center p-0 text-base text-white"
+    >
       {children}
-    </span>
+    </Button>
   );
 };
 

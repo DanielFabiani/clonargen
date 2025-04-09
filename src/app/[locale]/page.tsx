@@ -151,7 +151,7 @@ export default function HomePage({
               </CardTitle>
               {/* <CardDescription>Card Description</CardDescription> */}
             </CardHeader>
-            <CardContent className="h-4/5 text-lg">
+            <CardContent className="h-4/5 hyphens-auto text-justify text-lg">
               {t("card-content-1")}
             </CardContent>
             <CardFooter>
@@ -167,7 +167,7 @@ export default function HomePage({
               </CardTitle>
               {/* <CardDescription>Card Description</CardDescription> */}
             </CardHeader>
-            <CardContent className="h-4/5 text-lg">
+            <CardContent className="h-4/5 hyphens-auto text-justify text-lg">
               {t("card-content-2")}
             </CardContent>
             <CardFooter>
@@ -183,7 +183,7 @@ export default function HomePage({
               </CardTitle>
               {/* <CardDescription>Card Description</CardDescription> */}
             </CardHeader>
-            <CardContent className="h-4/5 text-lg">
+            <CardContent className="h-4/5 hyphens-auto text-justify text-lg">
               {t("card-content-3")}
             </CardContent>
             <CardFooter>
@@ -201,15 +201,16 @@ export default function HomePage({
               </CardTitle>
               {/* <CardDescription>Card Description</CardDescription> */}
             </CardHeader>
-            <CardContent className="h-4/5 text-lg">
+            <CardContent className="h-4/5 hyphens-auto text-justify text-lg">
               {t("card-content-4")}
             </CardContent>
-            <CardFooter>
+            <CardFooter className="pt-6 md:pt-0">
               <CopyToClipboard
                 textToCopy="cinterna@rockpile.com"
                 textToast={t("copy")}
               >
-                {t("internship-button-title")} cinterna@rockpile.com{"  "}
+                {t("internship-button-title")}
+                <span>cinterna@rockpile.com</span>
                 <IconCopy className="ml-3 h-5 w-5" />
               </CopyToClipboard>
             </CardFooter>

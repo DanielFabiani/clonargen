@@ -36,7 +36,7 @@ const CopyToClipboard: React.FC<CopyToClipboardProps> = ({
       variant={"link"}
       size={"lg"}
       onClick={handleCopy}
-      className="flex cursor-pointer items-center justify-center p-0 text-base text-white"
+      className="flex max-w-md cursor-pointer flex-wrap items-center justify-start p-0 text-base text-white md:flex-nowrap"
     >
       {children}
     </Button>

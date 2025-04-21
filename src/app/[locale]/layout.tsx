@@ -3,11 +3,10 @@ import { Inter as FontSans } from "next/font/google";
 
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages } from "next-intl/server";
-import { notFound, redirect } from "next/navigation";
+import { notFound } from "next/navigation";
 import { routing } from "@/i18n/routing";
 import { setRequestLocale } from "next-intl/server";
 import { getTranslations } from "next-intl/server";
-
 import "./globals.css";
 import { cn } from "../../lib/utils";
 import { ThemeProvider } from "@/components/theme-provider";
@@ -28,9 +27,6 @@ export async function generateMetadata({
   return {
     title: t("title"),
     description: t("description"),
-    twitter: {
-      card: "summary_large_image",
-    },
   };
 }
 

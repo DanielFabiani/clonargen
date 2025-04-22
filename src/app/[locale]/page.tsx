@@ -209,8 +209,10 @@ export default function HomePage({
                 textToCopy="cinternas@rockpile.co"
                 textToast={t("copy")}
                 buttonVariant={"default"}
+                className="flex h-fit w-full max-w-md flex-wrap py-2 md:h-full md:w-fit md:flex-nowrap"
               >
-                {t("internship-button-title")} cinternas@rockpile.co
+                {t("internship-button-title")}{" "}
+                <span>cinternas@rockpile.co</span>
                 <IconCopy className="ml-3 h-5 w-5" />
               </CopyToClipboard>
             </CardFooter>

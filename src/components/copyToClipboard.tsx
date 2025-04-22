@@ -3,17 +3,22 @@
 import React, { ReactNode } from "react";
 import { useToast } from "@/hooks/use-toast";
 import { Button } from "./ui/button";
+import { cn } from "../lib/utils";
 
 interface CopyToClipboardProps {
   textToCopy: string; // Texto que será copiado al portapapeles
   children: ReactNode; // El contenido personalizado que se mostrará (texto, ícono, etc.)
   textToast?: string; // Mensaje de confirmación al copiar el texto
+  buttonVariant?: "link" | "default"; // Variante del botón
+  className?: string; // Clase adicional para el botón
 }
 
 const CopyToClipboard: React.FC<CopyToClipboardProps> = ({
   textToCopy,
   children,
   textToast,
+  buttonVariant,
+  className,
 }) => {
   const { toast } = useToast();
 
@@ -33,10 +38,10 @@ const CopyToClipboard: React.FC<CopyToClipboardProps> = ({
 
   return (
     <Button
-      variant={"link"}
+      variant={buttonVariant ?? "link"}
       size={"lg"}
       onClick={handleCopy}
-      className="flex max-w-md cursor-pointer flex-wrap items-center justify-start p-0 text-base text-white md:flex-nowrap"
+      className={cn(className, "flex max-w-md flex-wrap md:flex-nowrap")}
     >
       {children}
     </Button>

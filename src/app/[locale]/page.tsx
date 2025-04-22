@@ -206,11 +206,11 @@ export default function HomePage({
             </CardContent>
             <CardFooter className="pt-6 md:pt-0">
               <CopyToClipboard
-                textToCopy="cinterna@rockpile.com"
+                textToCopy="cinternas@rockpile.co"
                 textToast={t("copy")}
+                buttonVariant={"default"}
               >
-                {t("internship-button-title")}
-                <span>cinterna@rockpile.com</span>
+                {t("internship-button-title")} cinternas@rockpile.co
                 <IconCopy className="ml-3 h-5 w-5" />
               </CopyToClipboard>
             </CardFooter>

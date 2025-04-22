@@ -69,10 +69,9 @@ export default function ContactPage({
                   <CopyToClipboard
                     textToCopy="+54 9 2266 66-1306"
                     textToast={t("copy-to-clipboard")}
+                    className="w-fit p-0 text-base"
                   >
-                    <span className="flex items-center">
-                      +54 9 2266 66-1306 <IconCopy className="ml-2 h-4 w-4" />
-                    </span>
+                    +54 9 2266 66-1306 <IconCopy className="ml-3 h-4 w-4" />
                   </CopyToClipboard>
                 </div>
                 <div className="flex flex-col gap-1">

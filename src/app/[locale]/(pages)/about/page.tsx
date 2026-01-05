@@ -14,7 +14,7 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import NumberTicker from "@/components/ui/number-ticker";
-import { IconPoint } from "@tabler/icons-react";
+import { IconPoint, IconBrandLinkedin, IconBrandLinkedinFilled } from "@tabler/icons-react";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 
 export default function AboutPage({
@@ -290,8 +290,12 @@ export default function AboutPage({
                 <CardTitle className="text-lg font-bold text-accent md:text-2xl">
                   {t("mucci-title")}
                 </CardTitle>
-                <CardDescription className="text-muted">
-                  {t("mucci-description")}
+                <CardDescription className="text-muted flex flex-row items-center gap-2">
+                  <Link 
+                    href="https://www.linkedin.com/in/nicol%C3%A1s-mucci-747403b2/" 
+                    target="_blank"
+                    className="flex flex-row items-center gap-2"
+                  ><IconBrandLinkedinFilled className="text-primary" />{t("mucci-description")}</Link> 
                 </CardDescription>
               </div>
             </CardHeader>
@@ -313,7 +317,13 @@ export default function AboutPage({
                 <CardTitle className="text-lg font-bold text-accent md:text-2xl">
                   {t("kiser-title")}
                 </CardTitle>
-                <CardDescription>{t("kiser-description")}</CardDescription>
+                <CardDescription>
+                  <Link 
+                    href="https://www.linkedin.com/in/kaiser-german-55b56335/" 
+                    target="_blank"
+                    className="flex flex-row items-center gap-2"
+                  ><IconBrandLinkedin className="text-primary" />{t("kiser-description")}</Link> 
+                </CardDescription>
               </div>
             </CardHeader>
             <CardContent className="whitespace-pre-wrap text-base">
@@ -372,6 +382,9 @@ export default function AboutPage({
           <h2 className="text-5xl font-bold md:text-6xl">
             {t("partnerships-title")}
           </h2>
+          <p className="max-w-4xl text-lg leading-relaxed">
+            {t("partnerships-description")}
+          </p>
 
           <div className="mx-auto flex w-full max-w-6xl flex-col items-start justify-center gap-20 md:flex-row">
             <ul className="max-w-md space-y-3 text-left">

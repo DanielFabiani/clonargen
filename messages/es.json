@@ -75,7 +75,7 @@
     "contact-button-title": "contáctenos",
     "hero-button-title": "Nuestros Servicios",
     "about-button-title": "Nosotros",
-    "services-button-title": "nuestros servicios",
+    "services-button-title": "Nuestros Servicios",
     "mission": "Misión",
     "mission-description": "Liderar el desarrollo y aplicación de biotécnicas avanzadas asociadas a la reproducción animal, con especialización en la clonación de caballos de polo y la obtención, generación y uso de células madre.",
     "vision": "Visión",
@@ -136,7 +136,15 @@
     "academic-partnership-argentina-5": "Universidad Católica de Córdoba",
     "academic-partnership-argentina-6": "Universidad Nacional de Río Negro",
     "academic-partnership-argentina-7": "Universidad del Salvador",
-    "academic-partnership-argentina-8": "Universidad del Centro"
+    "academic-partnership-argentina-8": "Universidad del Centro",
+    "success-stories-title": "El Legado Genético: Hitos Reales en Clonación y Biotecnología",
+    "success-stories-description": "En la industria equina de alto rendimiento, los resultados no se miden solo en el laboratorio, sino en la pista. Con más de 20 años de experiencia en clonación, nuestro equipo ha sido protagonista de los avances científicos más importantes de la región, transformando la teoría en realidad tangible para criadores e inversores.\n A continuación, presentamos los hitos que nos posicionan como líderes en genética equina y reproducción asistida.",
+    "success-stories-p1-title": "Hannah Montana: Un Hito en la Clonación de Caballos de Polo",
+    "success-stories-p1": "Uno de nuestros mayores orgullos es la obtención del \"Clon 01 de Hannah Montana\". Este logro marcó un antes y un después, convirtiéndose en el primer clon de la raza Polo Argentino obtenido íntegramente en el país. \n\n Este caso demuestra que la clonación de caballos en Argentina ha alcanzado estándares internacionales. No solo logramos la replicación genómica, sino que preservamos las características atléticas excepcionales que hicieron única a la yegua original. Hoy, \"Hannah Montana\" es la prueba viviente de que es posible darle una segunda oportunidad a la genética de élite.",
+    "success-stories-p2-title": "Ciruelo: Versatilidad en Preservación Genética (Livestock Genetic Preservation)",
+    "success-stories-p2": "Nuestra experiencia trasciende las barreras de una sola especie. Fuimos responsables de la clonación de \"Ciruelo\", el Gran Campeón Macho Palermo de la raza Brangus Colorado. \n\n Este éxito refuerza nuestra capacidad técnica como una livestock genetic preservation company (compañía de preservación genética de ganado), demostrando que nuestras técnicas de clonación y edición genética son aplicables y exitosas tanto en bovinos de alta calidad como en equinos deportivos.",
+    "success-stories-p3-title": "El Futuro de la Cría es Ahora",
+    "success-stories-p3": "Ya sea que busque información sobre cuánto cuesta clonar un caballo (how much does it cost to clone a horse) o desee conocer los detalles técnicos de nuestro banco genético, somos su aliado estratégico. Somos testigos activos de los resultados deportivos de nuestros clones. No dejamos que una genética excepcional se pierda en la historia; la proyectamos hacia el futuro."
   },
   "ServicesPage": {
     "contact-button-title": "contáctenos",

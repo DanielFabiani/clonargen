@@ -165,6 +165,8 @@ export default function AboutPage({
         </div>
       </section>
 
+      
+
       {/* statistics */}
       <section className="py-16 md:py-24">
         <div className="flex flex-col gap-8 lg:flex-row">
@@ -379,10 +381,10 @@ export default function AboutPage({
       {/* partners */}
       <section className="flex flex-col gap-8 py-16 md:py-24">
         <div className="flex w-full flex-col items-center justify-center gap-4 text-center">
-          <h2 className="text-5xl font-bold md:text-6xl">
+          <h2 className="text-5xl font-bold md:text-6xl max-w-6xl">
             {t("partnerships-title")}
           </h2>
-          <p className="max-w-4xl text-lg leading-relaxed">
+          <p className="max-w-4xl text-lg leading-relaxed md:text-left">
             {t("partnerships-description")}
           </p>
 
@@ -479,6 +481,30 @@ export default function AboutPage({
               </li>
             </ul>
           </div>
+        </div>
+      </section>
+
+      {/* success stories */}
+      <section className="flex flex-col gap-8 py-16 max-w-6xl mx-auto">
+        <div className="flex w-full flex-col items-center justify-center gap-4 text-center">
+          <h2 className="text-4xl font-bold md:text-6xl">
+            {t("success-stories-title")}
+          </h2>
+          <div className="flex max-w-4xl flex-col gap-4 text-justify text-lg leading-relaxed md:text-left mt-6">
+          <p className="max-w-4xl whitespace-pre-line text-lg leading-relaxed">
+            {t("success-stories-description")}
+          </p>
+            <h3 className="text-xl font-bold">{t("success-stories-p1-title")}</h3>
+            <p className="whitespace-pre-line">{t("success-stories-p1")}</p>
+            <h3 className="text-xl font-bold">{t("success-stories-p2-title")}</h3>
+            <p className="whitespace-pre-line">{t("success-stories-p2")}</p>
+            <h3 className="text-xl font-bold">{t("success-stories-p3-title")}</h3>
+            <p className="whitespace-pre-line">{t("success-stories-p3")}</p>
+          </div>
+          {/* boton a la pagina de servicios */}
+          <Link href="/services">
+            <Button className="mt-6">{t("services-button-title")}</Button>
+          </Link>
         </div>
       </section>
     </main>

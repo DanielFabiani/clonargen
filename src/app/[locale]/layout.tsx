@@ -4,6 +4,7 @@ import { Inter as FontSans } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages } from "next-intl/server";
 import { notFound } from "next/navigation";
+import Script from 'next/script';
 import { routing } from "@/i18n/routing";
 import { setRequestLocale } from "next-intl/server";
 import { getTranslations } from "next-intl/server";
@@ -71,9 +72,20 @@ export default async function RootLayout({
             <MainNavbar />
             <main className="mx-auto max-w-screen-2xl px-6 md:px-12 lg:px-28">
               {children}
+              
+
             </main>
             <Footer />
             <Toaster />
+            {/* Script de Metricool */}
+            <Script
+              id="metricool-tracker"
+              strategy="afterInteractive"
+              src="https://tracker.metricool.com/resources/be.js"
+              onLoad={() => {
+                (window as any).beTracker.t({ hash: "8f492ba01b14ccde82cd009ca80e4c6f" });
+              }}
+            />
           </ThemeProvider>
         </NextIntlClientProvider>
       </body>

@@ -4,7 +4,7 @@ import { Inter as FontSans } from "next/font/google";
 import { NextIntlClientProvider } from "next-intl";
 import { getMessages } from "next-intl/server";
 import { notFound } from "next/navigation";
-import Script from 'next/script';
+import { MetricoolTracker } from "@/components/metricool-tracker";
 import { routing } from "@/i18n/routing";
 import { setRequestLocale } from "next-intl/server";
 import { getTranslations } from "next-intl/server";
@@ -78,14 +78,7 @@ export default async function RootLayout({
             <Footer />
             <Toaster />
             {/* Script de Metricool */}
-            <Script
-              id="metricool-tracker"
-              strategy="afterInteractive"
-              src="https://tracker.metricool.com/resources/be.js"
-              onLoad={() => {
-                (window as any).beTracker.t({ hash: "8f492ba01b14ccde82cd009ca80e4c6f" });
-              }}
-            />
+            <MetricoolTracker />
           </ThemeProvider>
         </NextIntlClientProvider>
       </body>

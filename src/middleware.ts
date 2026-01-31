@@ -4,13 +4,11 @@ import { routing } from './i18n/routing';
 export default createMiddleware(routing);
 
 export const config = {
-  // Se actualiza el matcher para excluir archivos estáticos y permitir sitemap/robots
+  // Esta expresión regular ignora TODOS los archivos que tengan una extensión (como .xml, .txt, .png)
+  // y todas las rutas internas de Next.js.
   matcher: [
-    // Match todos los pathnames que deberían ser internacionalizados
+    '/((?!api|_next/static|_next/image|metadata|favicon.ico|[\\w-]+\\.\\w+).*)',
     '/',
-    '/(es|en)/:path*',
-
-    // EXCEPCIÓN: No aplicar el middleware a estos archivos
-    '/((?!api|_next/static|_next/image|sitemap.xml|robots.txt|favicon.ico).*)'
-  ]
+    '/(es|en)/:path*'
+  ],
 };

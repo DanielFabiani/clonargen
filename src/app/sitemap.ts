@@ -1,8 +1,8 @@
 import type { MetadataRoute } from 'next'
 
+// Esta función DEBE llamarse 'sitemap' y exportarse como default
 export default function sitemap(): MetadataRoute.Sitemap {
-  // Fecha del último despliegue importante (Año-Mes-Día)
-  const lastMod = new Date('2026-01-31')
+  const lastMod = new Date('2026-01-31') // Fecha de hoy
 
   return [
     {

@@ -7,7 +7,7 @@ export const config = {
   // Esta expresión regular ignora TODOS los archivos que tengan una extensión (como .xml, .txt, .png)
   // y todas las rutas internas de Next.js.
   matcher: [
-    '/((?!api|_next/static|_next/image|metadata|favicon.ico|[\\w-]+\\.\\w+).*)',
+    '/((?!api|_next/static|_next/image|metadata|favicon.ico|.*\\..*).*)',
     '/',
     '/(es|en)/:path*'
   ],

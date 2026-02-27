@@ -184,5 +184,9 @@
     "address-title": "Address",
     "address-description": "RP34 Luján, Buenos Aires, Argentina.",
     "open-map": "Open in maps"
+  },
+  "VideosSection": {
+    "titleVideo1": "Equine Cloning Process Cell Collection and Preservation",
+    "titleVideo2": "Equine Cloning Process Embryo Production"
   }
 }

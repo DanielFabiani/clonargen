@@ -186,5 +186,9 @@
     "address-title": "Dirección",
     "address-description": "RP34 Luján, Buenos Aires, Argentina.",
     "open-map": "Abrir en Maps"
+  },
+  "VideosSection": {
+    "titleVideo1": "Proceso de Clonación Equina Obtención y Preservación Celular",
+    "titleVideo2": "Proceso de Clonación Equina Producción Embrionaria"
   }
 }

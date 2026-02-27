@@ -17,6 +17,8 @@ import {
 } from "@/components/ui/card";
 import { IconCopy, IconQuotes } from "@tabler/icons-react";
 import CopyToClipboard from "@/components/copyToClipboard";
+import { VideosSection } from "@/components/videos-section";
+
 
 export default function HomePage({
   params: { locale },
@@ -103,6 +105,8 @@ export default function HomePage({
         </div>
       </section>
 
+{/* Videos section */}
+<VideosSection />
       {/* Services */}
       <section className="flex flex-col gap-8 py-16 md:py-24">
         <div className="flex w-full flex-col items-center justify-center gap-4 text-center">

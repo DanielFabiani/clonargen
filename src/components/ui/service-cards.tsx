@@ -39,11 +39,11 @@ export function ServiceCards() {
       header: "/about/vision.webp",
     },
 
-    {
+    /* {
       title: t("genetic-editing-title"),
       description: t("genetic-editing-description"),
       header: "/home/services/Genetic-Editing.webp",
-    },
+    }, */
 
     {
       title: t("distribution-title"),

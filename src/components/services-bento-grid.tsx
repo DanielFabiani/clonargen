@@ -45,12 +45,12 @@ export function ServicesBentoGrid() {
       header: "/home/services/Embryo-Cryopreservation.webp",
       icon: <IconBrandSnowflake className="h-4 w-4 text-neutral-500" />,
     },
-    {
+    /* {
       title: t("genetic-editing"),
       description: t("genetic-editing-description"),
       header: "/home/services/Genetic-Editing.webp",
       icon: <IconDna className="h-4 w-4 text-neutral-500" />,
-    },
+    }, */
     {
       title: t("neonatal-care"),
       description: t("neonatal-care-description"),
@@ -68,7 +68,7 @@ export function ServicesBentoGrid() {
           description={item.description}
           header={item.header}
           icon={item.icon}
-          className={i === 3 || i === 6 ? "md:col-span-2" : ""}
+          className={i === 0 || i === 3 || i === 4 ? "md:col-span-2" : ""}
         />
       ))}
     </BentoGrid>

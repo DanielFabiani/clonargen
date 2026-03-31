@@ -50,7 +50,6 @@
     "onlyBuiltDependencies": [
       "unrs-resolver",
       "sharp"
-    ],
-    "minimumReleaseAge": 1440
+    ]
   }
 }

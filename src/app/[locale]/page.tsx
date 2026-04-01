@@ -107,37 +107,45 @@ export default function HomePage({
 
       {/* experience */}
       <section className="flex flex-col gap-8 py-16 md:py-24">
-        <div className="flex w-full flex-col items-center justify-center gap-4 text-center">
-          <h2 className="text-4xl font-bold md:text-6xl">
+        <div className="flex w-full flex-col items-center justify-center gap-4 px-4 text-center">
+          <h2 className="text-3xl font-bold md:text-5xl">
             {t("h2-experience")}
           </h2>
 
-          <p className="max-w-4xl text-lg leading-relaxed">
+          <p className="max-w-4xl text-sm leading-relaxed text-muted-foreground md:text-base">
             {t("experience-description")}
           </p>
         </div>
-        <div className="flex flex-col gap-20 py-6 md:py-12">
-          <div className="mx-auto w-full max-w-3xl rounded-xl md:h-[400px]">
-            <Image
-              src="/about/ciruelo.webp"
-              alt={t("ciruelo-image-alt")}
-              width={700}
-              height={500}
-              className="h-full w-full rounded-xl object-cover object-center md:aspect-video"
-            />
-            <span className="text-base font-light">
-              {t("ciruelo-image-alt")}
-            </span>
+        <div className="mx-auto grid w-full max-w-6xl grid-cols-1 gap-6 py-6 md:grid-cols-2 md:py-12">
+          <div className="flex flex-col overflow-hidden rounded-xl border border-primary/[0.4] bg-[#141b26]">
+            <div className="relative aspect-[4/3] w-full border-b border-white/10">
+              <Image
+                src="/about/ciruelo.webp"
+                alt={t("ciruelo-image-alt")}
+                fill
+                className="object-cover object-center"
+              />
+            </div>
+            <div className="p-6 md:p-8">
+              <p className="text-center text-sm leading-relaxed text-muted-foreground md:text-base">
+                {t("ciruelo-image-alt")}
+              </p>
+            </div>
           </div>
-          <div className="mx-auto w-full max-w-3xl rounded-xl md:h-[400px]">
-            <Image
-              src="/about/hannah.webp"
-              alt={t("hannah-montana")}
-              width={700}
-              height={500}
-              className="h-full w-full rounded-xl object-cover object-center md:aspect-square"
-            />
-            <span className="text-base font-light">{t("hannah-montana")}</span>
+          <div className="flex flex-col overflow-hidden rounded-xl border border-primary/[0.4] bg-[#141b26]">
+            <div className="relative aspect-[4/3] w-full border-b border-white/10">
+              <Image
+                src="/about/hannah.webp"
+                alt={t("hannah-montana")}
+                fill
+                className="object-cover object-center"
+              />
+            </div>
+            <div className="p-6 md:p-8">
+              <p className="text-center text-sm leading-relaxed text-muted-foreground md:text-base">
+                {t("hannah-montana")}
+              </p>
+            </div>
           </div>
         </div>
       </section>
@@ -197,6 +205,7 @@ export default function HomePage({
 
       {/* Videos section */}
       <VideosSection />
+
       {/* Services */}
       <section className="flex flex-col gap-8 py-16 md:py-24">
         <div className="flex w-full flex-col items-center justify-center gap-4 text-center">

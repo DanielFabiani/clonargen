@@ -13,8 +13,12 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/ui/card";
-import NumberTicker from "@/components/ui/number-ticker";
-import { IconPoint, IconBrandLinkedin, IconBrandLinkedinFilled } from "@tabler/icons-react";
+//import NumberTicker from "@/components/ui/number-ticker";
+import {
+  IconPoint,
+  IconBrandLinkedin,
+  IconBrandLinkedinFilled,
+} from "@tabler/icons-react";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 
 export default function AboutPage({
@@ -128,7 +132,7 @@ export default function AboutPage({
       </section>
 
       {/* experience */}
-      <section className="flex flex-col gap-8 py-16 md:py-24">
+      {/* <section className="flex flex-col gap-8 py-16 md:py-24">
         <div className="flex w-full flex-col items-center justify-center gap-4 text-center">
           <h2 className="text-4xl font-bold md:text-6xl">
             {t("h2-experience")}
@@ -136,7 +140,6 @@ export default function AboutPage({
 
           <p className="max-w-4xl text-lg leading-relaxed">
             {t("experience-description")}
-            {/*  "experience-description":"experience-description": "En 2007, nació el primer clon de Ciruelo, el toro Gran Campeón Macho Palermo de la Raza Brangus Colorado 2006, marcando un hito en nuestra trayectoria. Este logro nos llevó a fundar Clonargen Biotech en 2011, convirtiéndonos en la primera compañía Argentina especializada en clonación equina. En 2013, celebramos otro éxito con el nacimiento del Clon 01 de Hannah Montana, primero de la raza Polo Argentino en el país." */}
           </p>
         </div>
         <div className="flex flex-col gap-20 py-6 md:py-12">
@@ -163,12 +166,11 @@ export default function AboutPage({
             <span className="text-base font-light">{t("hannah-montana")}</span>
           </div>
         </div>
-      </section>
-
-      
+      </section> */}
+      {/* end experience */}
 
       {/* statistics */}
-      <section className="py-16 md:py-24">
+      {/* <section className="py-16 md:py-24">
         <div className="flex flex-col gap-8 lg:flex-row">
           <div className="text-center lg:max-w-lg lg:text-left">
             <span className="text-6xl font-bold text-primary md:text-7xl">
@@ -216,7 +218,7 @@ export default function AboutPage({
             </div>
           </section>
         </div>
-      </section>
+      </section> */}
 
       <section className="flex flex-col justify-between gap-20 py-16 md:py-24">
         <div className="flex flex-col gap-20 lg:flex-row">
@@ -292,12 +294,15 @@ export default function AboutPage({
                 <CardTitle className="text-lg font-bold text-accent md:text-2xl">
                   {t("mucci-title")}
                 </CardTitle>
-                <CardDescription className="text-muted flex flex-row items-center gap-2">
-                  <Link 
-                    href="https://www.linkedin.com/in/nicol%C3%A1s-mucci-747403b2/" 
+                <CardDescription className="flex flex-row items-center gap-2 text-muted">
+                  <Link
+                    href="https://www.linkedin.com/in/nicol%C3%A1s-mucci-747403b2/"
                     target="_blank"
                     className="flex flex-row items-center gap-2"
-                  ><IconBrandLinkedinFilled className="text-primary" />{t("mucci-description")}</Link> 
+                  >
+                    <IconBrandLinkedinFilled className="text-primary" />
+                    {t("mucci-description")}
+                  </Link>
                 </CardDescription>
               </div>
             </CardHeader>
@@ -320,11 +325,14 @@ export default function AboutPage({
                   {t("kiser-title")}
                 </CardTitle>
                 <CardDescription>
-                  <Link 
-                    href="https://www.linkedin.com/in/kaiser-german-55b56335/" 
+                  <Link
+                    href="https://www.linkedin.com/in/kaiser-german-55b56335/"
                     target="_blank"
                     className="flex flex-row items-center gap-2"
-                  ><IconBrandLinkedin className="text-primary" />{t("kiser-description")}</Link> 
+                  >
+                    <IconBrandLinkedin className="text-primary" />
+                    {t("kiser-description")}
+                  </Link>
                 </CardDescription>
               </div>
             </CardHeader>
@@ -381,7 +389,7 @@ export default function AboutPage({
       {/* partners */}
       <section className="flex flex-col gap-8 py-16 md:py-24">
         <div className="flex w-full flex-col items-center justify-center gap-4 text-center">
-          <h2 className="text-5xl font-bold md:text-6xl max-w-6xl">
+          <h2 className="max-w-6xl text-5xl font-bold md:text-6xl">
             {t("partnerships-title")}
           </h2>
           <p className="max-w-4xl text-lg leading-relaxed md:text-left">
@@ -485,20 +493,26 @@ export default function AboutPage({
       </section>
 
       {/* success stories */}
-      <section className="flex flex-col gap-8 py-16 max-w-6xl mx-auto">
+      <section className="mx-auto flex max-w-6xl flex-col gap-8 py-16">
         <div className="flex w-full flex-col items-center justify-center gap-4 text-center">
           <h2 className="text-4xl font-bold md:text-6xl">
             {t("success-stories-title")}
           </h2>
-          <div className="flex max-w-4xl flex-col gap-4 text-justify text-lg leading-relaxed md:text-left mt-6">
-          <p className="max-w-4xl whitespace-pre-line text-lg leading-relaxed">
-            {t("success-stories-description")}
-          </p>
-            <h3 className="text-xl font-bold">{t("success-stories-p1-title")}</h3>
+          <div className="mt-6 flex max-w-4xl flex-col gap-4 text-justify text-lg leading-relaxed md:text-left">
+            <p className="max-w-4xl whitespace-pre-line text-lg leading-relaxed">
+              {t("success-stories-description")}
+            </p>
+            <h3 className="text-xl font-bold">
+              {t("success-stories-p1-title")}
+            </h3>
             <p className="whitespace-pre-line">{t("success-stories-p1")}</p>
-            <h3 className="text-xl font-bold">{t("success-stories-p2-title")}</h3>
+            <h3 className="text-xl font-bold">
+              {t("success-stories-p2-title")}
+            </h3>
             <p className="whitespace-pre-line">{t("success-stories-p2")}</p>
-            <h3 className="text-xl font-bold">{t("success-stories-p3-title")}</h3>
+            <h3 className="text-xl font-bold">
+              {t("success-stories-p3-title")}
+            </h3>
             <p className="whitespace-pre-line">{t("success-stories-p3")}</p>
           </div>
           {/* boton a la pagina de servicios */}

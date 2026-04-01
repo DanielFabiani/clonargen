@@ -18,6 +18,7 @@ import {
 import { IconCopy, IconQuotes } from "@tabler/icons-react";
 import CopyToClipboard from "@/components/copyToClipboard";
 import { VideosSection } from "@/components/videos-section";
+import NumberTicker from "@/components/ui/number-ticker";
 
 export default function HomePage({
   params: { locale },
@@ -103,6 +104,96 @@ export default function HomePage({
           />
         </div>
       </section>
+
+      {/* experience */}
+      <section className="flex flex-col gap-8 py-16 md:py-24">
+        <div className="flex w-full flex-col items-center justify-center gap-4 text-center">
+          <h2 className="text-4xl font-bold md:text-6xl">
+            {t("h2-experience")}
+          </h2>
+
+          <p className="max-w-4xl text-lg leading-relaxed">
+            {t("experience-description")}
+          </p>
+        </div>
+        <div className="flex flex-col gap-20 py-6 md:py-12">
+          <div className="mx-auto w-full max-w-3xl rounded-xl md:h-[400px]">
+            <Image
+              src="/about/ciruelo.webp"
+              alt={t("ciruelo-image-alt")}
+              width={700}
+              height={500}
+              className="h-full w-full rounded-xl object-cover object-center md:aspect-video"
+            />
+            <span className="text-base font-light">
+              {t("ciruelo-image-alt")}
+            </span>
+          </div>
+          <div className="mx-auto w-full max-w-3xl rounded-xl md:h-[400px]">
+            <Image
+              src="/about/hannah.webp"
+              alt={t("hannah-montana")}
+              width={700}
+              height={500}
+              className="h-full w-full rounded-xl object-cover object-center md:aspect-square"
+            />
+            <span className="text-base font-light">{t("hannah-montana")}</span>
+          </div>
+        </div>
+      </section>
+      {/* end experience */}
+
+      {/* statistics */}
+      <section className="py-16 md:py-24">
+        <div className="flex flex-col justify-center gap-8 lg:flex-row">
+          <div className="text-center lg:max-w-lg lg:text-left">
+            <span className="text-6xl font-bold text-primary md:text-7xl">
+              {t("statistics-title")}
+            </span>
+          </div>
+
+          <section className="flex flex-col items-center justify-center sm:flex-row md:gap-20 lg:flex-col lg:items-start">
+            <div className="flex flex-col items-center justify-between gap-14 py-6 md:items-start md:py-0 lg:flex-row">
+              <div className="">
+                <p className="text-8xl font-extrabold">
+                  <NumberTicker value={200} />
+                </p>
+                <p className="max-w-56 text-wrap text-base">
+                  {t("statistics-clone")}
+                </p>
+              </div>
+              <div className="">
+                <p className="text-8xl font-extrabold">
+                  +<NumberTicker value={35} />%
+                </p>
+                <p className="max-w-56 text-wrap text-base">
+                  {t("statistics-growth")}
+                </p>
+              </div>
+            </div>
+
+            <div className="flex flex-col items-center justify-between gap-14 py-6 md:py-0 lg:flex-row lg:items-start">
+              <div className="">
+                <p className="text-8xl font-extrabold">
+                  <NumberTicker value={32} />%
+                </p>
+                <p className="max-w-56 text-wrap text-base">
+                  {t("statistics-growth-rate")}
+                </p>
+              </div>
+              <div className="">
+                <p className="text-8xl font-extrabold">
+                  <NumberTicker value={85} />%
+                </p>
+                <p className="max-w-56 text-wrap text-base">
+                  {t("statistics-birthing-success")}
+                </p>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+      {/* statistics end */}
 
       {/* Videos section */}
       <VideosSection />

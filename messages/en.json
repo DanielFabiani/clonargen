@@ -15,11 +15,11 @@
     "home": "Home",
     "about-us": "About us",
     "our-services": "Our services",
-    "contact": "Contact"
+    "contact": "Contact us"
   },
   "footer": {
     "rights": "All rights reserved.",
-    "created-by": "Created by Daniel Fabiani, 2024"
+    "created-by": "Created by KOA STUDIO"
   },
   "HomePage": {
     "h2-experience": "Real-life cases of cloning",
@@ -33,7 +33,7 @@
     "statistics-birthing-success": "Birthing success.",
     "lideres-title": "Leading",
     "hero-h1-title": "equine cloning",
-    "hero-description": "We are a pioneering team of professionals in equine cloning, genetic editing of horses, and genetic banking, with over 50 scientific publications and international partnerships. We are dedicated to preserving and enhancing the legacy of horses with exceptional genetic traits.",
+    "hero-description": "Clonargen  Biotech is a pioneering team of professionals in equine cloning, genetic editing of horses, and genetic banking, with over 50 scientific publications and international partnerships. We are dedicated to preserving and enhancing the legacy of horses with exceptional genetic traits.",
     "20-years-title": "20 year",
     "20-years-subtitle": "of expertise in equine cloning",
     "20-years-description": "In 2007, we successfully cloned Ciruelo, the 2006 Palermo Grand Champion Bull of the Brangus Colorado breed, marking a key milestone in our equine cloning journey. This breakthrough led to the establishment of Clonargen Biotech in 2011, making us Argentina’s first horse cloning company. In 2013, we further cemented our leadership with the birth of Clone 01 of Hannah Montana, the first Polo Argentino horse clone. \n \nWith over 20 years of expertise in horse cloning, animal cloning, and genetic material preservation, we have significantly impacted horse breeding and supported horse breeders in developing elite horses. Our advanced embryo cryopreservation and genetic editing techniques ensure a substantial genetic impact within the equine industry, fostering the creation of horses with exceptional genetic characteristics for future generations.",
@@ -180,7 +180,7 @@
     "distribution-description": "Thanks to our strategic agreements, we offer our services in any country. \nToday, there are no borders or geographical point where we cannot offer our services with guaranteed compliance. The service is offered from and to any place in the world. \nThe wide variety of agreements and arrangements guarantee the availability of the technology to generate or initiate the production of genetic banks with which to ensure the integrity of the genetic material of interest. \nThe availability of facilities to generate clones, breed them and train them to be handled in long distance transports (inside and outside the country) guarantee delivery regardless of the location."
   },
   "ContactPage": {
-    "contact-title": "Ready to contact us?",
+    "contact-title": "Contact us",
     "write-us": "Write us at",
     "phone": "Phone",
     "email": "Email",
@@ -196,7 +196,7 @@
     "open-map": "Open in maps"
   },
   "VideosSection": {
-    "titleVideo1": "Equine Cloning Process Cell Collection and Preservation",
-    "titleVideo2": "Equine Cloning Process Embryo Production"
+    "titleVideo1": "Cell Collection and Preservation",
+    "titleVideo2": "Embryo Production"
   }
 }

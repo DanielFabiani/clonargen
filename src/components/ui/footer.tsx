@@ -19,17 +19,16 @@ export const Footer = () => {
       <div className="flex w-full flex-col-reverse items-center justify-between text-sm lg:flex-row">
         <Link
           href={"/"}
-          className="flex flex-col items-center gap-2 py-2 text-sm font-semibold lg:flex-row lg:justify-center lg:py-0"
+          className="flex flex-col items-center py-2 text-sm font-semibold lg:flex-row lg:justify-center lg:py-0"
         >
           <Image
-            src={"/logo/clg-logo-gris.png"}
-            className="h-7 w-7 object-cover object-center"
+            src={"/logo/clg-logo-completo.png"}
+            className="h-12 w-full object-contain object-center"
             alt="logo"
-            width={50}
-            height={50}
+            width={200}
+            height={200}
           />
-          Clonargen Biotech.
-          <span className="pl-1 text-xs font-light">{t("rights")}</span>
+          {/* <span className="text-xs font-light">{t("rights")}</span> */}
         </Link>
 
         <div className="flex flex-col gap-2 lg:flex-row lg:gap-4">
@@ -57,15 +56,6 @@ export const Footer = () => {
                 <IconBrandFacebook size={18} />
               </Link>
             </Button>
-            <Button variant={"outline"} asChild size={"icon"}>
-              <Link
-                href={"https://www.instagram.com/"}
-                target="_blank"
-                rel="noopener noreferrer"
-              >
-                <IconBrandLinkedin size={18} />
-              </Link>
-            </Button>
           </div>
         </div>
       </div>
@@ -75,7 +65,7 @@ export const Footer = () => {
           href={"https://danielfabiani.vercel.app/"}
           target="_blank"
           rel="noopener noreferrer"
-          className="text-center text-xs text-foreground/50 hover:text-foreground"
+          className="text-center text-xs text-foreground/30 hover:text-foreground/50"
         >
           {t("created-by")}
         </Link>

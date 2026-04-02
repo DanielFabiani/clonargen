@@ -18,7 +18,7 @@
   },
   "footer": {
     "rights": "Todos los derechos reservados.",
-    "created-by": "Creado por Daniel Fabiani, 2024"
+    "created-by": "Creado por KOA STUDIO"
   },
   "HomePage": {
     "h2-experience": "Casos reales de clonación",
@@ -32,7 +32,7 @@
     "statistics-birthing-success": "De eficiencia en los partos.",
     "lideres-title": "Líderes",
     "hero-h1-title": "en clonación equina",
-    "hero-description": "Somos un equipo de profesionales pionero en clonación equina, edición genética de caballos y banco genético, con más de 50 publicaciones científicas y alianzas internacionales. Dedicados a preservar y mejorar el legado de caballos con características genéticas excepcionales.",
+    "hero-description": "Clonargen Biotech es un equipo de profesionales pionero en clonación equina, edición genética de caballos y banco genético, con más de 50 publicaciones científicas y alianzas internacionales. Dedicados a preservar y mejorar el legado de caballos con características genéticas excepcionales.",
     "20-years-title": "20 AÑOS",
     "20-years-subtitle": "de experiencia en clonación animal",
     "20-years-description": "Desde 2007, hemos sido pioneros en el campo de la clonación equina. Ese año, nació el primer clon de Ciruelo, el toro Gran Campeón Macho Palermo de la Raza Brangus Colorado 2006, marcando un hito en nuestra trayectoria. Este éxito nos impulsó a fundar Clonargen Biotech en 2011, convirtiéndonos en la primera compañía argentina especializada en clonación de caballos y edición genética equina. En 2013, logramos otro avance histórico con el nacimiento del Clon 01 de Hannah Montana, el primer clon de la raza Polo Argentino obtenido por clonación. Este hecho no solo consolidó nuestro banco genético y nuestro liderazgo en la biotecnología equina, sino que también nos posicionó como la primera empresa en clonar caballos de polo en Argentina, un logro innegable que marca la diferencia en nuestra historia.",
@@ -46,7 +46,7 @@
     "about-button-title": "Nosotros",
     "services-button-title": "Nuestros servicios",
     "quote": "Para Clonargen Biotech, cada caballo es una historia para escuchar, pero fundamentalmente una nueva por contar.",
-    "quote-sub": "de pasión en el proceso.",
+    "quote-sub": "pasión en el proceso.",
     "partnerships": "Convenios",
     "partnerships-description": "Somos la máquina del tiempo que pone en el futuro lo mejor del pasado.",
     "card-title-1": "Contribuciones científicas",
@@ -181,9 +181,9 @@
     "distribution-description": "Gracias a nuestros convenios estratégicos, ofrecemos servicios en cualquier país, eliminando fronteras y garantizando el cumplimiento en cualquier punto geográfico. \n \nNuestra red de acuerdos asegura la disponibilidad de tecnología para crear o iniciar la producción de bancos genéticos, preservando la integridad del material genético de interés. \nAdemás, contamos con instalaciones especializadas para la generación de clones, su crianza y entrenamiento, lo que permite su manejo y transporte tanto a nivel nacional como internacional, asegurando entregas eficientes en cualquier ubicación."
   },
   "ContactPage": {
-    "contact-title": "¿Listo para contactarnos?",
-    "write-us": "Escríbanos a",
-    "contact-us": "Contact us",
+    "contact-title": "Contáctanos",
+    "write-us": "Escribinos a",
+    "contact-us": "Contactanos",
     "phone": "Teléfono",
     "email": "Email",
     "follow-us": "Síguenos en",
@@ -198,7 +198,7 @@
     "open-map": "Abrir en Maps"
   },
   "VideosSection": {
-    "titleVideo1": "Proceso de Clonación Equina Obtención y Preservación Celular",
-    "titleVideo2": "Proceso de Clonación Equina Producción Embrionaria"
+    "titleVideo1": "Obtención y Preservación Celular",
+    "titleVideo2": "Producción Embrionaria"
   }
 }

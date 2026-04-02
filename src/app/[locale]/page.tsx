@@ -229,15 +229,16 @@ export default function HomePage({
           <IconQuotes className="h-16 w-16 text-accent" />
           {t("quote")}
         </h3>
-        <span className="text-8xl font-extrabold text-accent md:text-9xl">
+        <span className="text-5xl font-extrabold text-accent md:text-8xl">
           100%
         </span>
-        <span className="-mt-8 text-base font-light md:text-xl">
+        <span className="mx-auto -mt-4 w-full max-w-2xl text-2xl font-semibold md:text-4xl">
           {t("quote-sub")}
         </span>
       </section>
+
       {/* Research and Academic Partnerships */}
-      <section className="flex flex-col gap-8 py-16 md:py-24">
+      {/* <section className="flex flex-col gap-8 py-16 md:py-24">
         <div className="flex w-full flex-col items-center justify-center gap-8">
           <h2 className="max-w-3xl text-center text-4xl font-bold md:text-6xl">
             {t("partnerships")}
@@ -252,7 +253,6 @@ export default function HomePage({
               <CardTitle className="text-lg font-bold text-accent md:text-2xl">
                 {t("card-title-1")}
               </CardTitle>
-              {/* <CardDescription>Card Description</CardDescription> */}
             </CardHeader>
             <CardContent className="h-4/5 hyphens-auto text-justify text-lg">
               {t("card-content-1")}
@@ -268,7 +268,6 @@ export default function HomePage({
               <CardTitle className="text-lg font-bold text-accent md:text-2xl">
                 {t("card-title-2")}
               </CardTitle>
-              {/* <CardDescription>Card Description</CardDescription> */}
             </CardHeader>
             <CardContent className="h-4/5 hyphens-auto text-justify text-lg">
               {t("card-content-2")}
@@ -284,7 +283,6 @@ export default function HomePage({
               <CardTitle className="text-lg font-bold text-accent md:text-2xl">
                 {t("card-title-3")}
               </CardTitle>
-              {/* <CardDescription>Card Description</CardDescription> */}
             </CardHeader>
             <CardContent className="h-4/5 hyphens-auto text-justify text-lg">
               {t("card-content-3")}
@@ -302,7 +300,6 @@ export default function HomePage({
               <CardTitle className="text-lg font-bold text-accent md:text-2xl">
                 {t("card-title-4")}
               </CardTitle>
-              {/* <CardDescription>Card Description</CardDescription> */}
             </CardHeader>
             <CardContent className="h-4/5 hyphens-auto text-justify text-lg">
               {t("card-content-4")}
@@ -321,10 +318,10 @@ export default function HomePage({
             </CardFooter>
           </Card>
         </div>
-      </section>
+      </section> */}
 
       {/* Impact and Philosophy */}
-      <section className="flex flex-col gap-8 py-16 md:py-24">
+      {/* <section className="flex flex-col gap-8 py-16 md:py-24">
         <div className="flex w-full flex-col items-center justify-between gap-8 lg:flex-row">
           <div className="text-left lg:max-w-lg">
             <h2 className="max-w-3xl pb-6 text-4xl font-bold md:text-6xl">
@@ -343,18 +340,18 @@ export default function HomePage({
               className="aspect-auto h-full w-full rounded-xl object-cover"
             />
           </div>
-          {/* mobile */}
+          
           <div className="py-6 md:hidden">
             <Image
               src="/home/Impact-and-Philosophy-mobile.webp"
-              alt="2O-Years-of-Cloning"
+              alt="2O-Years-of-Cloning mobile"
               width={1080}
               height={1350}
               className="aspect-auto h-full w-full rounded-xl object-cover"
             />
           </div>
         </div>
-      </section>
+      </section> */}
     </main>
   );
 }

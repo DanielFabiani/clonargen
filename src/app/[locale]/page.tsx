@@ -33,7 +33,7 @@ export default function HomePage({
     <main className="pt-2 md:mb-20">
       <HeroEffect />
 
-      {/* About */}
+      {/*//- About */}
       <section className="mt-10 flex flex-col gap-8 pb-16 md:py-24 lg:flex-row">
         <div className="space-y-5 lg:max-w-lg">
           <div className="flex flex-col text-center lg:text-left">
@@ -105,7 +105,7 @@ export default function HomePage({
         </div>
       </section>
 
-      {/* experience */}
+      {/*//- experience */}
       <section className="flex flex-col gap-8 py-16 md:py-24">
         <div className="flex w-full flex-col items-center justify-center gap-4 px-4 text-center">
           <h2 className="text-3xl font-bold md:text-5xl">
@@ -151,7 +151,7 @@ export default function HomePage({
       </section>
       {/* end experience */}
 
-      {/* statistics */}
+      {/* //-statistics */}
       <section className="py-16 md:py-24">
         <div className="flex flex-col justify-center gap-8 lg:flex-row">
           <div className="text-center lg:max-w-lg lg:text-left">
@@ -203,10 +203,10 @@ export default function HomePage({
       </section>
       {/* statistics end */}
 
-      {/* Videos section */}
+      {/*//- Videos section */}
       <VideosSection />
 
-      {/* Services */}
+      {/*//- Services */}
       <section className="flex flex-col gap-8 py-16 md:py-24">
         <div className="flex w-full flex-col items-center justify-center gap-4 text-center">
           <h2 className="text-4xl font-bold capitalize md:text-6xl">
@@ -237,7 +237,7 @@ export default function HomePage({
         </span>
       </section>
 
-      {/* Research and Academic Partnerships */}
+      {/* //- Research and Academic Partnerships */}
       {/* <section className="flex flex-col gap-8 py-16 md:py-24">
         <div className="flex w-full flex-col items-center justify-center gap-8">
           <h2 className="max-w-3xl text-center text-4xl font-bold md:text-6xl">
@@ -320,7 +320,7 @@ export default function HomePage({
         </div>
       </section> */}
 
-      {/* Impact and Philosophy */}
+      {/*//- Impact and Philosophy */}
       {/* <section className="flex flex-col gap-8 py-16 md:py-24">
         <div className="flex w-full flex-col items-center justify-between gap-8 lg:flex-row">
           <div className="text-left lg:max-w-lg">

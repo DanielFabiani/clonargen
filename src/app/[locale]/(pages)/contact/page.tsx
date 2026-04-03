@@ -10,10 +10,12 @@ import { ExternalLinkIcon } from "@radix-ui/react-icons";
 import {
   IconBrandFacebook,
   IconBrandInstagram,
+  IconBrandWhatsapp,
   IconCopy,
   IconMail,
 } from "@tabler/icons-react";
 import CopyToClipboard from "@/components/copyToClipboard";
+import ContactForm from "@/components/contact-form";
 
 export default function ContactPage({
   params: { locale },
@@ -36,19 +38,22 @@ export default function ContactPage({
         </div>
 
         <div className="flex w-full flex-col justify-center gap-6 py-8 md:py-12">
-          <div className="flex h-full w-full flex-col items-start justify-between gap-10 md:flex-row-reverse lg:gap-16">
-            <Image
+          <div className="flex h-full w-full flex-col items-start justify-end gap-10 md:flex-row-reverse md:gap-20">
+            {/* <Image
               src={`/contact.webp`}
               alt="cloning location"
               height="1920"
               width="1080"
               className="h-auto w-full max-w-lg rounded-xl object-cover shadow-md lg:max-w-[600px]"
-            />
+            /> */}
 
-            <div className="flex w-full flex-col gap-6 md:w-fit">
-              {/* <h2 className="text-center text-4xl font-bold md:text-left md:text-5xl">
+            {/* Contact Form */}
+            {/* <ContactForm /> */}
+
+            <div className="flex w-full flex-col gap-3 md:w-fit">
+              <h2 className="text-center text-3xl font-bold md:text-left md:text-4xl">
                 {t("write-us")}
-              </h2> */}
+              </h2>
               <div className="flex flex-col">
                 <span className="text-lg font-semibold">{t("email")}</span>
                 <Button variant={"link"} asChild className="w-fit p-0 text-lg">
@@ -77,14 +82,14 @@ export default function ContactPage({
                   <span className="text-lg font-semibold">
                     {t("follow-us")}
                   </span>
-                  <div className="flex justify-start gap-2 py-4 md:justify-start">
+                  <div className="flex justify-start gap-4 py-4 md:justify-start">
                     <Button variant={"outline"} asChild size={"icon"}>
                       <Link
                         href={"https://www.instagram.com/clonargen/"}
                         target="_blank"
                         rel="noopener noreferrer"
                       >
-                        <IconBrandInstagram size={20} />
+                        <IconBrandInstagram size={28} />
                       </Link>
                     </Button>
                     <Button variant={"outline"} asChild size={"icon"}>
@@ -93,19 +98,21 @@ export default function ContactPage({
                         target="_blank"
                         rel="noopener noreferrer"
                       >
-                        <IconBrandFacebook size={18} />
+                        <IconBrandFacebook size={28} />
                       </Link>
                     </Button>
                     {/* Poner aca el boton de WhatsApp */}
-                    {/* <Button variant={"outline"} asChild size={"icon"}>
+                    <Button variant={"outline"} asChild size={"icon"}>
                       <Link
-                        href={"https://www.instagram.com/"}
+                        href={
+                          "https://wa.me/5492266661306?text=Hola,%20quiero%20información%20sobre%20clonación%20equina"
+                        }
                         target="_blank"
                         rel="noopener noreferrer"
                       >
-                        <IconBrandLinkedin size={18} />
+                        <IconBrandWhatsapp size={28} />
                       </Link>
-                    </Button> */}
+                    </Button>
                   </div>
                 </div>
               </div>
@@ -113,8 +120,8 @@ export default function ContactPage({
           </div>
         </div>
         {/* Location section */}
-        <div className="flex w-full flex-col justify-center gap-6 py-8 md:py-12">
-          <div className="flex h-full w-full flex-col items-start justify-between gap-10 md:flex-row lg:gap-16">
+        <div className="flex w-full flex-col gap-6 py-8 md:py-12">
+          <div className="flex h-full w-full flex-col items-start justify-end gap-10 md:flex-row lg:gap-20">
             <div className="aspect-square w-full max-w-lg overflow-hidden rounded-xl shadow-md sm:aspect-video lg:aspect-[16/9] lg:max-w-[600px]">
               <iframe
                 src="https://maps.google.com/maps?q=Clonargen%20Biotech,%20Argentina&t=&z=14&ie=UTF8&output=embed"
@@ -126,8 +133,8 @@ export default function ContactPage({
               ></iframe>
             </div>
 
-            <div className="flex w-full flex-col gap-6 md:w-fit">
-              <h2 className="text-center text-4xl font-bold md:text-left md:text-5xl">
+            <div className="flex w-full flex-col gap-6 md:w-96">
+              <h2 className="text-center text-3xl font-bold md:text-left md:text-4xl">
                 {t("location-title")}
               </h2>
               <p className="max-w-2xl text-left text-base md:text-lg">
@@ -136,9 +143,9 @@ export default function ContactPage({
 
               <div className="flex flex-col gap-10 md:gap-6">
                 <div className="flex flex-col gap-2">
-                  <span className="text-lg font-semibold">
+                  {/* <span className="text-lg font-semibold">
                     {t("address-title")}
-                  </span>
+                  </span> */}
                   <span>{t("address-description")}</span>
                   <Button
                     asChild

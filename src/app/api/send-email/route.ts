@@ -20,7 +20,7 @@ export async function POST(request: Request) {
       port: 465,
       secure: true, // true para 465, false para otros puertos
       auth: {
-        user: process.env.EMAIL_USER, // Tu correo de Google Workspace (ej. info@clonargen.com)
+        user: process.env.EMAIL_USER, // correo de Google Workspace (ej. info@clonargen.com)
         pass: process.env.EMAIL_PASS, // IMPORTANTE: Generar una "Contraseña de aplicación" en Google
       },
     });

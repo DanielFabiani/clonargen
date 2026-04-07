@@ -198,5 +198,24 @@
   "VideosSection": {
     "titleVideo1": "Cell Collection and Preservation",
     "titleVideo2": "Embryo Production"
+  },
+  "FAQSection": {
+    "title": "Frequently Asked Questions",
+    "q1": "How much does it cost to clone a horse in Argentina?",
+    "a1": "Each cloning project requires an individual technical evaluation. The investment varies according to the characteristics of the case and the services involved, which include cell culture and preservation, embryo production, transfer, and gestation.\n\nOur team provides personalized advice to determine the scope and stages of the process in each situation.",
+    "q2": "How is a horse cloned in Argentina?",
+    "a2": "Equine cloning is performed using somatic cell nuclear transfer technique.\n\nA tissue sample is obtained from the donor animal, its cells are cultured, and its genetic material is transferred to a previously enucleated egg. The resulting embryo develops in the laboratory and is then transferred to a recipient mare for gestation.\n\nAt Clonargen, the process is carried out in specialized laboratories under validated scientific protocols.",
+    "q3": "How successful is horse cloning?",
+    "a3": "For us, success in horse cloning goes far beyond the mere technical efficiency of the biological process in the laboratory. Our fundamental goal is the exact fulfillment of your project, guaranteeing the highest quality standards and delivering the requested number of specimens. We have a team of excellence, but we consider that the true metric of our success lies in the trust, support, and absolute satisfaction of our clients in preserving their legacy.",
+    "q4": "Is it legal to clone horses in Argentina?",
+    "a4": "Yes, equine cloning is legal in Argentina. All our processes are carried out within the framework of a biotechnology center duly authorized by the corresponding national regulatory entities, which guarantees the biosecurity, traceability, and legal certainty of the procedure.\nIt should be noted that legislation on the registration and records of cloned animals is the exclusive competence of the associations of each breed or sports discipline. Such regulation is independent of the technical and sanitary authorization of our center.",
+    "q5": "Does the cloned horse have the same personality as the original?",
+    "a5": "The clone possesses the same genotype (DNA) as the donor animal, which ensures genetic identity and equivalent physical potential.\n\nHowever, and although behavior and personality are also influenced by the environment, management, and training, in many cases they share behavioral traits with their founders.",
+    "q6": "Do you clone polo horses?",
+    "a6": "Yes, we are leaders and pioneers in the cloning of polo horses in Latin America. We have worked successfully with genetic lines of Palermo Open champions, allowing polo players to extend the athletic life of their best mares and stallions through high-performance genetic copies.",
+    "q7": "How long does it take for a cloned horse to be born?",
+    "a7": "The complete cycle takes a minimum of 12 months. This includes the initial laboratory stage (cell collection and culture), followed by the 11 natural months of gestation of the recipient mare. It is a biological process that we rigorously respect to ensure the health of the foal.",
+    "q8": "What is the difference between cloning and natural reproduction?",
+    "a8": "In natural reproduction, the DNA of two parents is mixed (50% each), generating unpredictable variability. Equine cloning replicates 100% of the genetic material of a single individual. It is the only tool that guarantees that the offspring keeps the exceptional genetic combinations of the original animal intact."
   }
 }

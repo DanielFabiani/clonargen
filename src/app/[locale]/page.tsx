@@ -19,6 +19,7 @@ import { IconCopy, IconQuotes } from "@tabler/icons-react";
 import CopyToClipboard from "@/components/copyToClipboard";
 import { VideosSection } from "@/components/videos-section";
 import NumberTicker from "@/components/ui/number-ticker";
+import { FAQSection } from "@/components/faq-section";
 
 export default function HomePage({
   params: { locale },
@@ -352,6 +353,9 @@ export default function HomePage({
           </div>
         </div>
       </section> */}
+
+      {/* FAQs section */}
+      <FAQSection />
     </main>
   );
 }

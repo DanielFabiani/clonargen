@@ -200,5 +200,24 @@
   "VideosSection": {
     "titleVideo1": "Obtención y Preservación Celular",
     "titleVideo2": "Producción Embrionaria"
+  },
+  "FAQSection": {
+    "title": "Preguntas Frecuentes",
+    "q1": "¿Cuánto cuesta clonar un caballo en Argentina?",
+    "a1": "Cada proyecto de clonación requiere una evaluación técnica individual. La inversión varía según las características del caso y los servicios involucrados, que incluyen cultivo y preservación celular, producción embrionaria, transferencia y gestación.\n\nNuestro equipo brinda asesoramiento personalizado para determinar el alcance y las etapas del proceso en cada situación.",
+    "q2": "¿Cómo se clona un caballo en Argentina?",
+    "a2": "La clonación equina se realiza mediante la técnica de transferencia nuclear de células somáticas.\n\nSe obtiene una muestra de tejido del animal donante, se cultivan sus células y se transfiere su material genético a un óvulo previamente enucleado. El embrión resultante se desarrolla en laboratorio y luego es transferido a una yegua receptora para su gestación.\n\nEn Clonargen, el proceso se lleva a cabo en laboratorios especializados bajo protocolos científicos validados.",
+    "q3": "¿Qué tan exitosa es la clonación de caballos?",
+    "a3": "Para nosotros, el éxito en la clonación de caballos va mucho más allá de la mera eficiencia técnica del proceso biológico en el laboratorio. Nuestro objetivo fundamental es el cumplimiento exacto de su proyecto, garantizando los más altos estándares de calidad y entregando la cantidad de ejemplares solicitada. Contamos con un equipo de excelencia, pero consideramos que la verdadera métrica de nuestro éxito radica en la confianza, el respaldo y la absoluta conformidad de nuestros clientes al preservar su legado.",
+    "q4": "¿Es legal clonar caballos en Argentina?",
+    "a4": "Sí, la clonación equina es legal en Argentina. Todos nuestros procesos se desarrollan en el marco de un centro de biotecnología debidamente habilitado por los entes reguladores nacionales correspondientes, lo que garantiza la biosecurity, trazabilidad y seguridad jurídica del procedimiento.\nCabe destacar que la legislación sobre la inscripción y los registros de los animales clonados es competencia exclusiva de las asociaciones de cada raza o disciplina deportiva. Dicha reglamentación es independiente de la habilitación técnica y sanitaria de nuestro centro.",
+    "q5": "¿El caballo clonado tiene la misma personalidad que el original?",
+    "a5": "El clon posee el mismo genotipo (ADN) que el animal donante, lo que asegura identidad genética y potencial físico equivalente.\n\nSin embargo, y aunque el comportamiento y la personalidad también están influenciados por el ambiente, el manejo y el entrenamiento, en muchos casos comparten rasgos conductuales con sus fundadores.",
+    "q6": "¿Clonan caballos de polo?",
+    "a6": "Sí, somos líderes y pioneros en la clonación de caballos de polo en América Latina. Hemos trabajado exitosamente con líneas genéticas de campeones del Abierto de Palermo, permitiendo a los polistas extender la vida deportiva de sus mejores yeguas y padrillos a través de copias genéticas de alto rendimiento.",
+    "q7": "¿Cuánto tiempo tarda en nacer un caballo clonado?",
+    "a7": "El ciclo completo toma un mínimo de 12 meses. Esto incluye la etapa inicial de laboratorio (recolección y cultivo celular), seguida de los 11 meses naturales de gestación de la yegua receptora. Es un proceso biológico que respetamos rigurosamente para asegurar la salud del potrillo.",
+    "q8": "¿Qué diferencia hay entre clonar y la reproducción natural?",
+    "a8": "En la reproducción natural se mezcla el ADN de dos padres (50% cada uno), generando variabilidad impredecible. La clonación equina replica el 100% del material genético de un solo individuo. Es la única herramienta que garantiza que el descendiente mantenga intactas las combinaciones genéticas excepcionales del animal original."
   }
 }

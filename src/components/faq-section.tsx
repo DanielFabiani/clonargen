@@ -20,7 +20,7 @@ export function FAQSection() {
 
   return (
     <section className="flex flex-col items-center justify-center gap-8 py-16 md:py-24">
-      <h2 className="text-center text-4xl font-bold md:text-6xl text-primary">
+      <h2 className="text-center text-4xl font-bold text-primary md:text-6xl">
         {t("title")}
       </h2>
       <div className="w-full max-w-4xl space-y-4 px-4">
@@ -36,12 +36,14 @@ function FAQItem({ question, answer }: { question: string; answer: string }) {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
-    <div className="rounded-xl border border-primary/[0.4] bg-[#141b26] overflow-hidden transition-colors hover:border-primary/[0.6]">
+    <div className="overflow-hidden rounded-xl border border-primary/[0.4] bg-[#141b26] transition-colors hover:border-primary/[0.6]">
       <button
         onClick={() => setIsOpen(!isOpen)}
         className="flex w-full items-center justify-between p-6 text-left focus:outline-none"
       >
-        <span className="text-lg font-semibold md:text-xl pr-4">{question}</span>
+        <span className="pr-4 text-lg font-semibold md:text-xl">
+          {question}
+        </span>
         <motion.div
           animate={{ rotate: isOpen ? 180 : 0 }}
           transition={{ duration: 0.3 }}
@@ -59,7 +61,7 @@ function FAQItem({ question, answer }: { question: string; answer: string }) {
             transition={{ duration: 0.3, ease: "easeInOut" }}
             className="overflow-hidden"
           >
-            <div className="p-6 pt-0 text-sm leading-relaxed text-muted-foreground md:text-base border-t border-white/10 whitespace-pre-wrap">
+            <div className="whitespace-pre-wrap border-t border-white/10 p-6 pt-2 text-sm leading-relaxed text-muted-foreground md:text-base">
               {answer}
             </div>
           </motion.div>

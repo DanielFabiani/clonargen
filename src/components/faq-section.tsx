@@ -20,10 +20,10 @@ export function FAQSection() {
 
   return (
     <section className="flex flex-col items-center justify-center gap-8 py-16 md:py-24">
-      <h2 className="text-center text-4xl font-bold text-primary md:text-6xl">
+      <h2 className="text-center text-3xl font-bold md:text-5xl">
         {t("title")}
       </h2>
-      <div className="w-full max-w-4xl space-y-4 px-4">
+      <div className="w-full max-w-3xl space-y-3 px-4">
         {faqs.map((faq, index) => (
           <FAQItem key={index} question={faq.question} answer={faq.answer} />
         ))}
@@ -39,9 +39,9 @@ function FAQItem({ question, answer }: { question: string; answer: string }) {
     <div className="overflow-hidden rounded-xl border border-primary/[0.4] bg-[#141b26] transition-colors hover:border-primary/[0.6]">
       <button
         onClick={() => setIsOpen(!isOpen)}
-        className="flex w-full items-center justify-between p-6 text-left focus:outline-none"
+        className="flex w-full items-center justify-between p-4 text-left focus:outline-none"
       >
-        <span className="pr-4 text-lg font-semibold md:text-xl">
+        <span className="pr-4 text-base font-semibold md:text-lg">
           {question}
         </span>
         <motion.div
@@ -61,7 +61,7 @@ function FAQItem({ question, answer }: { question: string; answer: string }) {
             transition={{ duration: 0.3, ease: "easeInOut" }}
             className="overflow-hidden"
           >
-            <div className="whitespace-pre-wrap border-t border-white/10 p-6 pt-2 text-sm leading-relaxed text-muted-foreground md:text-base">
+            <div className="whitespace-pre-wrap border-t border-white/10 p-4 pt-2 text-sm font-light leading-relaxed text-muted-foreground md:text-base">
               {answer}
             </div>
           </motion.div>

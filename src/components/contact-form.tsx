@@ -62,7 +62,7 @@ export default function ContactForm({ className }: { className?: string }) {
   return (
     <div
       className={cn(
-        "w-full max-w-2xl rounded-xl border border-border bg-card p-6 shadow-md md:p-8",
+        "w-full rounded-xl border border-border bg-card p-6 shadow-md md:p-8",
         className,
       )}
     >

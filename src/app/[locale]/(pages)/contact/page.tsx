@@ -29,32 +29,23 @@ export default function ContactPage({
   return (
     <section className="mx-auto max-w-6xl md:mb-20">
       <section className="flex flex-col gap-20 py-12 md:pb-16">
-        <div className="flex w-full items-center justify-center">
-          <div className="flex h-full max-w-5xl items-center justify-center py-0">
-            <p className="bg-gradient-to-b from-neutral-200 to-neutral-500 bg-clip-text pb-4 text-4xl font-bold text-transparent sm:text-6xl lg:pb-8">
-              {t("contact-title")}
-            </p>
-          </div>
-        </div>
-
-        <div className="flex w-full flex-col justify-center gap-6 py-8 md:py-12">
-          <section className="flex h-full w-full flex-col items-start justify-between gap-10 md:flex-row-reverse">
-            {/* <Image
-              src={`/contact.webp`}
-              alt="cloning location"
-              height="1920"
-              width="1080"
-              className="h-auto w-full max-w-lg rounded-xl object-cover shadow-md lg:max-w-[600px]"
-            /> */}
-
+        <div className="flex w-full flex-col justify-center gap-6 pb-8">
+          <section className="flex h-full w-full flex-col items-center justify-between gap-10 md:flex-row md:items-start">
             {/* Contact Form */}
-            <ContactForm />
+            <ContactForm className="md:w-3/5 lg:w-2/3" />
             {/* textos de contacto */}
-            <div className="flex h-full w-full flex-col gap-20">
+            <div className="flex h-full w-full flex-col gap-20 md:w-2/5 lg:w-1/3">
               <div className="flex w-full flex-col gap-3 md:w-fit">
-                <h2 className="text-center text-3xl font-bold md:text-left md:text-4xl">
+                {/* <h2 className="text-center text-3xl font-bold md:text-left md:text-4xl">
                   {t("write-us")}
-                </h2>
+                </h2> */}
+                <div className="flex w-full items-center justify-center">
+                  <div className="flex h-full max-w-5xl items-center justify-center py-0">
+                    <p className="bg-gradient-to-b from-neutral-200 to-neutral-500 bg-clip-text text-4xl font-bold text-transparent sm:text-6xl">
+                      {t("contact-title")}
+                    </p>
+                  </div>
+                </div>
                 <div className="flex flex-col">
                   <span className="text-lg font-semibold">{t("email")}</span>
                   <Button

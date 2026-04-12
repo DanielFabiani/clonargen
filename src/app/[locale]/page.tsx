@@ -106,52 +106,6 @@ export default function HomePage({
         </div>
       </section>
 
-      {/*//- experience */}
-      <section className="flex flex-col gap-8 py-16 md:py-24">
-        <div className="flex w-full flex-col items-center justify-center gap-4 px-4 text-center">
-          <h2 className="text-3xl font-bold md:text-5xl">
-            {t("h2-experience")}
-          </h2>
-
-          <p className="max-w-4xl text-sm leading-relaxed text-muted-foreground md:text-base">
-            {t("experience-description")}
-          </p>
-        </div>
-        <div className="mx-auto grid w-full max-w-6xl grid-cols-1 gap-6 py-6 md:grid-cols-2 md:py-12">
-          <div className="flex flex-col overflow-hidden rounded-xl border border-primary/[0.4] bg-[#141b26]">
-            <div className="relative aspect-[4/3] w-full border-b border-white/10">
-              <Image
-                src="/about/ciruelo.webp"
-                alt={t("ciruelo-image-alt")}
-                fill
-                className="object-cover object-center"
-              />
-            </div>
-            <div className="p-6 md:p-8">
-              <p className="text-center text-sm leading-relaxed text-muted-foreground md:text-base">
-                {t("ciruelo-image-alt")}
-              </p>
-            </div>
-          </div>
-          <div className="flex flex-col overflow-hidden rounded-xl border border-primary/[0.4] bg-[#141b26]">
-            <div className="relative aspect-[4/3] w-full border-b border-white/10">
-              <Image
-                src="/about/hannah.webp"
-                alt={t("hannah-montana")}
-                fill
-                className="object-cover object-center"
-              />
-            </div>
-            <div className="p-6 md:p-8">
-              <p className="text-center text-sm leading-relaxed text-muted-foreground md:text-base">
-                {t("hannah-montana")}
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-      {/* end experience */}
-
       {/* //-statistics */}
       <section className="py-16 md:py-24">
         <div className="flex flex-col justify-center gap-8 lg:flex-row">
@@ -204,16 +158,92 @@ export default function HomePage({
       </section>
       {/* statistics end */}
 
+      {/*//- experience */}
+      <section className="flex flex-col gap-8 py-16 md:py-12">
+        <div className="flex w-full flex-col items-center justify-center gap-4 px-4 text-center">
+          <h2 className="text-3xl font-bold md:text-5xl">
+            {t("h2-experience")}
+          </h2>
+
+          <p className="max-w-4xl text-sm leading-relaxed text-muted-foreground md:text-base">
+            {t("experience-description")}
+          </p>
+        </div>
+        <div className="mx-auto grid w-full max-w-6xl grid-cols-1 gap-6 py-6 md:grid-cols-4 md:py-12">
+          <div className="flex flex-col overflow-hidden rounded-xl border border-primary/[0.4] bg-[#141b26]">
+            <div className="relative aspect-[4/3] w-full border-b border-white/10">
+              <Image
+                src="/about/ciruelo.webp"
+                alt={t("ciruelo-image-alt")}
+                fill
+                className="object-cover object-center"
+              />
+            </div>
+            <div className="p-6 md:p-8">
+              <p className="text-center text-sm leading-relaxed text-muted-foreground md:text-base">
+                {t("ciruelo-image-alt")}
+              </p>
+            </div>
+          </div>
+          <div className="flex flex-col overflow-hidden rounded-xl border border-primary/[0.4] bg-[#141b26]">
+            <div className="relative aspect-[4/3] w-full border-b border-white/10">
+              <Image
+                src="/about/hannah.webp"
+                alt={t("hannah-montana")}
+                fill
+                className="object-cover object-center"
+              />
+            </div>
+            <div className="p-6 md:p-8">
+              <p className="text-center text-sm leading-relaxed text-muted-foreground md:text-base">
+                {t("hannah-montana")}
+              </p>
+            </div>
+          </div>
+          <div className="flex flex-col overflow-hidden rounded-xl border border-primary/[0.4] bg-[#141b26]">
+            <div className="relative aspect-[4/3] w-full border-b border-white/10">
+              <Image
+                src="/about/ciruelo.webp"
+                alt={t("ciruelo-image-alt")}
+                fill
+                className="object-cover object-center"
+              />
+            </div>
+            <div className="p-6 md:p-8">
+              <p className="text-center text-sm leading-relaxed text-muted-foreground md:text-base">
+                {t("ciruelo-image-alt")}
+              </p>
+            </div>
+          </div>
+          <div className="flex flex-col overflow-hidden rounded-xl border border-primary/[0.4] bg-[#141b26]">
+            <div className="relative aspect-[4/3] w-full border-b border-white/10">
+              <Image
+                src="/about/hannah.webp"
+                alt={t("hannah-montana")}
+                fill
+                className="object-cover object-center"
+              />
+            </div>
+            <div className="p-6 md:p-8">
+              <p className="text-center text-sm leading-relaxed text-muted-foreground md:text-base">
+                {t("hannah-montana")}
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      {/* end experience */}
+
       {/*//- Videos section */}
       <VideosSection />
 
       {/*//- Services */}
-      <section className="flex flex-col gap-8 py-16 md:py-24">
+      {/* <section className="flex flex-col gap-8 py-16 md:py-24">
         <div className="flex w-full flex-col items-center justify-center gap-4 text-center">
           <h2 className="text-4xl font-bold capitalize md:text-6xl">
             {t("services-title")}
           </h2>
-          {/* <span className="text-primary">for Equine Excellence</span> */}
+
           <p className="max-w-3xl whitespace-pre-wrap leading-relaxed">
             {t("services-description")}
           </p>
@@ -224,7 +254,10 @@ export default function HomePage({
         <div className="py-6 md:py-12">
           <ServicesBentoGrid />
         </div>
-      </section>
+      </section> */}
+      {/*//- end Services */}
+
+      {/*//- Quote */}
       <section className="mx-auto flex w-full flex-col gap-6 py-6 text-center md:pb-32 md:pt-12">
         <h3 className="mx-auto w-full max-w-2xl text-2xl font-semibold md:text-4xl">
           <IconQuotes className="h-16 w-16 text-accent" />
@@ -356,6 +389,16 @@ export default function HomePage({
 
       {/* FAQs section */}
       <FAQSection />
+
+      {/* CTA section */}
+      <section className="flex flex-col items-center justify-center gap-6 px-4 py-8 text-center md:py-2">
+        <h2 className="text-3xl font-bold md:text-4xl lg:max-w-3xl">
+          {t("cta-cloning-title")}
+        </h2>
+        <Button asChild variant="secondary" size="lg">
+          <Link href="/contact">{t("contact-button-title")}</Link>
+        </Button>
+      </section>
     </main>
   );
 }

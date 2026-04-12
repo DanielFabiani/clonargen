@@ -45,11 +45,11 @@ export function ServiceCards() {
       header: "/home/services/Genetic-Editing.webp",
     }, */
 
-    {
+    /* {
       title: t("distribution-title"),
       description: t("distribution-description"),
       header: "/home/services/Distribution-Channels.webp",
-    },
+    }, */
   ];
   return (
     <div className="mx-auto max-w-6xl px-2">

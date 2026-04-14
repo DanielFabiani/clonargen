@@ -107,10 +107,10 @@ export default function HomePage({
       </section>
 
       {/* //-statistics */}
-      <section className="py-16 md:py-24">
-        <div className="flex flex-col justify-center gap-8 lg:flex-row">
+      <section className="py-16 md:py-20">
+        <div className="flex flex-col justify-center gap-20 lg:flex-row">
           <div className="text-center lg:max-w-lg lg:text-left">
-            <span className="text-6xl font-bold text-primary md:text-7xl">
+            <span className="text-5xl font-bold text-primary md:text-7xl">
               {t("statistics-title")}
             </span>
           </div>
@@ -118,7 +118,7 @@ export default function HomePage({
           <section className="flex flex-col items-center justify-center sm:flex-row md:gap-20 lg:flex-col lg:items-start">
             <div className="flex flex-col items-center justify-between gap-14 py-6 md:items-start md:py-0 lg:flex-row">
               <div className="">
-                <p className="text-8xl font-extrabold">
+                <p className="text-7xl font-extrabold">
                   <NumberTicker value={200} />
                 </p>
                 <p className="max-w-56 text-wrap text-base">
@@ -126,7 +126,7 @@ export default function HomePage({
                 </p>
               </div>
               <div className="">
-                <p className="text-8xl font-extrabold">
+                <p className="text-7xl font-extrabold">
                   +<NumberTicker value={35} />%
                 </p>
                 <p className="max-w-56 text-wrap text-base">
@@ -137,7 +137,7 @@ export default function HomePage({
 
             <div className="flex flex-col items-center justify-between gap-14 py-6 md:py-0 lg:flex-row lg:items-start">
               <div className="">
-                <p className="text-8xl font-extrabold">
+                <p className="text-7xl font-extrabold">
                   <NumberTicker value={32} />%
                 </p>
                 <p className="max-w-56 text-wrap text-base">
@@ -145,7 +145,7 @@ export default function HomePage({
                 </p>
               </div>
               <div className="">
-                <p className="text-8xl font-extrabold">
+                <p className="text-7xl font-extrabold">
                   <NumberTicker value={85} />%
                 </p>
                 <p className="max-w-56 text-wrap text-base">

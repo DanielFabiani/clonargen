@@ -16,7 +16,7 @@ import {
   CardTitle,
 } from "@/components/ui/card";
 import { IconCopy, IconQuotes } from "@tabler/icons-react";
-import CopyToClipboard from "@/components/copyToClipboard";
+
 import { VideosSection } from "@/components/videos-section";
 import NumberTicker from "@/components/ui/number-ticker";
 import { FAQSection } from "@/components/faq-section";
@@ -270,122 +270,6 @@ export default function HomePage({
           {t("quote-sub")}
         </span>
       </section>
-
-      {/* //- Research and Academic Partnerships */}
-      {/* <section className="flex flex-col gap-8 py-16 md:py-24">
-        <div className="flex w-full flex-col items-center justify-center gap-8">
-          <h2 className="max-w-3xl text-center text-4xl font-bold md:text-6xl">
-            {t("partnerships")}
-          </h2>
-          <span className="max-w-2xl leading-relaxed">
-            {t("partnerships-description")}
-          </span>
-        </div>
-        <div className="grid grid-cols-1 gap-6 py-6 md:py-12 lg:grid-cols-3">
-          <Card className="flex flex-col border border-foreground bg-transparent">
-            <CardHeader className="h-1/5">
-              <CardTitle className="text-lg font-bold text-accent md:text-2xl">
-                {t("card-title-1")}
-              </CardTitle>
-            </CardHeader>
-            <CardContent className="h-4/5 hyphens-auto text-justify text-lg">
-              {t("card-content-1")}
-            </CardContent>
-            <CardFooter>
-              <Button asChild variant={"secondary"} className="w-full">
-                <Link href="/about">{t("about-button-title")}</Link>
-              </Button>
-            </CardFooter>
-          </Card>
-          <Card className="flex flex-col justify-between border border-foreground bg-transparent">
-            <CardHeader className="h-1/5">
-              <CardTitle className="text-lg font-bold text-accent md:text-2xl">
-                {t("card-title-2")}
-              </CardTitle>
-            </CardHeader>
-            <CardContent className="h-4/5 hyphens-auto text-justify text-lg">
-              {t("card-content-2")}
-            </CardContent>
-            <CardFooter>
-              <Button className="w-full" asChild>
-                <Link href="/contact">{t("contact-button-title")}</Link>
-              </Button>
-            </CardFooter>
-          </Card>
-          <Card className="flex flex-col justify-between border border-foreground bg-transparent">
-            <CardHeader className="h-1/5">
-              <CardTitle className="text-lg font-bold text-accent md:text-2xl">
-                {t("card-title-3")}
-              </CardTitle>
-            </CardHeader>
-            <CardContent className="h-4/5 hyphens-auto text-justify text-lg">
-              {t("card-content-3")}
-            </CardContent>
-            <CardFooter>
-              <Button asChild variant={"secondary"} className="w-full">
-                <Link href="/services" className="capitalize">
-                  {t("services-button-title")}
-                </Link>
-              </Button>
-            </CardFooter>
-          </Card>
-          <Card className="flex flex-col justify-between border border-foreground bg-transparent lg:col-span-3">
-            <CardHeader className="h-1/5">
-              <CardTitle className="text-lg font-bold text-accent md:text-2xl">
-                {t("card-title-4")}
-              </CardTitle>
-            </CardHeader>
-            <CardContent className="h-4/5 hyphens-auto text-justify text-lg">
-              {t("card-content-4")}
-            </CardContent>
-            <CardFooter className="pt-6 md:pt-0">
-              <CopyToClipboard
-                textToCopy="cinternas@rockpile.co"
-                textToast={t("copy")}
-                buttonVariant={"default"}
-                className="flex h-fit w-full max-w-md flex-wrap py-2 md:h-full md:w-fit md:flex-nowrap"
-              >
-                {t("internship-button-title")}{" "}
-                <span>cinternas@rockpile.co</span>
-                <IconCopy className="ml-3 h-5 w-5" />
-              </CopyToClipboard>
-            </CardFooter>
-          </Card>
-        </div>
-      </section> */}
-
-      {/*//- Impact and Philosophy */}
-      {/* <section className="flex flex-col gap-8 py-16 md:py-24">
-        <div className="flex w-full flex-col items-center justify-between gap-8 lg:flex-row">
-          <div className="text-left lg:max-w-lg">
-            <h2 className="max-w-3xl pb-6 text-4xl font-bold md:text-6xl">
-              {t("philosophy")}
-            </h2>
-            <p className="text-justify text-lg">
-              {t("philosophy-description")}
-            </p>
-          </div>
-          <div className="hidden py-6 md:flex md:py-0">
-            <Image
-              src="/home/Impact-and-Philosophy.webp"
-              alt="Impact and Philosophy"
-              width={800}
-              height={500}
-              className="aspect-auto h-full w-full rounded-xl object-cover"
-            />
-          </div>
-          
-          <div className="py-6 md:hidden">
-            <Image
-              src="/home/Impact-and-Philosophy-mobile.webp"
-              alt="2O-Years-of-Cloning mobile"
-              width={1080}
-              height={1350}
-              className="aspect-auto h-full w-full rounded-xl object-cover"
-            />
-          </div>
-        </div>
-      </section> */}
 
       {/* FAQs section */}
       <FAQSection />

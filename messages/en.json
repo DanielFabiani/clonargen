@@ -60,8 +60,6 @@
     "card-content-4": "Clonargen Biotech's Equine Neonatology internship program offers intensive hands-on experience in the management of cloned foals, considered high risk, during late gestation, parturition and the neonatal period. During the months of August through March, interns are immersed in a continuous learning environment that combines field practices with case presentations, seminars and formal classes. The program includes activities such as antepartum fetal monitoring, management of the critical foal, complementary blood studies, ultrasonographic and radiographic diagnostics, internal milieu management, fluid therapy and specific antibiotic therapy. Interns are provided with lodging at the hospital where they perform their internships.",
     "internship-button-title": "Apply for an internship at",
     "copy": "Copied to clipboard",
-    "philosophy": "Impact and Philosophy",
-    "philosophy-description": "At Clonargen Biotech, we understand the profound impact that a horse can have on a person’s life. We are proud to offer a second chance to horses once thought lost by preserving their genetic legacy through advanced equine cloning. With an unwavering vision and commitment to reproductive biotechnology, we have revolutionized horse cloning, enabling us to bring the best of the past into the future. Our innovative approaches contribute to the development of elite horses that inspire and transcend generations, ensuring a lasting genetic impact on the equine industry.",
     "cta-cloning-title": "Inquire about equine cloning."
   },
   "ServicesHomeSection": {
@@ -81,6 +79,8 @@
     "icsi-description": "ICSI is a powerful technique for producing embryos from high-value donors, offering advantages such as year-round embryo production and the use of sexed semen. For every 100 embryos produced through ICSI, we achieve a 75% pregnancy success rate, enhancing horse breeding and equine cloning efforts by providing reliable and efficient embryo creation methods"
   },
   "AboutPage": {
+    "philosophy": "Impact and Philosophy",
+    "philosophy-description": "At Clonargen Biotech, we understand the profound impact that a horse can have on a person’s life. We are proud to offer a second chance to horses once thought lost by preserving their genetic legacy through advanced equine cloning. With an unwavering vision and commitment to reproductive biotechnology, we have revolutionized horse cloning, enabling us to bring the best of the past into the future. Our innovative approaches contribute to the development of elite horses that inspire and transcend generations, ensuring a lasting genetic impact on the equine industry.",
     "who-we-are": "Who We Are",
     "h1-title-about": "We are a team of professionals pioneering the field of equine cloning dedicated to preserving and enhancing the legacy of horses with exceptional genetic characteristics.",
     "h3-subtitle-about": "We are the time machine that brings the best of the past into the future.",

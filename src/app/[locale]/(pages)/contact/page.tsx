@@ -34,7 +34,7 @@ export default function ContactPage({
             {/* Contact Form */}
             <ContactForm className="md:w-3/5 lg:w-2/3" />
             {/* textos de contacto */}
-            <div className="flex h-full w-full flex-col gap-20 md:w-2/5 lg:w-1/3">
+            <div className="flex h-full w-full flex-col gap-10 md:w-2/5 lg:w-1/3">
               <div className="flex w-full flex-col gap-3 md:w-fit">
                 {/* <h2 className="text-center text-3xl font-bold md:text-left md:text-4xl">
                   {t("write-us")}

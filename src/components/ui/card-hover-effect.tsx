@@ -19,7 +19,7 @@ export const HoverEffect = ({
 
   return (
     <div
-      className={cn("grid grid-cols-1 gap-4 py-10 lg:grid-cols-2", className)}
+      className={cn("grid grid-cols-1 gap-4 py-8 md:grid-cols-2 lg:grid-cols-3", className)}
     >
       {items.map((item, idx) => (
         <div
@@ -67,12 +67,12 @@ export const Card = ({
   return (
     <div
       className={cn(
-        "relative z-20 h-full w-full overflow-hidden rounded-2xl border border-transparent bg-muted/50 p-4 group-hover:border-slate-700 dark:border-white/[0.2]",
+        "relative z-20 h-full w-full overflow-hidden rounded-2xl border border-transparent bg-muted/50 p-2 group-hover:border-slate-700 dark:border-white/[0.2]",
         className,
       )}
     >
       <div className="relative z-50">
-        <div className="p-4">{children}</div>
+        <div className="p-3">{children}</div>
       </div>
     </div>
   );
@@ -105,7 +105,7 @@ export const CardDescription = ({
   return (
     <p
       className={cn(
-        "mt-8 whitespace-pre-wrap text-justify text-sm tracking-wide text-zinc-400",
+        "mt-4 whitespace-pre-wrap text-justify text-sm tracking-wide text-zinc-400 dark:text-zinc-400",
         className,
       )}
     >
@@ -127,7 +127,7 @@ export const CardHeader = ({
       height="1080"
       width="1350"
       className={cn(
-        "mb-2 h-72 w-full rounded-xl object-cover object-center shadow-md",
+        "mb-2 h-36 w-full rounded-xl object-cover object-center shadow-sm",
         className,
       )}
     />

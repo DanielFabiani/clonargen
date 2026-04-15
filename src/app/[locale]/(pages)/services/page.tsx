@@ -62,7 +62,7 @@ export default function ServicesPage({
         </div>
       </section>
 
-      <section className="py-16 md:py-24">
+      <section className="py-16 md:mt-6 md:py-24">
         <div className="flex w-full flex-col items-center justify-center gap-4 text-justify lg:text-center">
           <p className="text-4xl font-bold md:text-6xl">{t("our-services")}</p>
 

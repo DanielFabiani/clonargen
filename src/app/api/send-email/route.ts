@@ -29,7 +29,7 @@ export async function POST(request: Request) {
     const mailOptions = {
       from: `Formulario Web <${process.env.EMAIL_USER}>`, // Obligatorio que sea el mismo email validado
       replyTo: email, // Para que al dar "Responder", se envíe al cliente
-      to: process.env.EMAIL_USER, // A dónde te llegará el correo a ti
+      to: [process.env.EMAIL_USER as string, process.env.EMAIL_RECEIVER_2 as string].filter(Boolean), // A dónde te llegará el correo a ti (múltiples destinatarios)
       subject: `NUEVA CONSULTA - Clonación Equina: ${name} (${country})`,
       text: `Has recibido una nueva consulta:\n\nNombre: ${name}\nEmail: ${email}\nPaís: ${country}\nMensaje: ${message}`,
       html: `

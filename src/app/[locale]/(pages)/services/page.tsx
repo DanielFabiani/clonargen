@@ -46,7 +46,7 @@ export default function ServicesPage({
             <Button
               asChild
               variant={"secondary"}
-              className="mt-4 w-full capitalize lg:w-fit"
+              className="mt-4 w-full lg:w-fit"
             >
               <Link href="/contact">{t("contact-button-title")}</Link>
             </Button>

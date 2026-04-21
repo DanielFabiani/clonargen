@@ -19,7 +19,10 @@ export const HoverEffect = ({
 
   return (
     <div
-      className={cn("grid grid-cols-1 gap-4 py-8 md:grid-cols-2 lg:grid-cols-3", className)}
+      className={cn(
+        "grid grid-cols-1 gap-4 py-8 md:grid-cols-2 lg:grid-cols-2",
+        className,
+      )}
     >
       {items.map((item, idx) => (
         <div
@@ -47,7 +50,7 @@ export const HoverEffect = ({
             )}
           </AnimatePresence>
           <Card>
-            <CardHeader>{item.header}</CardHeader>
+            <CardHeader className="h-56">{item.header}</CardHeader>
             <CardTitle>{item.title}</CardTitle>
             <CardDescription>{item.description}</CardDescription>
           </Card>

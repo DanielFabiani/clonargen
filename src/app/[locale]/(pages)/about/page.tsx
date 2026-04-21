@@ -344,6 +344,56 @@ export default function AboutPage({
         </div>
       </section> */}
 
+      <section className="mx-auto flex w-full max-w-6xl flex-col justify-between gap-20 py-16 md:py-8">
+        {/* <div className="flex flex-col gap-20 lg:flex-row">
+          <div className="flex flex-col justify-start text-center lg:w-1/2">
+            <div className="flex w-full flex-col text-4xl font-bold md:text-5xl lg:h-60 xl:h-fit">
+              <span>{t("why-we-do")}</span>
+              <span>{t("what-we-do")}</span>
+            </div>
+            <p className="whitespace-pre-wrap pt-6 text-justify text-base md:text-lg">
+              {t("do-description")}
+            </p>
+          </div>
+          <div className="flex flex-col justify-start text-center lg:w-1/2">
+            <span className="text-4xl font-bold md:text-5xl lg:h-60 xl:h-fit">
+              {t("milestones-title")}
+            </span>
+            <p className="whitespace-pre-wrap pt-6 text-justify text-base md:text-lg">
+              {t("milestones-description")}
+            </p>
+          </div>
+        </div> */}
+        <div className="mx-auto max-w-5xl text-center">
+          <div className="flex flex-col items-center justify-between gap-10 py-6 md:flex-row md:gap-32 md:py-0">
+            <div className="">
+              <p className="text-8xl font-extrabold tracking-tighter text-primary">
+                +50
+              </p>
+              <div className="flex max-w-64 flex-col text-wrap text-base">
+                {t("scientific-publications")}
+              </div>
+            </div>
+            <div className="">
+              <p className="text-8xl font-extrabold tracking-tighter text-primary">
+                11
+              </p>
+              <div className="flex max-w-52 flex-col text-wrap text-base">
+                {t("academic-framework-agreements")}
+              </div>
+            </div>
+            <div className="">
+              <p className="text-8xl font-extrabold tracking-tighter text-primary">
+                5
+              </p>
+              <div className="flex max-w-36 flex-col text-wrap text-base">
+                {t("research-agreements")}
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/*//- partners */}
       <section className="flex flex-col gap-8 py-16 md:py-24">
         <div className="flex w-full flex-col items-center justify-center gap-4 text-center">
@@ -452,16 +502,16 @@ export default function AboutPage({
 
       {/*//- Convenios and Academic Partnerships */}
       <section className="flex flex-col gap-8 py-16 md:py-12">
-        <div className="flex w-full flex-col items-center justify-center gap-2">
+        {/* <div className="flex w-full flex-col items-center justify-center gap-2">
           <h2 className="max-w-3xl text-center text-4xl font-bold md:text-5xl">
             {t("Convenios")}
           </h2>
           <span className="max-w-2xl leading-relaxed">
             {t("Convenios-description")}
           </span>
-        </div>
+        </div> */}
         <div className="mx-auto grid w-full max-w-6xl grid-cols-1 gap-6 py-6 lg:grid-cols-3">
-          <Card className="flex flex-col border border-foreground bg-transparent">
+          {/* <Card className="flex flex-col border border-foreground bg-transparent">
             <CardHeader className="h-1/5">
               <CardTitle className="text-lg font-bold text-accent md:text-2xl">
                 {t("card-title-1")}
@@ -475,8 +525,8 @@ export default function AboutPage({
                 <Link href="/about">{t("about-button-title")}</Link>
               </Button>
             </CardFooter>
-          </Card>
-          <Card className="flex flex-col justify-between border border-foreground bg-transparent">
+          </Card> */}
+          {/* <Card className="flex flex-col justify-between border border-foreground bg-transparent">
             <CardHeader className="h-1/5">
               <CardTitle className="text-lg font-bold text-accent md:text-2xl">
                 {t("card-title-2")}
@@ -490,8 +540,8 @@ export default function AboutPage({
                 <Link href="/contact">{t("contact-button-title")}</Link>
               </Button>
             </CardFooter>
-          </Card>
-          <Card className="flex flex-col justify-between border border-foreground bg-transparent">
+          </Card> */}
+          {/* <Card className="flex flex-col justify-between border border-foreground bg-transparent">
             <CardHeader className="h-1/5">
               <CardTitle className="text-lg font-bold text-accent md:text-2xl">
                 {t("card-title-3")}
@@ -507,7 +557,7 @@ export default function AboutPage({
                 </Link>
               </Button>
             </CardFooter>
-          </Card>
+          </Card> */}
           <Card className="flex flex-col justify-between border border-foreground bg-transparent lg:col-span-3">
             <CardHeader className="h-1/5">
               <CardTitle className="text-lg font-bold text-accent md:text-2xl">
@@ -530,56 +580,6 @@ export default function AboutPage({
               </CopyToClipboard>
             </CardFooter>
           </Card>
-        </div>
-      </section>
-
-      <section className="mx-auto flex w-full max-w-6xl flex-col justify-between gap-20 py-16 md:py-8">
-        {/* <div className="flex flex-col gap-20 lg:flex-row">
-          <div className="flex flex-col justify-start text-center lg:w-1/2">
-            <div className="flex w-full flex-col text-4xl font-bold md:text-5xl lg:h-60 xl:h-fit">
-              <span>{t("why-we-do")}</span>
-              <span>{t("what-we-do")}</span>
-            </div>
-            <p className="whitespace-pre-wrap pt-6 text-justify text-base md:text-lg">
-              {t("do-description")}
-            </p>
-          </div>
-          <div className="flex flex-col justify-start text-center lg:w-1/2">
-            <span className="text-4xl font-bold md:text-5xl lg:h-60 xl:h-fit">
-              {t("milestones-title")}
-            </span>
-            <p className="whitespace-pre-wrap pt-6 text-justify text-base md:text-lg">
-              {t("milestones-description")}
-            </p>
-          </div>
-        </div> */}
-        <div className="mx-auto max-w-5xl text-center">
-          <div className="flex flex-col items-center justify-between gap-10 py-6 md:flex-row md:gap-32 md:py-0">
-            <div className="">
-              <p className="text-8xl font-extrabold tracking-tighter text-primary">
-                +50
-              </p>
-              <div className="flex max-w-64 flex-col text-wrap text-base">
-                {t("scientific-publications")}
-              </div>
-            </div>
-            <div className="">
-              <p className="text-8xl font-extrabold tracking-tighter text-primary">
-                11
-              </p>
-              <div className="flex max-w-52 flex-col text-wrap text-base">
-                {t("academic-framework-agreements")}
-              </div>
-            </div>
-            <div className="">
-              <p className="text-8xl font-extrabold tracking-tighter text-primary">
-                5
-              </p>
-              <div className="flex max-w-36 flex-col text-wrap text-base">
-                {t("research-agreements")}
-              </div>
-            </div>
-          </div>
         </div>
       </section>
 

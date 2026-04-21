@@ -33,7 +33,11 @@ export const Footer = () => {
 
         <div className="flex flex-col gap-2 lg:flex-row lg:gap-4">
           <Button variant={"link"} asChild className="text-lg">
-            <Link href="mailto:info@clonargen.com" target="_blank">
+            <Link
+              href="https://mail.google.com/mail/?view=cm&fs=1&to=info@clonargen.com"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
               <IconMail size={20} className="mr-2" /> info@clonargen.com
             </Link>
           </Button>
@@ -62,7 +66,7 @@ export const Footer = () => {
       <Separator orientation="horizontal" className="my-3 bg-foreground/30" />
       <div className="flex w-full items-center justify-center pt-4">
         <Link
-          href={"https://danielfabiani.vercel.app/"}
+          href="https://mail.google.com/mail/?view=cm&fs=1&to=info@clonargen.com"
           target="_blank"
           rel="noopener noreferrer"
           className="text-center text-xs text-foreground/30 hover:text-foreground/50"

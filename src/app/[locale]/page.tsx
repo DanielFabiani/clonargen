@@ -169,11 +169,11 @@ export default function HomePage({
             {t("experience-description")}
           </p>
         </div>
-        <div className="mx-auto grid w-full max-w-6xl grid-cols-1 gap-6 py-6 md:grid-cols-4 md:py-12">
+        <div className="mx-auto grid w-full max-w-7xl grid-cols-1 gap-6 py-6 md:grid-cols-4 md:py-12">
           <div className="flex flex-col overflow-hidden rounded-xl border border-primary/[0.4] bg-[#141b26]">
-            <div className="relative aspect-[4/3] w-full border-b border-white/10">
+            <div className="relative aspect-square w-full border-b border-white/10">
               <Image
-                src="/about/ciruelo.webp"
+                src="/home/garufa.jpg"
                 alt={t("ciruelo-image-alt")}
                 fill
                 className="object-cover object-center"
@@ -181,14 +181,14 @@ export default function HomePage({
             </div>
             <div className="p-6 md:p-8">
               <p className="text-center text-sm leading-relaxed text-muted-foreground md:text-base">
-                {t("ciruelo-image-alt")}
+                Garufa
               </p>
             </div>
           </div>
           <div className="flex flex-col overflow-hidden rounded-xl border border-primary/[0.4] bg-[#141b26]">
-            <div className="relative aspect-[4/3] w-full border-b border-white/10">
+            <div className="relative aspect-square w-full border-b border-white/10">
               <Image
-                src="/about/hannah.webp"
+                src="/home/rodhesia.jpg"
                 alt={t("hannah-montana")}
                 fill
                 className="object-cover object-center"
@@ -196,14 +196,14 @@ export default function HomePage({
             </div>
             <div className="p-6 md:p-8">
               <p className="text-center text-sm leading-relaxed text-muted-foreground md:text-base">
-                {t("hannah-montana")}
+                Rodhesia
               </p>
             </div>
           </div>
           <div className="flex flex-col overflow-hidden rounded-xl border border-primary/[0.4] bg-[#141b26]">
-            <div className="relative aspect-[4/3] w-full border-b border-white/10">
+            <div className="relative aspect-square w-full border-b border-white/10">
               <Image
-                src="/about/ciruelo.webp"
+                src="/home/sportivo.jpg"
                 alt={t("ciruelo-image-alt")}
                 fill
                 className="object-cover object-center"
@@ -211,14 +211,14 @@ export default function HomePage({
             </div>
             <div className="p-6 md:p-8">
               <p className="text-center text-sm leading-relaxed text-muted-foreground md:text-base">
-                {t("ciruelo-image-alt")}
+                Sportivo
               </p>
             </div>
           </div>
           <div className="flex flex-col overflow-hidden rounded-xl border border-primary/[0.4] bg-[#141b26]">
-            <div className="relative aspect-[4/3] w-full border-b border-white/10">
+            <div className="relative aspect-square w-full border-b border-white/10">
               <Image
-                src="/about/hannah.webp"
+                src="/home/tatiana.jpg"
                 alt={t("hannah-montana")}
                 fill
                 className="object-cover object-center"
@@ -226,7 +226,7 @@ export default function HomePage({
             </div>
             <div className="p-6 md:p-8">
               <p className="text-center text-sm leading-relaxed text-muted-foreground md:text-base">
-                {t("hannah-montana")}
+                Tatiana
               </p>
             </div>
           </div>

@@ -5,6 +5,7 @@ import { NextIntlClientProvider } from "next-intl";
 import { getMessages } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { MetricoolTracker } from "@/components/metricool-tracker";
+import { MetaPixel } from "@/components/meta-pixel";
 import { routing } from "@/i18n/routing";
 import { setRequestLocale } from "next-intl/server";
 import { getTranslations } from "next-intl/server";
@@ -77,6 +78,8 @@ export default async function RootLayout({
             <Toaster />
             {/* Script de Metricool */}
             <MetricoolTracker />
+            {/* Script de Meta Pixel */}
+            <MetaPixel />
           </ThemeProvider>
         </NextIntlClientProvider>
       </body>

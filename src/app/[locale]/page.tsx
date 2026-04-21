@@ -36,7 +36,7 @@ export default function HomePage({
 
       {/*//- About */}
       <section className="mt-10 flex flex-col gap-8 pb-16 md:py-24 lg:flex-row">
-        <div className="space-y-5 lg:max-w-lg">
+        <div className="space-y-5 lg:w-1/2">
           <div className="flex flex-col text-center lg:text-left">
             <span className="text-5xl font-bold uppercase text-primary md:text-7xl">
               {t("20-years-title")}
@@ -50,7 +50,7 @@ export default function HomePage({
           </p>
         </div>
         {/* desktop */}
-        <div className="hidden py-6 md:flex md:py-0">
+        <div className="hidden py-6 md:flex md:py-0 lg:w-1/2">
           <Image
             src="home/2O-Years-of-Cloning.webp"
             alt="2O-Years-of-Cloning"
@@ -72,7 +72,7 @@ export default function HomePage({
       </section>
 
       <section className="flex flex-col gap-8 py-16 md:py-24 lg:flex-row-reverse">
-        <div className="space-y-4 text-center lg:max-w-lg lg:text-left">
+        <div className="space-y-5 lg:w-1/2">
           <div className="flex flex-col gap-2">
             <span className="text-4xl font-bold text-primary md:text-4xl">
               {t("preserving-equine-genetic-title")}
@@ -85,13 +85,13 @@ export default function HomePage({
             {t("preserving-equine-genetic-description")}
           </p>
         </div>
-        <div className="hidden py-6 md:flex md:py-0">
+        <div className="hidden py-6 md:flex md:py-0 lg:w-1/2">
           <Image
             src="/home/Preserving-Equine-Genetic.webp"
             alt="Preserving-Equine Genetic"
             width={800}
             height={400}
-            className="aspect-auto h-full w-full rounded-xl object-cover"
+            className="aspect-video h-full w-full rounded-xl object-cover"
           />
         </div>
         {/* mobile */}

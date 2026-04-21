@@ -35,15 +35,18 @@ export default function ContactPage({
             <ContactForm className="md:w-3/5 lg:w-2/3" />
             {/* textos de contacto */}
             <div className="flex h-full w-full flex-col gap-10 md:w-2/5 lg:w-1/3">
-              <div className="flex w-full flex-col gap-3 md:w-fit">
+              <div className="flex w-full flex-col md:w-fit">
                 {/* <h2 className="text-center text-3xl font-bold md:text-left md:text-4xl">
                   {t("write-us")}
                 </h2> */}
                 <div className="flex w-full items-center justify-center">
                   <div className="flex h-full max-w-5xl items-center justify-center py-0">
-                    <p className="bg-gradient-to-b from-neutral-200 to-neutral-500 bg-clip-text text-4xl font-bold text-transparent sm:text-6xl">
+                    {/* <p className="bg-gradient-to-b from-neutral-200 to-neutral-500 bg-clip-text text-4xl font-bold text-transparent sm:text-6xl">
                       {t("contact-title")}
-                    </p>
+                    </p> */}
+                    {/* <h2 className="text-center text-3xl font-bold md:text-left md:text-4xl">
+                      {t("contact-title")}
+                    </h2> */}
                   </div>
                 </div>
                 <div className="flex flex-col">
@@ -115,10 +118,13 @@ export default function ContactPage({
               </div>
 
               <div className="flex w-full flex-col gap-6 md:w-96">
-                <h2 className="text-center text-3xl font-bold md:text-left md:text-4xl">
+                {/* <h2 className="text-center text-3xl font-bold md:text-left md:text-4xl">
                   {t("location-title")}
-                </h2>
-                <p className="max-w-2xl text-left text-base md:text-lg">
+                </h2> */}
+                <span className="text-lg font-semibold">
+                  {t("location-title")}
+                </span>
+                <p className="max-w-2xl text-left">
                   {t("location-description")}
                 </p>
 

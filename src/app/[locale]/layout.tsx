@@ -72,8 +72,6 @@ export default async function RootLayout({
             <MainNavbar />
             <main className="mx-auto max-w-screen-2xl px-6 md:px-12 lg:px-28">
               {children}
-              
-
             </main>
             <Footer />
             <Toaster />

@@ -27,7 +27,7 @@ export const GoogleGeminiEffect = ({
 }) => {
   const t = useTranslations("HomePage");
   return (
-    <div className={cn("sticky top-40 md:top-44 lg:top-36", className)}>
+    <div className={cn("sticky top-40 md:top-40", className)}>
       <h3 className="mx-auto max-w-3xl bg-gradient-to-b from-neutral-100 to-neutral-400 bg-clip-text text-center text-3xl font-semibold text-transparent md:pb-2 md:text-6xl">
         {name || t("lideres-title")}
       </h3>

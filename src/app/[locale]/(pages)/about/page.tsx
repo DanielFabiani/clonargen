@@ -35,12 +35,13 @@ export default function AboutPage({
   return (
     <main className="md:mb-20">
       {/*//- about hero */}
-      <section className="pb-16 pt-4 md:py-2">
-        <div className="relative flex h-[70svh] w-full flex-col items-center justify-between bg-dot-black/[0.2] dark:bg-dot-white/[0.3] md:h-[30rem] md:flex-row">
+      <section className="pb-16 pt-16">
+        <div className="relative flex w-full flex-col items-start justify-between md:flex-row">
+          {/* <div className="relative flex h-[60svh] w-full flex-col items-center justify-between bg-dot-black/[0.2] dark:bg-dot-white/[0.3] md:h-[30rem] md:flex-row"> */}
           {/* Radial gradient for the container to give a faded look */}
-          <div className="pointer-events-none absolute inset-0 flex items-center justify-center bg-white [mask-image:radial-gradient(ellipse_at_center,transparent_20%,black)] dark:bg-background"></div>
+          {/* <div className="pointer-events-none absolute inset-0 flex items-center justify-center bg-white [mask-image:radial-gradient(ellipse_at_center,transparent_20%,black)] dark:bg-background"></div> */}
 
-          <div className="relative z-20 flex h-full max-w-2xl flex-col items-center justify-center gap-4 sm:items-start md:mr-6 md:py-0">
+          <div className="relative z-20 flex h-full max-w-2xl flex-col items-start justify-start gap-4 sm:items-start md:mr-6">
             <h2 className="bg-gradient-to-b from-neutral-200 to-neutral-500 bg-clip-text pb-8 text-5xl font-bold text-transparent sm:text-7xl">
               {t("who-we-are")}
             </h2>

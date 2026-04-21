@@ -18,18 +18,18 @@ export default function ServicesPage({
 
   return (
     <section className="relative overflow-hidden md:mb-20">
-      <section className="absolute -left-24 top-6 -z-10 flex w-full justify-start">
+      {/* <section className="absolute -left-24 -z-10 flex w-full justify-start">
         <Image
           src={`/logo/clg-logo-gris.png`}
           alt="cloning equine"
-          height="2000"
-          width="2000"
-          className="h-auto w-2/4 object-cover object-center opacity-20"
+          height="1000"
+          width="1000"
+          className="h-auto w-2/5 object-cover object-center opacity-20"
         />
-      </section>
+      </section> */}
 
-      <section className="z-20 pb-16 lg:py-24">
-        <div className="flex w-full flex-col items-center justify-between gap-8 lg:flex-row">
+      <section className="z-20 pb-16 pt-16 lg:pb-10">
+        <div className="flex w-full flex-col items-start justify-between gap-8 lg:flex-row">
           <div className="flex h-full max-w-2xl flex-col items-start justify-center gap-4 md:py-0">
             <p className="bg-gradient-to-b from-neutral-200 to-neutral-500 bg-clip-text pb-8 text-4xl font-bold text-transparent sm:text-7xl">
               {/* //- title */}

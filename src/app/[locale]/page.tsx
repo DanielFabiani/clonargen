@@ -31,7 +31,7 @@ export default function HomePage({
 
   const t = useTranslations("HomePage");
   return (
-    <main className="pt-2 md:mb-20">
+    <main className="md:mb-20">
       <HeroEffect />
 
       {/*//- About */}

@@ -28,7 +28,7 @@ export default function ContactPage({
 
   return (
     <section className="mx-auto max-w-6xl md:mb-20">
-      <section className="flex flex-col gap-20 py-12 md:pb-16">
+      <section className="flex flex-col gap-20 pb-12 pt-16 md:pb-16">
         <div className="flex w-full flex-col justify-center gap-6 pb-8">
           <section className="flex h-full w-full flex-col items-center justify-between gap-10 sm:gap-24 md:flex-row md:items-start">
             {/* Contact Form */}

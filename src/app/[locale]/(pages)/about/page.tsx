@@ -55,7 +55,7 @@ export default function AboutPage({
             <Button
               asChild
               variant={"secondary"}
-              className="mt-4 w-full capitalize md:w-fit"
+              className="my-6 mt-4 w-full capitalize md:my-0 md:w-fit"
             >
               <Link href="/contact">{t("contact-button-title")}</Link>
             </Button>
@@ -195,7 +195,7 @@ export default function AboutPage({
             </CardTitle>
           </CardHeader>
           <CardContent className="flex-1">
-            <p className="text-left text-base font-light">
+            <p className="text-center text-base font-light md:text-left">
               {t("mission-description")}
             </p>
           </CardContent>
@@ -217,7 +217,7 @@ export default function AboutPage({
             </CardTitle>
           </CardHeader>
           <CardContent className="flex-1">
-            <p className="text-left text-base font-light">
+            <p className="text-center text-base font-light md:text-left">
               {t("vision-description")}
             </p>
           </CardContent>
@@ -239,7 +239,7 @@ export default function AboutPage({
             </CardTitle>
           </CardHeader>
           <CardContent className="flex-1">
-            <p className="text-left text-base font-light">
+            <p className="text-center text-base font-light md:text-left">
               {t("philosophy-description")}
             </p>
           </CardContent>
@@ -564,7 +564,7 @@ export default function AboutPage({
                 {t("card-title-4")}
               </CardTitle>
             </CardHeader>
-            <CardContent className="mt-4 h-4/5 hyphens-auto text-justify text-sm">
+            <CardContent className="mt-4 h-4/5 hyphens-auto text-center text-sm md:text-justify">
               {t("card-content-4")}
             </CardContent>
             <CardFooter className="pt-6 md:pt-0">

@@ -15,28 +15,38 @@
     "home": "Home",
     "about-us": "About us",
     "our-services": "Our services",
-    "contact": "Contact"
+    "contact": "Contact us"
   },
   "footer": {
     "rights": "All rights reserved.",
-    "created-by": "Created by Daniel Fabiani, 2024"
+    "created-by": "Created by KOA STUDIO"
   },
   "HomePage": {
-    "hero-h1-title": "Leading equine cloning",
-    "hero-description": "We are a team of dedicated professionals leading the field of equine cloning and horse genetic editing. Our mission is to preserve and enhance the legacy of horses with exceptional genetic characteristics through advanced animal cloning techniques, genetic material preservation, and embryo cryopreservation, supporting horse breeders in developing elite horses with significant genetic impact.",
+    "h2-experience": "Real-life cases of cloning",
+    "experience-description": "In 2007, we successfully cloned Ciruelo, the 2006 Palermo Grand Champion Bull of the Brangus Colorado breed, marking a key milestone in our journey. This breakthrough led to the establishment of Clonargen Biotech in 2011, making us Argentinas first equine cloning company. In 2013, we further cemented our leadership with the birth of Clone 01 of Hannah Montana, the first Polo Argentino horse clone.",
+    "ciruelo-image-alt": "Ciruelo, Grand Champion Male Palermo of the Colorado Brangus Breed",
+    "hannah-montana": "Hannah Montana, the first Argentine Polo horse in the country.",
+    "statistics-title": "Looking towards the future",
+    "statistics-clone": "Clones produced annually.",
+    "statistics-growth": "Annual growth rate in productivity.",
+    "statistics-growth-rate": "Growth rate across all productivity indices.",
+    "statistics-birthing-success": "Birthing success.",
+    "lideres-title": "Leading",
+    "hero-h1-title": "equine cloning",
+    "hero-description": "Clonargen  Biotech is a pioneering team of professionals in equine cloning, genetic editing of horses, and genetic banking, with over 50 scientific publications and international partnerships. We are dedicated to preserving and enhancing the legacy of horses with exceptional genetic traits.",
     "20-years-title": "20 year",
     "20-years-subtitle": "of expertise in equine cloning",
-    "20-years-description": "In 2007, we successfully cloned Ciruelo, the 2006 Palermo Grand Champion Bull of the Brangus Colorado breed, marking a key milestone in our equine cloning journey. This breakthrough led to the establishment of Clonargen Biotech in 2011, making us Argentina’s first horse cloning company. In 2013, we further cemented our leadership with the birth of Clone 01 of Hannah Montana, the first Polo Argentino horse clone. \n \nWith over 20 years of expertise in horse cloning, animal cloning, and genetic material preservation, we have significantly impacted horse breeding and supported horse breeders in developing elite horses. Our advanced embryo cryopreservation and genetic editing techniques ensure a substantial genetic impact within the equine industry, fostering the creation of horses with exceptional genetic characteristics for future generations.",
+    "20-years-description": "Since 2007, we have been pioneers in equine cloning. That year, the first clone of Ciruelo—the 2006 Brangus Colorado Grand Champion bull—was born, marking a milestone in our history. \n\nThis achievement inspired us to found Clonargen Biotech in 2011, making us the first Argentine company specializing in horse cloning and equine genetic editing.\n\nIn 2013, we achieved another historic breakthrough with the birth of clone 01 of Hannah Montana, the first clone of the Argentine Polo breed obtained through cloning. This achievement consolidated our genetic bank and our leadership in equine biotechnology, positioning us as the first company to clone Argentine polo horses.\n\nAn undeniable milestone that sets us apart in our history.",
     "preserving-equine-genetic-title": "Preserving Equine Genetic Excellence",
     "preserving-equine-genetic-subtitle": "Innovation in Cloning and Reproductive Biotechnology",
-    "preserving-equine-genetic-description": "At Clonargen Biotech, we specialize in equine cloning and stem cell research, advancing reproductive biotechnologies to preserve and enhance the genetic legacy of exceptional horses. Our mission is to deliver innovative solutions and collaborate on global research projects, transforming horse breeding practices through our expertise in horse cloning and animal cloning. \nAs Argentina’s first equine cloning center, we partner with organizations worldwide to explore new frontiers in animal genetics. Utilizing advanced embryo cryopreservation and genetic material preservation techniques, we significantly support horse breeders and contribute to the advancement of the equine industry. Our commitment to innovation and excellence ensures a substantial genetic impact, fostering the creation of genetically superior horses that inspire and transcend generations.",
+    "preserving-equine-genetic-description": "At Clonargen Biotech, we specialize in equine cloning and stem cell research, advancing reproductive biotechnologies to preserve and enhance the genetic legacy of exceptional horses. Our mission is to deliver innovative solutions and collaborate on global research projects, transforming horse breeding practices through our expertise in horse cloning and animal cloning. \n \nAs Argentina’s first equine cloning center, we partner with organizations worldwide to explore new frontiers in animal genetics. Utilizing advanced embryo cryopreservation and genetic material preservation techniques, we significantly support horse breeders and contribute to the advancement of the equine industry. Our commitment to innovation and excellence ensures a substantial genetic impact, fostering the creation of genetically superior horses that inspire and transcend generations.",
     "services-title": "our services",
     "services-description": "At Clonargen Biotech, we offer a range of equine reproductive biotechnology services focused on preserving and replicating genetic excellence. Our services include cloning, genetic preservation, neonatal care, and the global distribution of genetic material. We are committed to supporting each horse's development and ensuring the future of high-performance equine genetics.",
-    "hero-button-title": "Our Services",
+    "hero-button-title": "Request information",
     "contact-button-title": "Contact us",
     "about-button-title": "about us",
     "services-button-title": "Our Services",
-    "quote": "Every horse is a story worth listening to, but more importantly, a new story to be told.",
+    "quote": "We are the time machine that puts the best of the past into the future.",
     "quote-sub": "passion in the process.",
     "partnerships": "Research and Academic Partnerships",
     "partnerships-description": "We are the time machine that brings the best of the past into the future.",
@@ -50,8 +60,7 @@
     "card-content-4": "Clonargen Biotech's Equine Neonatology internship program offers intensive hands-on experience in the management of cloned foals, considered high risk, during late gestation, parturition and the neonatal period. During the months of August through March, interns are immersed in a continuous learning environment that combines field practices with case presentations, seminars and formal classes. The program includes activities such as antepartum fetal monitoring, management of the critical foal, complementary blood studies, ultrasonographic and radiographic diagnostics, internal milieu management, fluid therapy and specific antibiotic therapy. Interns are provided with lodging at the hospital where they perform their internships.",
     "internship-button-title": "Apply for an internship at",
     "copy": "Copied to clipboard",
-    "philosophy": "Impact and Philosophy",
-    "philosophy-description": "At Clonargen Biotech, we understand the profound impact that a horse can have on a person’s life. We are proud to offer a second chance to horses once thought lost by preserving their genetic legacy through advanced equine cloning. With an unwavering vision and commitment to reproductive biotechnology, we have revolutionized horse cloning, enabling us to bring the best of the past into the future. Our innovative approaches contribute to the development of elite horses that inspire and transcend generations, ensuring a lasting genetic impact on the equine industry."
+    "cta-cloning-title": "Inquire about equine cloning."
   },
   "ServicesHomeSection": {
     "genetic-bank-title": "Genetic Bank",
@@ -70,6 +79,8 @@
     "icsi-description": "ICSI is a powerful technique for producing embryos from high-value donors, offering advantages such as year-round embryo production and the use of sexed semen. For every 100 embryos produced through ICSI, we achieve a 75% pregnancy success rate, enhancing horse breeding and equine cloning efforts by providing reliable and efficient embryo creation methods"
   },
   "AboutPage": {
+    "philosophy": "Impact and Philosophy",
+    "philosophy-description": "At Clonargen Biotech, we understand the profound impact that a horse can have on a person’s life. We are proud to offer a second chance to horses once thought lost by preserving their genetic legacy through advanced equine cloning. With an unwavering vision and commitment to reproductive biotechnology, we have revolutionized horse cloning, enabling us to bring the best of the past into the future. Our innovative approaches contribute to the development of elite horses that inspire and transcend generations, ensuring a lasting genetic impact on the equine industry.",
     "who-we-are": "Who We Are",
     "h1-title-about": "We are a team of professionals pioneering the field of equine cloning dedicated to preserving and enhancing the legacy of horses with exceptional genetic characteristics.",
     "h3-subtitle-about": "We are the time machine that brings the best of the past into the future.",
@@ -146,12 +157,12 @@
     "success-stories-p3": "Whether you are inquiring about how much does it cost to clone a horse or wish to know the technical details of our genetic bank, we are your strategic ally. We are active witnesses to the sporting results of our clones. We do not let exceptional genetics be lost to history; we project it into the future."
   },
   "ServicesPage": {
-    "contact-button-title": "contact us",
+    "contact-button-title": "Contact us",
     "services-title": "What We Do",
     "h1-title-services": "At Clonargen Biotech, we are the only cloning center in Argentina equipped with an exclusive Equine Neonatology Unit and 50 hectares of green space dedicated to managing foals from birth until weaning. Our specialized neonatal care ensures the healthy development of cloned horses, supporting horse breeders in raising elite horses with exceptional genetic traits. By providing optimal conditions and expert care, we guarantee the successful growth and well-being of each foal, contributing to a significant genetic impact and the advancement of the equine industry.",
     "h2-title-services": "From laboratory to delivery, we care for the health of both the clone and the recipient mare.",
-    "our-services": "Our services",
-    "services-description": "At Clonargen Biotech, we lead the way in reproductive biotechnologies, specializing in advanced equine cloning, horse cloning, gene editing, stem cell preservation, and embryo cryopreservation techniques. Our expert team and state-of-the-art facilities provide comprehensive care from laboratory processes to clone delivery, ensuring the preservation and enhancement of elite equine genetics globally. By leveraging cutting-edge animal cloning technologies and maintaining a robust genetic bank, we support horse breeders in developing superior horses, making a significant genetic impact on the equine industry.",
+    "our-services": "Service areas",
+    "services-description": "At Clonargen Biotech, every stage of the process is carried out under scientific protocols, specialized infrastructure, and a dedicated team for reproductive and neonatal management.",
     "cloning-title": "Cloning",
     "cloning-description": "We create genetically identical clones using advanced equine cloning techniques, preserving excellence across all equine disciplines. Our horse cloning services support horse breeders by maintaining the genetic quality of elite horses, ensuring their exceptional traits endure for future generations, and making a significant genetic impact in the equine industry.",
     "genetic-editing-title": "Genetic Editing",
@@ -170,13 +181,13 @@
     "distribution-description": "Thanks to our strategic agreements, we offer our services in any country. \nToday, there are no borders or geographical point where we cannot offer our services with guaranteed compliance. The service is offered from and to any place in the world. \nThe wide variety of agreements and arrangements guarantee the availability of the technology to generate or initiate the production of genetic banks with which to ensure the integrity of the genetic material of interest. \nThe availability of facilities to generate clones, breed them and train them to be handled in long distance transports (inside and outside the country) guarantee delivery regardless of the location."
   },
   "ContactPage": {
-    "contact-title": "Ready to contact us?",
+    "contact-title": "Contact us",
     "write-us": "Write us at",
     "phone": "Phone",
     "email": "Email",
     "follow-us": "Follow us on",
     "instagram": "Instagram",
-    "facebook": "Facebook",
+    "Facebook": "Facebook",
     "linkedin": "Linkedin",
     "copy-to-clipboard": "Copy to clipboard",
     "location-title": "Location",
@@ -186,7 +197,26 @@
     "open-map": "Open in maps"
   },
   "VideosSection": {
-    "titleVideo1": "Equine Cloning Process Cell Collection and Preservation",
-    "titleVideo2": "Equine Cloning Process Embryo Production"
+    "titleVideo1": "Cell Collection and Preservation",
+    "titleVideo2": "Embryo Production"
+  },
+  "FAQSection": {
+    "title": "Frequently Asked Questions",
+    "q1": "How much does it cost to clone a horse in Argentina?",
+    "a1": "Each cloning project requires an individual technical evaluation. The investment varies according to the characteristics of the case and the services involved, which include cell culture and preservation, embryo production, transfer, and gestation.\n\nOur team provides personalized advice to determine the scope and stages of the process in each situation.",
+    "q2": "How is a horse cloned in Argentina?",
+    "a2": "Equine cloning is performed using somatic cell nuclear transfer technique.\n\nA tissue sample is obtained from the donor animal, its cells are cultured, and its genetic material is transferred to a previously enucleated egg. The resulting embryo develops in the laboratory and is then transferred to a recipient mare for gestation.\n\nAt Clonargen, the process is carried out in specialized laboratories under validated scientific protocols.",
+    "q3": "How successful is horse cloning?",
+    "a3": "For us, success in horse cloning goes far beyond the mere technical efficiency of the biological process in the laboratory. Our fundamental goal is the exact fulfillment of your project, guaranteeing the highest quality standards and delivering the requested number of specimens. We have a team of excellence, but we consider that the true metric of our success lies in the trust, support, and absolute satisfaction of our clients in preserving their legacy.",
+    "q4": "Is it legal to clone horses in Argentina?",
+    "a4": "Yes, equine cloning is legal in Argentina. All our processes are carried out within the framework of a biotechnology center duly authorized by the corresponding national regulatory entities, which guarantees the biosecurity, traceability, and legal certainty of the procedure.\nIt should be noted that legislation on the registration and records of cloned animals is the exclusive competence of the associations of each breed or sports discipline. Such regulation is independent of the technical and sanitary authorization of our center.",
+    "q5": "Does the cloned horse have the same personality as the original?",
+    "a5": "The clone possesses the same genotype (DNA) as the donor animal, which ensures genetic identity and equivalent physical potential.\n\nHowever, and although behavior and personality are also influenced by the environment, management, and training, in many cases they share behavioral traits with their founders.",
+    "q6": "Do you clone polo horses?",
+    "a6": "Yes, we are leaders and pioneers in the cloning of polo horses in Latin America. We have worked successfully with genetic lines of Palermo Open champions, allowing polo players to extend the athletic life of their best mares and stallions through high-performance genetic copies.",
+    "q7": "How long does it take for a cloned horse to be born?",
+    "a7": "The complete cycle takes a minimum of 12 months. This includes the initial laboratory stage (cell collection and culture), followed by the 11 natural months of gestation of the recipient mare. It is a biological process that we rigorously respect to ensure the health of the foal.",
+    "q8": "What is the difference between cloning and natural reproduction?",
+    "a8": "In natural reproduction, the DNA of two parents is mixed (50% each), generating unpredictable variability. Equine cloning replicates 100% of the genetic material of a single individual. It is the only tool that guarantees that the offspring keeps the exceptional genetic combinations of the original animal intact."
   }
 }

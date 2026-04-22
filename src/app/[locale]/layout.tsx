@@ -5,6 +5,7 @@ import { NextIntlClientProvider } from "next-intl";
 import { getMessages } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { MetricoolTracker } from "@/components/metricool-tracker";
+import { MetaPixel } from "@/components/meta-pixel";
 import { routing } from "@/i18n/routing";
 import { setRequestLocale } from "next-intl/server";
 import { getTranslations } from "next-intl/server";
@@ -72,13 +73,13 @@ export default async function RootLayout({
             <MainNavbar />
             <main className="mx-auto max-w-screen-2xl px-6 md:px-12 lg:px-28">
               {children}
-              
-
             </main>
             <Footer />
             <Toaster />
             {/* Script de Metricool */}
             <MetricoolTracker />
+            {/* Script de Meta Pixel */}
+            <MetaPixel />
           </ThemeProvider>
         </NextIntlClientProvider>
       </body>

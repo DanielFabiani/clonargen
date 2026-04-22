@@ -19,12 +19,12 @@ export function VideosSection() {
   const video2 = "https://www.youtube.com/watch?v=NXJyEv5ffmk";
 
   return (
-    <section className="flex flex-col gap-16 py-16 md:py-24">
-      <div className="mx-auto flex w-full max-w-5xl flex-col gap-32 px-4 md:px-0">
+    <section className="flex flex-col gap-8 py-16 md:py-24">
+      <div className="mx-auto grid w-full max-w-7xl grid-cols-1 gap-12 px-4 md:grid-cols-2 md:gap-8 lg:px-0">
         <div className="flex flex-col gap-6">
           {/* Video 1 */}
-          <div className="flex w-full flex-col items-center justify-center gap-4 px-4 text-center">
-            <h3 className="mx-auto max-w-2xl text-2xl font-bold md:text-4xl">
+          <div className="flex w-full flex-col items-center justify-center gap-4 text-center">
+            <h3 className="text-xl font-bold md:text-3xl lg:min-h-12">
               {t("titleVideo1")}
             </h3>
           </div>
@@ -34,13 +34,13 @@ export function VideosSection() {
                 className="h-full w-full object-contain"
                 src={getYouTubeEmbedUrl(video1)}
                 title={t("titleVideo1")}
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;"
                 referrerPolicy="strict-origin-when-cross-origin"
                 allowFullScreen
               ></iframe>
             ) : (
               <div className="flex h-full w-full items-center justify-center text-muted-foreground">
-                Video 1
+                {t("titleVideo1")}
               </div>
             )}
           </div>
@@ -48,8 +48,8 @@ export function VideosSection() {
 
         <div className="flex flex-col gap-6">
           {/* Video 2 */}
-          <div className="flex w-full flex-col items-center justify-center gap-4 px-4 text-center">
-            <h3 className="mx-auto max-w-2xl text-2xl font-bold md:text-4xl">
+          <div className="flex w-full flex-col items-center justify-center gap-4 text-center">
+            <h3 className="text-xl font-bold md:text-3xl lg:min-h-12">
               {t("titleVideo2")}
             </h3>
           </div>
@@ -59,13 +59,13 @@ export function VideosSection() {
                 className="h-full w-full object-contain"
                 src={getYouTubeEmbedUrl(video2)}
                 title={t("titleVideo2")}
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture;"
                 referrerPolicy="strict-origin-when-cross-origin"
                 allowFullScreen
               ></iframe>
             ) : (
               <div className="flex h-full w-full items-center justify-center text-muted-foreground">
-                Video 2
+                {t("titleVideo2")}
               </div>
             )}
           </div>

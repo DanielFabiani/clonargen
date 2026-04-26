@@ -35,6 +35,11 @@ export default function ContactForm({ className }: { className?: string }) {
       const result = await response.json();
 
       if (result.success) {
+        // Disparar evento Lead de Meta Pixel solo tras envío exitoso
+        if (typeof window !== "undefined" && typeof window.fbq === "function") {
+          window.fbq("track", "Lead");
+        }
+
         setIsSuccess(true);
         reset();
 

@@ -1,8 +1,7 @@
 "use client";
 
 import Image from "next/image";
-import { useState, useEffect, useCallback } from "react";
-import { motion, AnimatePresence } from "framer-motion";
+import { useState, useEffect, useCallback, useRef } from "react";
 import { IconChevronLeft, IconChevronRight } from "@tabler/icons-react";
 
 interface ExperienceItem {
@@ -16,9 +15,21 @@ interface ExperienceCarouselProps {
 }
 
 export function ExperienceCarousel({ items }: ExperienceCarouselProps) {
-  const [currentIndex, setCurrentIndex] = useState(0);
-  const [direction, setDirection] = useState(0);
+  // We prepend and append cloned slides so the loop is seamless.
+  // The "real" slides start at index = items.length (because we prepend one full set).
+  const clonedItems = [...items, ...items, ...items]; // [clone-prev] [real] [clone-next]
+  const realStartIndex = items.length; // first real item position inside clonedItems
+
+  const [currentIndex, setCurrentIndex] = useState(realStartIndex);
   const [isAutoPlaying, setIsAutoPlaying] = useState(true);
+  const [isDragging, setIsDragging] = useState(false);
+  const [dragOffset, setDragOffset] = useState(0);
+  const [isTransitioning, setIsTransitioning] = useState(true);
+  const trackRef = useRef<HTMLDivElement>(null);
+  const dragStartX = useRef(0);
+
+  // Gap between cards in pixels
+  const GAP = 24;
 
   // Number of visible cards based on breakpoint
   const getVisibleCount = useCallback(() => {
@@ -37,17 +48,43 @@ export function ExperienceCarousel({ items }: ExperienceCarouselProps) {
     return () => window.removeEventListener("resize", handleResize);
   }, [getVisibleCount]);
 
-  const maxIndex = Math.max(0, items.length - visibleCount);
-
   const goToNext = useCallback(() => {
-    setDirection(1);
-    setCurrentIndex((prev) => (prev >= maxIndex ? 0 : prev + 1));
-  }, [maxIndex]);
+    setIsTransitioning(true);
+    setCurrentIndex((prev) => prev + 1);
+  }, []);
 
   const goToPrev = useCallback(() => {
-    setDirection(-1);
-    setCurrentIndex((prev) => (prev <= 0 ? maxIndex : prev - 1));
-  }, [maxIndex]);
+    setIsTransitioning(true);
+    setCurrentIndex((prev) => prev - 1);
+  }, []);
+
+  // After the CSS transition ends, silently jump to the real position if we're in the cloned zone
+  const handleTransitionEnd = useCallback(() => {
+    const totalReal = items.length;
+
+    if (currentIndex >= realStartIndex + totalReal) {
+      // We've gone past the real set into clone-next → jump back to real
+      setIsTransitioning(false);
+      setCurrentIndex(realStartIndex + (currentIndex - realStartIndex) % totalReal);
+    } else if (currentIndex < realStartIndex) {
+      // We've gone before the real set into clone-prev → jump forward to real
+      setIsTransitioning(false);
+      const offset = (realStartIndex - currentIndex) % totalReal;
+      setCurrentIndex(realStartIndex + totalReal - offset);
+    }
+  }, [currentIndex, items.length, realStartIndex]);
+
+  // Re-enable transition after the instant jump
+  useEffect(() => {
+    if (!isTransitioning) {
+      // Use requestAnimationFrame to ensure the browser has painted the jump position
+      // before re-enabling the transition
+      const raf = requestAnimationFrame(() => {
+        setIsTransitioning(true);
+      });
+      return () => cancelAnimationFrame(raf);
+    }
+  }, [isTransitioning]);
 
   // Autoplay
   useEffect(() => {
@@ -57,13 +94,58 @@ export function ExperienceCarousel({ items }: ExperienceCarouselProps) {
   }, [isAutoPlaying, goToNext]);
 
   const handleMouseEnter = () => setIsAutoPlaying(false);
-  const handleMouseLeave = () => setIsAutoPlaying(true);
+  const handleMouseLeave = () => {
+    setIsAutoPlaying(true);
+    setIsDragging(false);
+  };
 
-  const visibleItems = items.slice(currentIndex, currentIndex + visibleCount);
-  // If we're near the end and need to wrap
-  if (visibleItems.length < visibleCount) {
-    visibleItems.push(...items.slice(0, visibleCount - visibleItems.length));
-  }
+  const getTrackWidth = () => {
+    return trackRef.current?.offsetWidth ?? 1;
+  };
+
+  const getTranslateX = () => {
+    const trackWidth = getTrackWidth();
+    const cardWidth = (trackWidth - (visibleCount - 1) * GAP) / visibleCount;
+    const offset = currentIndex * (cardWidth + GAP);
+    return -offset + dragOffset;
+  };
+
+  // Touch / drag handling for mobile swipe
+  const handlePointerDown = (e: React.PointerEvent) => {
+    setIsDragging(true);
+    setIsAutoPlaying(false);
+    dragStartX.current = e.clientX;
+    (e.target as HTMLElement).setPointerCapture?.(e.pointerId);
+  };
+
+  const handlePointerMove = (e: React.PointerEvent) => {
+    if (!isDragging) return;
+    const delta = e.clientX - dragStartX.current;
+    setDragOffset(delta);
+  };
+
+  const handlePointerUp = () => {
+    if (!isDragging) return;
+    setIsDragging(false);
+
+    const trackWidth = getTrackWidth();
+    const cardWidth = (trackWidth - (visibleCount - 1) * GAP) / visibleCount;
+    const threshold = cardWidth * 0.2;
+
+    if (dragOffset < -threshold) {
+      goToNext();
+    } else if (dragOffset > threshold) {
+      goToPrev();
+    }
+
+    setDragOffset(0);
+    setIsAutoPlaying(true);
+  };
+
+  // Map currentIndex back to real item index for dot indicators
+  const getRealIndex = () => {
+    return ((currentIndex - realStartIndex) % items.length + items.length) % items.length;
+  };
 
   return (
     <div
@@ -90,23 +172,31 @@ export function ExperienceCarousel({ items }: ExperienceCarouselProps) {
 
       {/* Carousel Track */}
       <div className="overflow-hidden rounded-xl">
-        <motion.div
-          className="flex gap-6"
-          animate={{ x: 0 }}
-          key={currentIndex}
-          initial={{ x: direction >= 0 ? 100 : -100 }}
-          transition={{ type: "spring", stiffness: 300, damping: 30 }}
+        <div
+          ref={trackRef}
+          className="flex select-none"
+          style={{
+            gap: `${GAP}px`,
+            transform: `translateX(${getTranslateX()}px)`,
+            transition:
+              isDragging || !isTransitioning
+                ? "none"
+                : "transform 0.5s cubic-bezier(0.25, 1, 0.5, 1)",
+            cursor: isDragging ? "grabbing" : "grab",
+          }}
+          onPointerDown={handlePointerDown}
+          onPointerMove={handlePointerMove}
+          onPointerUp={handlePointerUp}
+          onPointerCancel={handlePointerUp}
+          onTransitionEnd={handleTransitionEnd}
         >
-          {visibleItems.map((item, i) => (
-            <motion.div
-              key={`${item.name}-${currentIndex}-${i}`}
+          {clonedItems.map((item, i) => (
+            <div
+              key={`${item.name}-clone-${i}`}
               className="w-full flex-shrink-0"
               style={{
-                width: `calc((100% - ${(visibleCount - 1) * 24}px) / ${visibleCount})`,
+                width: `calc((100% - ${(visibleCount - 1) * GAP}px) / ${visibleCount})`,
               }}
-              /* initial={{ scale: 0.85 }}
-              animate={{ scale: 1 }}
-              transition={{ delay: i * 0.08, duration: 0.7 }} */
             >
               <div className="group flex flex-col overflow-hidden rounded-xl border border-primary/[0.3] bg-[#141b26] transition-all duration-300 hover:border-primary/60 hover:shadow-lg hover:shadow-primary/10">
                 <div className="relative aspect-square w-full overflow-hidden border-b border-white/10">
@@ -114,7 +204,8 @@ export function ExperienceCarousel({ items }: ExperienceCarouselProps) {
                     src={item.src}
                     alt={item.alt}
                     fill
-                    className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                    draggable={false}
+                    className="pointer-events-none object-cover object-center transition-transform duration-500 group-hover:scale-105"
                   />
                 </div>
                 <div className="p-5 md:p-6">
@@ -123,22 +214,22 @@ export function ExperienceCarousel({ items }: ExperienceCarouselProps) {
                   </p>
                 </div>
               </div>
-            </motion.div>
+            </div>
           ))}
-        </motion.div>
+        </div>
       </div>
 
       {/* Dot Indicators */}
       <div className="mt-6 flex items-center justify-center gap-2 md:mt-8">
-        {Array.from({ length: maxIndex + 1 }).map((_, i) => (
+        {items.map((_, i) => (
           <button
             key={i}
             onClick={() => {
-              setDirection(i > currentIndex ? 1 : -1);
-              setCurrentIndex(i);
+              setIsTransitioning(true);
+              setCurrentIndex(realStartIndex + i);
             }}
             className={`h-2 rounded-full transition-all duration-300 ${
-              i === currentIndex
+              getRealIndex() === i
                 ? "w-8 bg-primary"
                 : "w-2 bg-muted-foreground/30 hover:bg-muted-foreground/50"
             }`}

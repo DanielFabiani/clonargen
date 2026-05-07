@@ -177,23 +177,33 @@ export default function HomePage({
             items={[
               {
                 src: "/home/garufa.jpg",
-                alt: t("ciruelo-image-alt"),
+                alt: t("garufa"),
                 name: "Garufa",
               },
               {
                 src: "/home/rodhesia.jpg",
-                alt: t("hannah-montana"),
+                alt: t("rodhesia"),
                 name: "Rodhesia",
               },
               {
-                src: "/home/sportivo.jpg",
-                alt: t("ciruelo-image-alt"),
+                src: "/home/sportivo.webp",
+                alt: t("sportivo"),
                 name: "Sportivo",
               },
               {
                 src: "/home/tatiana.jpg",
-                alt: t("hannah-montana"),
+                alt: t("tatiana"),
                 name: "Tatiana",
+              },
+              {
+                src: "/home/ciruelo.webp",
+                alt: t("ciruelo"),
+                name: "Ciruelo",
+              },
+              {
+                src: "/home/hannah-montana.webp",
+                alt: t("hannah-montana"),
+                name: "Hannah Montana",
               },
             ]}
           />

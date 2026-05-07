@@ -3,10 +3,7 @@
 import Image from "next/image";
 import { useState, useEffect, useCallback } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import {
-  IconChevronLeft,
-  IconChevronRight,
-} from "@tabler/icons-react";
+import { IconChevronLeft, IconChevronRight } from "@tabler/icons-react";
 
 interface ExperienceItem {
   src: string;
@@ -55,7 +52,7 @@ export function ExperienceCarousel({ items }: ExperienceCarouselProps) {
   // Autoplay
   useEffect(() => {
     if (!isAutoPlaying) return;
-    const interval = setInterval(goToNext, 4000);
+    const interval = setInterval(goToNext, 3000);
     return () => clearInterval(interval);
   }, [isAutoPlaying, goToNext]);
 
@@ -65,9 +62,7 @@ export function ExperienceCarousel({ items }: ExperienceCarouselProps) {
   const visibleItems = items.slice(currentIndex, currentIndex + visibleCount);
   // If we're near the end and need to wrap
   if (visibleItems.length < visibleCount) {
-    visibleItems.push(
-      ...items.slice(0, visibleCount - visibleItems.length)
-    );
+    visibleItems.push(...items.slice(0, visibleCount - visibleItems.length));
   }
 
   return (
@@ -99,7 +94,7 @@ export function ExperienceCarousel({ items }: ExperienceCarouselProps) {
           className="flex gap-6"
           animate={{ x: 0 }}
           key={currentIndex}
-          initial={{ x: direction >= 0 ? 100 : -100, opacity: 0.5 }}
+          initial={{ x: direction >= 0 ? 100 : -100 }}
           transition={{ type: "spring", stiffness: 300, damping: 30 }}
         >
           {visibleItems.map((item, i) => (
@@ -109,9 +104,9 @@ export function ExperienceCarousel({ items }: ExperienceCarouselProps) {
               style={{
                 width: `calc((100% - ${(visibleCount - 1) * 24}px) / ${visibleCount})`,
               }}
-              initial={{ opacity: 0, scale: 0.95 }}
-              animate={{ opacity: 1, scale: 1 }}
-              transition={{ delay: i * 0.08, duration: 0.4 }}
+              /* initial={{ scale: 0.85 }}
+              animate={{ scale: 1 }}
+              transition={{ delay: i * 0.08, duration: 0.7 }} */
             >
               <div className="group flex flex-col overflow-hidden rounded-xl border border-primary/[0.3] bg-[#141b26] transition-all duration-300 hover:border-primary/60 hover:shadow-lg hover:shadow-primary/10">
                 <div className="relative aspect-square w-full overflow-hidden border-b border-white/10">
@@ -121,8 +116,6 @@ export function ExperienceCarousel({ items }: ExperienceCarouselProps) {
                     fill
                     className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
                   />
-                  {/* Subtle gradient overlay on hover */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/30 via-transparent to-transparent opacity-0 transition-opacity duration-300 group-hover:opacity-100" />
                 </div>
                 <div className="p-5 md:p-6">
                   <p className="text-center text-sm font-medium tracking-wide text-muted-foreground transition-colors duration-300 group-hover:text-foreground md:text-base">

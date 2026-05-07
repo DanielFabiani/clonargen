@@ -20,6 +20,7 @@ import { IconCopy, IconQuotes } from "@tabler/icons-react";
 import { VideosSection } from "@/components/videos-section";
 import NumberTicker from "@/components/ui/number-ticker";
 import { FAQSection } from "@/components/faq-section";
+import { ExperienceCarousel } from "@/components/experience-carousel";
 
 export default function HomePage({
   params: { locale },
@@ -169,67 +170,33 @@ export default function HomePage({
             {t("experience-description")}
           </p>
         </div>
-        <div className="mx-auto grid w-full max-w-7xl grid-cols-1 gap-6 py-6 md:grid-cols-4 md:py-12">
-          <div className="flex flex-col overflow-hidden rounded-xl border border-primary/[0.4] bg-[#141b26]">
-            <div className="relative aspect-square w-full border-b border-white/10">
-              <Image
-                src="/home/garufa.jpg"
-                alt={t("ciruelo-image-alt")}
-                fill
-                className="object-cover object-center"
-              />
-            </div>
-            <div className="p-6 md:p-8">
-              <p className="text-center text-sm leading-relaxed text-muted-foreground md:text-base">
-                Garufa
-              </p>
-            </div>
-          </div>
-          <div className="flex flex-col overflow-hidden rounded-xl border border-primary/[0.4] bg-[#141b26]">
-            <div className="relative aspect-square w-full border-b border-white/10">
-              <Image
-                src="/home/rodhesia.jpg"
-                alt={t("hannah-montana")}
-                fill
-                className="object-cover object-center"
-              />
-            </div>
-            <div className="p-6 md:p-8">
-              <p className="text-center text-sm leading-relaxed text-muted-foreground md:text-base">
-                Rodhesia
-              </p>
-            </div>
-          </div>
-          <div className="flex flex-col overflow-hidden rounded-xl border border-primary/[0.4] bg-[#141b26]">
-            <div className="relative aspect-square w-full border-b border-white/10">
-              <Image
-                src="/home/sportivo.jpg"
-                alt={t("ciruelo-image-alt")}
-                fill
-                className="object-cover object-center"
-              />
-            </div>
-            <div className="p-6 md:p-8">
-              <p className="text-center text-sm leading-relaxed text-muted-foreground md:text-base">
-                Sportivo
-              </p>
-            </div>
-          </div>
-          <div className="flex flex-col overflow-hidden rounded-xl border border-primary/[0.4] bg-[#141b26]">
-            <div className="relative aspect-square w-full border-b border-white/10">
-              <Image
-                src="/home/tatiana.jpg"
-                alt={t("hannah-montana")}
-                fill
-                className="object-cover object-center"
-              />
-            </div>
-            <div className="p-6 md:p-8">
-              <p className="text-center text-sm leading-relaxed text-muted-foreground md:text-base">
-                Tatiana
-              </p>
-            </div>
-          </div>
+
+        {/* carrusel de imágenes en sección experience */}
+        <div className="py-6 md:py-12">
+          <ExperienceCarousel
+            items={[
+              {
+                src: "/home/garufa.jpg",
+                alt: t("ciruelo-image-alt"),
+                name: "Garufa",
+              },
+              {
+                src: "/home/rodhesia.jpg",
+                alt: t("hannah-montana"),
+                name: "Rodhesia",
+              },
+              {
+                src: "/home/sportivo.jpg",
+                alt: t("ciruelo-image-alt"),
+                name: "Sportivo",
+              },
+              {
+                src: "/home/tatiana.jpg",
+                alt: t("hannah-montana"),
+                name: "Tatiana",
+              },
+            ]}
+          />
         </div>
       </section>
       {/* end experience */}

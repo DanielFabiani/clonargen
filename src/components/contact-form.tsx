@@ -2,6 +2,7 @@
 
 import React, { useState } from "react";
 import { useForm, SubmitHandler } from "react-hook-form";
+import { useTranslations } from "next-intl";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -13,6 +14,7 @@ type FormInputs = {
 };
 
 export default function ContactForm({ className }: { className?: string }) {
+  const t = useTranslations("ContactForm");
   const {
     register,
     handleSubmit,
@@ -50,13 +52,13 @@ export default function ContactForm({ className }: { className?: string }) {
       } else {
         alert(
           result.message ||
-            "Lo sentimos, hubo un error al enviar el formulario.",
+            t("error-send"),
         );
       }
     } catch (error) {
       console.error("Error submitting form:", error);
       alert(
-        "Ocurrió un error inesperado. Por favor, intenta de nuevo más tarde.",
+        t("error-unexpected"),
       );
     }
   };
@@ -73,12 +75,10 @@ export default function ContactForm({ className }: { className?: string }) {
     >
       <div className="mb-6 flex flex-col gap-2">
         <h2 className="text-3xl font-bold md:text-left md:text-4xl">
-          {/* Hacer la internalization de este texto */}
-          Consultar sobre clonación equina.
+          {t("title")}
         </h2>
         <p className="text-sm text-muted-foreground">
-          Nuestro equipo científico revisara tu caso y responderá con
-          información sobre la viabilidad del proceso.
+          {t("subtitle")}
         </p>
       </div>
 
@@ -89,7 +89,7 @@ export default function ContactForm({ className }: { className?: string }) {
             htmlFor="name"
             className="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
           >
-            Nombre
+            {t("label-name")}
           </label>
           <input
             id="name"
@@ -99,8 +99,8 @@ export default function ContactForm({ className }: { className?: string }) {
               errors.name &&
                 "border-destructive focus-visible:ring-destructive",
             )}
-            placeholder="Tu nombre completo"
-            {...register("name", { required: "El nombre es obligatorio" })}
+            placeholder={t("placeholder-name")}
+            {...register("name", { required: t("error-name-required") })}
           />
           {errors.name && (
             <span className="text-xs text-destructive">
@@ -115,7 +115,7 @@ export default function ContactForm({ className }: { className?: string }) {
             htmlFor="email"
             className="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
           >
-            Email
+            {t("label-email")}
           </label>
           <input
             id="email"
@@ -126,12 +126,12 @@ export default function ContactForm({ className }: { className?: string }) {
               errors.email &&
                 "border-destructive focus-visible:ring-destructive",
             )}
-            placeholder="tu@email.com"
+            placeholder={t("placeholder-email")}
             {...register("email", {
-              required: "El email es obligatorio",
+              required: t("error-email-required"),
               pattern: {
                 value: /^[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}$/i,
-                message: "Asegúrate de ingresar un email válido",
+                message: t("error-email-invalid"),
               },
             })}
           />
@@ -148,7 +148,7 @@ export default function ContactForm({ className }: { className?: string }) {
             htmlFor="country"
             className="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
           >
-            País
+            {t("label-country")}
           </label>
           <input
             id="country"
@@ -158,8 +158,8 @@ export default function ContactForm({ className }: { className?: string }) {
               errors.country &&
                 "border-destructive focus-visible:ring-destructive",
             )}
-            placeholder="Tu país de residencia"
-            {...register("country", { required: "El país es obligatorio" })}
+            placeholder={t("placeholder-country")}
+            {...register("country", { required: t("error-country-required") })}
           />
           {errors.country && (
             <span className="text-xs text-destructive">
@@ -174,7 +174,7 @@ export default function ContactForm({ className }: { className?: string }) {
             htmlFor="message"
             className="text-sm font-medium leading-none peer-disabled:cursor-not-allowed peer-disabled:opacity-70"
           >
-            Mensaje
+            {t("label-message")}
           </label>
           <textarea
             id="message"
@@ -184,8 +184,8 @@ export default function ContactForm({ className }: { className?: string }) {
               errors.message &&
                 "border-destructive focus-visible:ring-destructive",
             )}
-            placeholder="Cuéntanos sobre tu caso..."
-            {...register("message", { required: "El mensaje es obligatorio" })}
+            placeholder={t("placeholder-message")}
+            {...register("message", { required: t("error-message-required") })}
           />
           {errors.message && (
             <span className="text-xs text-destructive">
@@ -196,8 +196,7 @@ export default function ContactForm({ className }: { className?: string }) {
 
         {isSuccess && (
           <div className="rounded-md bg-green-500/15 p-3 text-sm font-medium text-green-500">
-            ¡Gracias! Hemos recibido tu consulta y nos contactaremos a la
-            brevedad.
+            {t("success-message")}
           </div>
         )}
 
@@ -207,7 +206,7 @@ export default function ContactForm({ className }: { className?: string }) {
           size="lg"
           disabled={isSubmitting}
         >
-          {isSubmitting ? "Enviando..." : "Solicitar información"}
+          {isSubmitting ? t("submitting") : t("submit")}
         </Button>
       </form>
     </div>

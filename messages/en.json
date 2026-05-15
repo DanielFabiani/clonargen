@@ -180,6 +180,28 @@
     "distribution-title": "Distribution Channels",
     "distribution-description": "Thanks to our strategic agreements, we offer our services in any country. \nToday, there are no borders or geographical point where we cannot offer our services with guaranteed compliance. The service is offered from and to any place in the world. \nThe wide variety of agreements and arrangements guarantee the availability of the technology to generate or initiate the production of genetic banks with which to ensure the integrity of the genetic material of interest. \nThe availability of facilities to generate clones, breed them and train them to be handled in long distance transports (inside and outside the country) guarantee delivery regardless of the location."
   },
+  "ContactForm": {
+    "title": "Inquire about equine cloning.",
+    "subtitle": "Our scientific team will review your case and respond with information about the feasibility of the process.",
+    "label-name": "Name",
+    "placeholder-name": "Your full name",
+    "error-name-required": "Name is required",
+    "label-email": "Email",
+    "placeholder-email": "you@email.com",
+    "error-email-required": "Email is required",
+    "error-email-invalid": "Please enter a valid email address",
+    "label-country": "Country",
+    "placeholder-country": "Your country of residence",
+    "error-country-required": "Country is required",
+    "label-message": "Message",
+    "placeholder-message": "Tell us about your case...",
+    "error-message-required": "Message is required",
+    "success-message": "Thank you! We have received your inquiry and will get back to you shortly.",
+    "error-send": "Sorry, there was an error submitting the form.",
+    "error-unexpected": "An unexpected error occurred. Please try again later.",
+    "submitting": "Sending...",
+    "submit": "Request information"
+  },
   "ContactPage": {
     "contact-title": "Contact us",
     "write-us": "Write us at",

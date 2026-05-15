@@ -181,6 +181,28 @@
     "distribution-title": "Canales de distribución",
     "distribution-description": "Gracias a nuestros convenios estratégicos, ofrecemos servicios en cualquier país, eliminando fronteras y garantizando el cumplimiento en cualquier punto geográfico. \n \nNuestra red de acuerdos asegura la disponibilidad de tecnología para crear o iniciar la producción de bancos genéticos, preservando la integridad del material genético de interés. \nAdemás, contamos con instalaciones especializadas para la generación de clones, su crianza y entrenamiento, lo que permite su manejo y transporte tanto a nivel nacional como internacional, asegurando entregas eficientes en cualquier ubicación."
   },
+  "ContactForm": {
+    "title": "Consultar sobre clonación equina.",
+    "subtitle": "Nuestro equipo científico revisará tu caso y responderá con información sobre la viabilidad del proceso.",
+    "label-name": "Nombre",
+    "placeholder-name": "Tu nombre completo",
+    "error-name-required": "El nombre es obligatorio",
+    "label-email": "Email",
+    "placeholder-email": "tu@email.com",
+    "error-email-required": "El email es obligatorio",
+    "error-email-invalid": "Asegúrate de ingresar un email válido",
+    "label-country": "País",
+    "placeholder-country": "Tu país de residencia",
+    "error-country-required": "El país es obligatorio",
+    "label-message": "Mensaje",
+    "placeholder-message": "Cuéntanos sobre tu caso...",
+    "error-message-required": "El mensaje es obligatorio",
+    "success-message": "¡Gracias! Hemos recibido tu consulta y nos contactaremos a la brevedad.",
+    "error-send": "Lo sentimos, hubo un error al enviar el formulario.",
+    "error-unexpected": "Ocurrió un error inesperado. Por favor, intenta de nuevo más tarde.",
+    "submitting": "Enviando...",
+    "submit": "Solicitar información"
+  },
   "ContactPage": {
     "contact-title": "Contáctanos",
     "write-us": "Escribinos a",

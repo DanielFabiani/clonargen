@@ -42,6 +42,18 @@ export default function ContactForm({ className }: { className?: string }) {
           window.fbq("track", "Lead");
         }
 
+        // Disparar evento de conversión de Google Tag solo tras envío exitoso
+        if (
+          typeof window !== "undefined" &&
+          typeof (window as any).gtag === "function"
+        ) {
+          (window as any).gtag("event", "conversion", {
+            send_to: process.env.NEXT_PUBLIC_GOOGLE_CONVERSION_SEND_TO,
+            value: 1.0,
+            currency: "ARS",
+          });
+        }
+
         setIsSuccess(true);
         reset();
 
@@ -50,16 +62,11 @@ export default function ContactForm({ className }: { className?: string }) {
           setIsSuccess(false);
         }, 5000);
       } else {
-        alert(
-          result.message ||
-            t("error-send"),
-        );
+        alert(result.message || t("error-send"));
       }
     } catch (error) {
       console.error("Error submitting form:", error);
-      alert(
-        t("error-unexpected"),
-      );
+      alert(t("error-unexpected"));
     }
   };
 
@@ -77,9 +84,7 @@ export default function ContactForm({ className }: { className?: string }) {
         <h2 className="text-3xl font-bold md:text-left md:text-4xl">
           {t("title")}
         </h2>
-        <p className="text-sm text-muted-foreground">
-          {t("subtitle")}
-        </p>
+        <p className="text-sm text-muted-foreground">{t("subtitle")}</p>
       </div>
 
       <form onSubmit={handleSubmit(onSubmit)} className="flex flex-col gap-4">

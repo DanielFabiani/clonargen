@@ -42,6 +42,15 @@ export default function ContactForm({ className }: { className?: string }) {
           window.fbq("track", "Lead");
         }
 
+        // Disparar evento de conversión de Google Tag solo tras envío exitoso
+        if (typeof window !== "undefined" && typeof (window as any).gtag === "function") {
+          (window as any).gtag("event", "conversion", {
+            send_to: process.env.NEXT_PUBLIC_GOOGLE_CONVERSION_SEND_TO || "AW-18275359728/8dwvCJCpyMkcEPC3r4pE",
+            value: 1.0,
+            currency: "ARS",
+          });
+        }
+
         setIsSuccess(true);
         reset();
 

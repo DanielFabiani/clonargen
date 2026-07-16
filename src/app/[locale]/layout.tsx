@@ -6,6 +6,7 @@ import { getMessages } from "next-intl/server";
 import { notFound } from "next/navigation";
 import { MetricoolTracker } from "@/components/metricool-tracker";
 import { MetaPixel } from "@/components/meta-pixel";
+import { GoogleTag } from "@/components/google-tag";
 import { routing } from "@/i18n/routing";
 import { setRequestLocale } from "next-intl/server";
 import { getTranslations } from "next-intl/server";
@@ -80,6 +81,8 @@ export default async function RootLayout({
             <MetricoolTracker />
             {/* Script de Meta Pixel */}
             <MetaPixel />
+            {/* Script de Google Tag */}
+            <GoogleTag />
           </ThemeProvider>
         </NextIntlClientProvider>
       </body>

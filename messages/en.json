@@ -25,6 +25,11 @@
     "h2-experience": "Real-life cases of cloning",
     "experience-description": "In 2007, we successfully cloned Ciruelo, the 2006 Palermo Grand Champion Bull of the Brangus Colorado breed, marking a key milestone in our journey. This breakthrough led to the establishment of Clonargen Biotech in 2011, making us Argentinas first equine cloning company. In 2013, we further cemented our leadership with the birth of Clone 01 of Hannah Montana, the first Polo Argentino horse clone.",
     "ciruelo-image-alt": "Ciruelo, Grand Champion Male Palermo of the Colorado Brangus Breed",
+    "garufa": "Garufa",
+    "rodhesia": "Rodhesia",
+    "sportivo": "Sportivo",
+    "tatiana": "Tatiana",
+    "ciruelo": "Ciruelo, Grand Champion Male Palermo of the Colorado Brangus Breed",
     "hannah-montana": "Hannah Montana, the first Argentine Polo horse in the country.",
     "statistics-title": "Looking towards the future",
     "statistics-clone": "Clones produced annually.",
@@ -85,8 +90,10 @@
     "h1-title-about": "We are a team of professionals pioneering the field of equine cloning dedicated to preserving and enhancing the legacy of horses with exceptional genetic characteristics.",
     "h3-subtitle-about": "We are the time machine that brings the best of the past into the future.",
     "hero-button-title": "Our Services",
+    "services-button-title": "Our Services",
     "contact-button-title": "contact us",
     "about-button-title": "about us",
+    "copy": "Copied to clipboard",
     "mission": "Mission",
     "mission-description": "Our mission is to lead the development and application of reproductive biotechnologies, specializing in horse cloning and the use of stem cells. We strive to provide innovative solutions and collaborate in groundbreaking research projects on a global scale.",
     "vision": "Vision",
@@ -244,5 +251,8 @@
     "a7": "The complete cycle takes a minimum of 12 months. This includes the initial laboratory stage (cell collection and culture), followed by the 11 natural months of gestation of the recipient mare. It is a biological process that we rigorously respect to ensure the health of the foal.",
     "q8": "What is the difference between cloning and natural reproduction?",
     "a8": "In natural reproduction, the DNA of two parents is mixed (50% each), generating unpredictable variability. Equine cloning replicates 100% of the genetic material of a single individual. It is the only tool that guarantees that the offspring keeps the exceptional genetic combinations of the original animal intact."
+  },
+  "PressSection": {
+    "title": "Media, Scientific Milestones & Press"
   }
 }

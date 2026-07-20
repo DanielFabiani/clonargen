@@ -24,6 +24,11 @@
     "h2-experience": "Casos reales de clonación",
     "experience-description": "En 2007, clonamos con éxito a Ciruelo, el Gran Campeón de Palermo de 2006 de la raza Brangus Colorado, lo que supuso un hito fundamental en nuestra trayectoria. Este avance dio lugar a la creación de Clonargen Biotech en 2011, lo que nos convirtió en la primera empresa argentina dedicada a la clonación equina. En 2013, consolidamos aún más nuestro liderazgo con el nacimiento del Clon 01 de Hannah Montana, el primer clon de un caballo de polo argentino.",
     "ciruelo-image-alt": "Ciruelo, Gran Campeón Macho Palermo de la Raza Brangus Colorado.",
+    "garufa": "Garufa",
+    "rodhesia": "Rodhesia",
+    "sportivo": "Sportivo",
+    "tatiana": "Tatiana",
+    "ciruelo": "Ciruelo, Gran Campeón Macho Palermo de la Raza Brangus Colorado.",
     "hannah-montana": "Hannah Montana, primero de la raza Polo Argentino en el país.",
     "statistics-title": "Mirando hacia el futuro",
     "statistics-clone": "Son los clones que produciremos por año.",
@@ -87,6 +92,7 @@
     "hero-button-title": "Nuestros Servicios",
     "about-button-title": "Nosotros",
     "services-button-title": "Nuestros Servicios",
+    "copy": "Copiado al portapapeles",
     "mission": "Misión",
     "mission-description": "Liderar el desarrollo y aplicación de biotécnicas avanzadas asociadas a la reproducción animal, con especialización en la clonación de caballos de polo y la obtención, generación y uso de células madre.",
     "vision": "Visión",
@@ -242,5 +248,8 @@
     "a7": "El ciclo completo toma un mínimo de 12 meses. Esto incluye la etapa inicial de laboratorio (recolección y cultivo celular), seguida de los 11 meses naturales de gestación de la yegua receptora. Es un proceso biológico que respetamos rigurosamente para asegurar la salud del potrillo.",
     "q8": "¿Qué diferencia hay entre clonar y la reproducción natural?",
     "a8": "En la reproducción natural se mezcla el ADN de dos padres (50% cada uno), generando variabilidad impredecible. La clonación equina replica el 100% del material genético de un solo individuo. Es la única herramienta que garantiza que el descendiente mantenga intactas las combinaciones genéticas excepcionales del animal original."
+  },
+  "PressSection": {
+    "title": "Media, Scientific Milestones & Press"
   }
 }

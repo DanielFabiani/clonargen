@@ -250,6 +250,11 @@
     "a8": "En la reproducción natural se mezcla el ADN de dos padres (50% cada uno), generando variabilidad impredecible. La clonación equina replica el 100% del material genético de un solo individuo. Es la única herramienta que garantiza que el descendiente mantenga intactas las combinaciones genéticas excepcionales del animal original."
   },
   "PressSection": {
-    "title": "Media, Scientific Milestones & Press"
+    "title": "Media, Scientific Milestones & Press",
+    "view-more": "Ver más"
+  },
+  "MediaPage": {
+    "page-title": "Media, Scientific Milestones & Press",
+    "page-description": "Explora nuestras apariciones en prensa, entrevistas, hitos científicos y notas destacadas sobre la innovación en clonación equina y biotecnología."
   }
 }

@@ -253,6 +253,11 @@
     "a8": "In natural reproduction, the DNA of two parents is mixed (50% each), generating unpredictable variability. Equine cloning replicates 100% of the genetic material of a single individual. It is the only tool that guarantees that the offspring keeps the exceptional genetic combinations of the original animal intact."
   },
   "PressSection": {
-    "title": "Media, Scientific Milestones & Press"
+    "title": "Media, Scientific Milestones & Press",
+    "view-more": "View more"
+  },
+  "MediaPage": {
+    "page-title": "Media, Scientific Milestones & Press",
+    "page-description": "Explore our press appearances, interviews, scientific milestones, and featured news on equine cloning and biotechnology innovation."
   }
 }

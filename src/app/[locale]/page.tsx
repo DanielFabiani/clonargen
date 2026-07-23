@@ -22,6 +22,7 @@ import { PressSection } from "@/components/press-section";
 import NumberTicker from "@/components/ui/number-ticker";
 import { FAQSection } from "@/components/faq-section";
 import { ExperienceCarousel } from "@/components/experience-carousel";
+import { GeneticsDisciplinesSection } from "@/components/genetics-disciplines-section";
 
 export default function HomePage({
   params: { locale },
@@ -159,6 +160,9 @@ export default function HomePage({
         </div>
       </section>
       {/* statistics end */}
+
+      {/* Genetics & Disciplines */}
+      <GeneticsDisciplinesSection />
 
       {/*//- experience */}
       <section className="flex flex-col gap-8 py-16 md:py-12">

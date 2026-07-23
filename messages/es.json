@@ -54,7 +54,19 @@
     "quote-sub": "pasión en el proceso.",
     
     "copy": "Copiado al portapapeles",
-    "cta-cloning-title": "¿Quieres saber más sobre clonación equina?"
+    "cta-cloning-title": "¿Quieres saber más sobre clonación equina?",
+    "genetics-disciplines-title": "Genética & Disciplinas",
+    "genetics-disciplines-subtitle": "Preservación y replicación genética adaptada a las disciplinas y razas de mayor exigencia",
+    "cat-polo-title": "Polo Argentino",
+    "cat-polo-desc": "La clonación en el Polo Argentino permite replicar el 100% de la combinación genética de yeguas y padrillos leyenda que dominaron el Abierto de Palermo, asegurando la continuidad de su agilidad, velocidad y templanza en la cancha.",
+    "cat-jumping-title": "Jumping / Salto",
+    "cat-jumping-desc": "Preservación del potencial atlético, potencia de salto y técnica impecable en caballos de Salto de Gran Premio, permitiendo extender el legado genético de ejemplares campeones internacionales.",
+    "cat-dressage-title": "Dressage / Adiestramiento",
+    "cat-dressage-desc": "Mantenimiento de las cualidades genéticas de elegancia, biomecánica y temperamento ideal para el adiestramiento de alto nivel, salvaguardando líneas de sangre extraordinarias.",
+    "cat-endurance-title": "Endurance / Enduro",
+    "cat-endurance-desc": "Replicación de la resistencia metabólica, capacidad cardiovascular y eficiencia biomecánica indispensables para pruebas de larga distancia y condiciones extremas.",
+    "cat-criollo-title": "Criollo & Razas de Élite",
+    "cat-criollo-desc": "Preservación genómica de la rusticidad, carácter y adaptación de la raza Criolla y otras razas de valor patrimonial e histórico en nuestro banco genético."
   },
   "ServicesHomeSection": {
     "genetic-bank-title": "Banco genético",

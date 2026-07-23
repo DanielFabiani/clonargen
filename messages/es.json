@@ -59,14 +59,14 @@
     "genetics-disciplines-subtitle": "Preservación y replicación genética adaptada a las disciplinas y razas de mayor exigencia",
     "cat-polo-title": "Polo Argentino",
     "cat-polo-desc": "La clonación en el Polo Argentino permite replicar el 100% de la combinación genética de yeguas y padrillos leyenda que dominaron el Abierto de Palermo, asegurando la continuidad de su agilidad, velocidad y templanza en la cancha.",
-    "cat-jumping-title": "Jumping / Salto",
-    "cat-jumping-desc": "Preservación del potencial atlético, potencia de salto y técnica impecable en caballos de Salto de Gran Premio, permitiendo extender el legado genético de ejemplares campeones internacionales.",
-    "cat-dressage-title": "Dressage / Adiestramiento",
+    "cat-salto-title": "Salto",
+    "cat-salto-desc": "Preservación del potencial atlético, potencia de salto y técnica impecable en caballos de Salto de Gran Premio, permitiendo extender el legado genético de ejemplares campeones internacionales.",
+    "cat-dressage-title": "Dressage",
     "cat-dressage-desc": "Mantenimiento de las cualidades genéticas de elegancia, biomecánica y temperamento ideal para el adiestramiento de alto nivel, salvaguardando líneas de sangre extraordinarias.",
-    "cat-endurance-title": "Endurance / Enduro",
-    "cat-endurance-desc": "Replicación de la resistencia metabólica, capacidad cardiovascular y eficiencia biomecánica indispensables para pruebas de larga distancia y condiciones extremas.",
-    "cat-criollo-title": "Criollo & Razas de Élite",
-    "cat-criollo-desc": "Preservación genómica de la rusticidad, carácter y adaptación de la raza Criolla y otras razas de valor patrimonial e histórico en nuestro banco genético."
+    "cat-cuartomilla-title": "Cuarto de Milla",
+    "cat-cuartomilla-desc": "Replicación y conservación de la potencia explosiva, musculatura y agilidad característica de la raza Cuarto de Milla para disciplinas de velocidad y trabajo de campo.",
+    "cat-jineteada-title": "Jineteada",
+    "cat-jineteada-desc": "Preservación genómica de la rusticidad, temperamento indómito y características tradicionales únicas para pruebas de jineteada y destreza Criolla."
   },
   "ServicesHomeSection": {
     "genetic-bank-title": "Banco genético",

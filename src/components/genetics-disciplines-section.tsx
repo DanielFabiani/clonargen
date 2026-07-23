@@ -17,149 +17,198 @@ interface DisciplineCategory {
   id: string;
   titleKey: string;
   descKey: string;
-  image: string;
-  iconSvg: React.ReactNode;
+  images: string[];
+  iconPath: string;
 }
-
-// 5 Placeholder SVG Icons (gold line art aesthetic matching the reference image)
-const JumpingIcon = () => (
-  <svg
-    viewBox="0 0 64 64"
-    fill="none"
-    stroke="currentColor"
-    strokeWidth="1.8"
-    strokeLinecap="round"
-    strokeLinejoin="round"
-    className="h-14 w-14 text-amber-400 transition-transform duration-300 group-hover:scale-110 md:h-16 md:w-16"
-  >
-    {/* Horse jumping line art */}
-    <path d="M12 40C16 36 22 30 30 26C38 22 46 22 52 28" />
-    <path d="M22 28C24 22 28 16 36 14C40 13 44 14 46 18C44 20 40 22 38 26" />
-    <path d="M30 26C28 32 24 38 20 44" />
-    <path d="M40 24C44 30 48 36 50 44" />
-    <circle cx="28" cy="46" r="1.5" fill="currentColor" />
-    <circle cx="28" cy="52" r="1.5" fill="currentColor" />
-    <path d="M16 48H48" strokeDasharray="3 3" />
-  </svg>
-);
-
-const DressageIcon = () => (
-  <svg
-    viewBox="0 0 64 64"
-    fill="none"
-    stroke="currentColor"
-    strokeWidth="1.8"
-    strokeLinecap="round"
-    strokeLinejoin="round"
-    className="h-14 w-14 text-amber-400 transition-transform duration-300 group-hover:scale-110 md:h-16 md:w-16"
-  >
-    {/* Rider & horse dressage line art */}
-    <circle cx="32" cy="14" r="3" />
-    <path d="M32 17V30L26 34" />
-    <path d="M24 24C28 22 36 22 42 26C46 29 48 34 46 40" />
-    <path d="M24 24C22 28 20 34 22 42C24 50 28 52 30 52" />
-    <path d="M36 28C38 34 40 42 38 52" />
-    <path d="M42 26C44 22 42 16 38 14C34 12 30 14 28 18" />
-  </svg>
-);
-
-const EnduranceIcon = () => (
-  <svg
-    viewBox="0 0 64 64"
-    fill="none"
-    stroke="currentColor"
-    strokeWidth="1.8"
-    strokeLinecap="round"
-    strokeLinejoin="round"
-    className="h-14 w-14 text-amber-400 transition-transform duration-300 group-hover:scale-110 md:h-16 md:w-16"
-  >
-    {/* Running horse endurance line art */}
-    <path d="M10 36C18 32 26 28 36 28C44 28 52 32 56 36" />
-    <path d="M22 28C24 20 32 14 40 14C44 14 48 16 48 20C44 22 42 26 40 28" />
-    <path d="M18 36L12 48" />
-    <path d="M28 32L24 48" />
-    <path d="M42 30L46 48" />
-    <path d="M50 34L56 48" />
-  </svg>
-);
-
-const PoloIcon = () => (
-  <svg
-    viewBox="0 0 64 64"
-    fill="none"
-    stroke="currentColor"
-    strokeWidth="1.8"
-    strokeLinecap="round"
-    strokeLinejoin="round"
-    className="h-14 w-14 text-amber-400 transition-transform duration-300 group-hover:scale-110 md:h-16 md:w-16"
-  >
-    {/* Polo rider with mallet */}
-    <circle cx="34" cy="12" r="3" />
-    <path d="M34 15V26L28 30" />
-    <path d="M38 16L52 38" />
-    <path d="M50 36L55 40" />
-    <path d="M20 28C26 24 34 24 42 28C48 31 50 38 48 44" />
-    <path d="M22 34L16 48" />
-    <path d="M44 32L48 48" />
-  </svg>
-);
-
-const CriolloIcon = () => (
-  <svg
-    viewBox="0 0 64 64"
-    fill="none"
-    stroke="currentColor"
-    strokeWidth="1.8"
-    strokeLinecap="round"
-    strokeLinejoin="round"
-    className="h-14 w-14 text-amber-400 transition-transform duration-300 group-hover:scale-110 md:h-16 md:w-16"
-  >
-    {/* Decorative equine crest / mask outline */}
-    <path d="M32 10C24 16 16 18 12 28C10 34 12 42 18 48C24 54 32 54 32 54C32 54 40 54 46 48C52 42 54 34 52 28C48 18 40 16 32 10Z" />
-    <path d="M24 28C22 32 24 36 28 36C30 36 32 34 32 32" />
-    <path d="M40 28C42 32 40 36 36 36C34 36 32 34 32 32" />
-    <path d="M32 10V22" />
-    <path d="M32 40V48" />
-  </svg>
-);
 
 const DISCIPLINE_CATEGORIES: DisciplineCategory[] = [
   {
     id: "polo",
     titleKey: "cat-polo-title",
     descKey: "cat-polo-desc",
-    image: "/home/hannah-montana.webp",
-    iconSvg: <PoloIcon />,
+    images: [
+      "/home/hannah-montana.webp",
+      "/home/garufa.jpg",
+      "/home/sportivo.webp",
+      "/home/2O-Years-of-Cloning.webp",
+    ],
+    iconPath: "/genetics-icons/POLO.svg",
   },
   {
-    id: "jumping",
-    titleKey: "cat-jumping-title",
-    descKey: "cat-jumping-desc",
-    image: "/home/sportivo.webp",
-    iconSvg: <JumpingIcon />,
+    id: "salto",
+    titleKey: "cat-salto-title",
+    descKey: "cat-salto-desc",
+    images: [
+      "/home/sportivo.webp",
+      "/home/rodhesia.jpg",
+      "/home/Preserving-Equine-Genetic.webp",
+      "/home/tatiana.jpg",
+    ],
+    iconPath: "/genetics-icons/SALTO.svg",
   },
   {
     id: "dressage",
     titleKey: "cat-dressage-title",
     descKey: "cat-dressage-desc",
-    image: "/home/tatiana.jpg",
-    iconSvg: <DressageIcon />,
+    images: [
+      "/home/tatiana.jpg",
+      "/home/2O-Years-of-Cloning.webp",
+      "/home/Preserving-Equine-Genetic.webp",
+      "/home/ciruelo.webp",
+    ],
+    iconPath: "/genetics-icons/DRESSAGE.svg",
   },
   {
-    id: "endurance",
-    titleKey: "cat-endurance-title",
-    descKey: "cat-endurance-desc",
-    image: "/home/rodhesia.jpg",
-    iconSvg: <EnduranceIcon />,
+    id: "cuartomilla",
+    titleKey: "cat-cuartomilla-title",
+    descKey: "cat-cuartomilla-desc",
+    images: [
+      "/home/garufa.jpg",
+      "/home/rodhesia.jpg",
+      "/home/sportivo.webp",
+      "/home/hannah-montana.webp",
+    ],
+    iconPath: "/genetics-icons/CUARTO-DE-MILLA.svg",
   },
   {
-    id: "criollo",
-    titleKey: "cat-criollo-title",
-    descKey: "cat-criollo-desc",
-    image: "/home/ciruelo.webp",
-    iconSvg: <CriolloIcon />,
+    id: "jineteada",
+    titleKey: "cat-jineteada-title",
+    descKey: "cat-jineteada-desc",
+    images: [
+      "/home/ciruelo.webp",
+      "/home/garufa.jpg",
+      "/home/hannah-montana.webp",
+      "/home/2O-Years-of-Cloning.webp",
+    ],
+    iconPath: "/genetics-icons/JINETEADA.svg",
   },
 ];
+
+/** Component to render 1, 2, 3, or 4 images using the exact asymmetric Bento Grid layout */
+function BentoImageGrid({
+  images,
+  title,
+}: {
+  images: string[];
+  title: string;
+}) {
+  if (!images || images.length === 0) return null;
+
+  // Single Image layout
+  if (images.length === 1) {
+    return (
+      <div className="relative aspect-video w-full overflow-hidden rounded-2xl border border-white/10 bg-[#0d131d]">
+        <Image
+          src={images[0]}
+          alt={title}
+          fill
+          className="object-cover object-center"
+        />
+      </div>
+    );
+  }
+
+  // 2 Images layout (5/12 + 7/12 ratio)
+  if (images.length === 2) {
+    return (
+      <div className="grid grid-cols-1 gap-3 md:grid-cols-12 md:gap-4">
+        <div className="group relative min-h-[200px] w-full overflow-hidden rounded-2xl border border-white/10 bg-[#0d131d] md:col-span-5 md:min-h-[240px]">
+          <Image
+            src={images[0]}
+            alt={`${title} 1`}
+            fill
+            className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+          />
+        </div>
+        <div className="group relative min-h-[200px] w-full overflow-hidden rounded-2xl border border-white/10 bg-[#0d131d] md:col-span-7 md:min-h-[240px]">
+          <Image
+            src={images[1]}
+            alt={`${title} 2`}
+            fill
+            className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+          />
+        </div>
+      </div>
+    );
+  }
+
+  // 3 Images layout (5/12 + 7/12 top row, 12/12 bottom row)
+  if (images.length === 3) {
+    return (
+      <div className="grid grid-cols-1 gap-3 md:grid-cols-12 md:gap-4">
+        <div className="group relative min-h-[200px] w-full overflow-hidden rounded-2xl border border-white/10 bg-[#0d131d] md:col-span-5 md:min-h-[220px]">
+          <Image
+            src={images[0]}
+            alt={`${title} 1`}
+            fill
+            className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+          />
+        </div>
+        <div className="group relative min-h-[200px] w-full overflow-hidden rounded-2xl border border-white/10 bg-[#0d131d] md:col-span-7 md:min-h-[220px]">
+          <Image
+            src={images[1]}
+            alt={`${title} 2`}
+            fill
+            className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+          />
+        </div>
+        <div className="group relative min-h-[200px] w-full overflow-hidden rounded-2xl border border-white/10 bg-[#0d131d] md:col-span-12 md:min-h-[220px]">
+          <Image
+            src={images[2]}
+            alt={`${title} 3`}
+            fill
+            className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+          />
+        </div>
+      </div>
+    );
+  }
+
+  // 4 Images layout matching the exact reference image (Top: 5/12 + 7/12, Bottom: 7/12 + 5/12)
+  return (
+    <div className="grid grid-cols-1 gap-3 md:grid-cols-12 md:gap-4">
+      {/* Top-Left: ~40% width (5 of 12) */}
+      <div className="group relative min-h-[200px] w-full overflow-hidden rounded-2xl border border-white/10 bg-[#0d131d] md:col-span-5 md:min-h-[240px]">
+        <Image
+          src={images[0]}
+          alt={`${title} 1`}
+          fill
+          className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+        />
+      </div>
+
+      {/* Top-Right: ~60% width (7 of 12) */}
+      <div className="group relative min-h-[200px] w-full overflow-hidden rounded-2xl border border-white/10 bg-[#0d131d] md:col-span-7 md:min-h-[240px]">
+        <Image
+          src={images[1]}
+          alt={`${title} 2`}
+          fill
+          className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+        />
+      </div>
+
+      {/* Bottom-Left: ~60% width (7 of 12) */}
+      <div className="group relative min-h-[200px] w-full overflow-hidden rounded-2xl border border-white/10 bg-[#0d131d] md:col-span-7 md:min-h-[240px]">
+        <Image
+          src={images[2]}
+          alt={`${title} 3`}
+          fill
+          className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+        />
+      </div>
+
+      {/* Bottom-Right: ~40% width (5 of 12) */}
+      <div className="group relative min-h-[200px] w-full overflow-hidden rounded-2xl border border-white/10 bg-[#0d131d] md:col-span-5 md:min-h-[240px]">
+        <Image
+          src={images[3]}
+          alt={`${title} 4`}
+          fill
+          className="object-cover object-center transition-transform duration-500 group-hover:scale-105"
+        />
+      </div>
+    </div>
+  );
+}
 
 export function GeneticsDisciplinesSection() {
   const t = useTranslations("HomePage");
@@ -187,15 +236,21 @@ export function GeneticsDisciplinesSection() {
               <button
                 key={cat.id}
                 onClick={() => setSelectedDiscipline(cat)}
-                className="group flex flex-col items-center justify-center p-4 text-center transition-all duration-300 focus:outline-none focus:ring-2 focus:ring-primary/40 rounded-lg hover:bg-white/[0.03]"
+                className="group flex flex-col items-center justify-center rounded-lg p-4 text-center transition-all duration-300 hover:bg-white/[0.03] focus:outline-none focus:ring-2 focus:ring-primary/40"
               >
-                {/* Icon wrapper */}
-                <div className="flex h-20 w-20 items-center justify-center rounded-full bg-primary/10 transition-colors duration-300 group-hover:bg-primary/20">
-                  {cat.iconSvg}
+                {/* Circle Icon Wrapper (50% larger) */}
+                <div className="flex h-28 w-28 items-center justify-center rounded-full bg-primary/10 p-4 transition-all duration-300 group-hover:bg-primary/25 md:h-36 md:w-36">
+                  <Image
+                    src={cat.iconPath}
+                    alt={t(cat.titleKey)}
+                    width={120}
+                    height={120}
+                    className="h-full w-full object-contain filter brightness-0 invert transition-transform duration-300 group-hover:scale-110"
+                  />
                 </div>
 
                 {/* Title */}
-                <span className="mt-4 text-sm font-semibold tracking-wide text-foreground transition-colors duration-300 group-hover:text-amber-400 md:text-base">
+                <span className="mt-4 text-sm font-semibold tracking-wide text-foreground transition-colors duration-300 group-hover:text-primary md:text-base">
                   {t(cat.titleKey)}
                 </span>
               </button>
@@ -204,7 +259,7 @@ export function GeneticsDisciplinesSection() {
         </div>
       </div>
 
-      {/* Modal Dialog for detailed discipline information */}
+      {/* Modal Dialog for detailed discipline information with Asymmetric Bento Grid Images */}
       <Dialog
         open={!!selectedDiscipline}
         onOpenChange={(open) => {
@@ -212,10 +267,10 @@ export function GeneticsDisciplinesSection() {
         }}
       >
         {selectedDiscipline && (
-          <DialogContent className="max-w-lg md:max-w-xl">
+          <DialogContent className="max-h-[90vh] overflow-y-auto max-w-xl md:max-w-3xl lg:max-w-4xl">
             {/* Header */}
             <DialogHeader>
-              <DialogTitle className="text-2xl font-bold text-amber-400">
+              <DialogTitle className="text-2xl font-bold text-primary md:text-3xl">
                 {t(selectedDiscipline.titleKey)}
               </DialogTitle>
               <DialogDescription className="text-xs uppercase tracking-wider text-muted-foreground">
@@ -223,24 +278,20 @@ export function GeneticsDisciplinesSection() {
               </DialogDescription>
             </DialogHeader>
 
-            {/* Representative Image */}
-            <div className="relative aspect-video w-full overflow-hidden rounded-xl border border-white/10 bg-black/40">
-              <Image
-                src={selectedDiscipline.image}
-                alt={t(selectedDiscipline.titleKey)}
-                fill
-                className="object-cover object-center"
-              />
-            </div>
+            {/* Asymmetric Bento Grid matching the reference image layout */}
+            <BentoImageGrid
+              images={selectedDiscipline.images}
+              title={t(selectedDiscipline.titleKey)}
+            />
 
             {/* Description Body */}
-            <div className="space-y-4">
+            <div className="space-y-4 pt-2">
               <p className="text-sm leading-relaxed text-foreground/90 md:text-base">
                 {t(selectedDiscipline.descKey)}
               </p>
 
               {/* Key Features / Badges */}
-              <div className="grid grid-cols-2 gap-3 pt-2">
+              <div className="grid grid-cols-2 gap-3 pt-2 sm:grid-cols-3">
                 <div className="rounded-lg border border-primary/20 bg-primary/10 p-3 text-center">
                   <span className="block text-xs text-muted-foreground">
                     Genotipo
@@ -255,6 +306,14 @@ export function GeneticsDisciplinesSection() {
                   </span>
                   <span className="text-sm font-bold text-foreground">
                     Banco Genético
+                  </span>
+                </div>
+                <div className="col-span-2 rounded-lg border border-primary/20 bg-primary/10 p-3 text-center sm:col-span-1">
+                  <span className="block text-xs text-muted-foreground">
+                    Especialidad
+                  </span>
+                  <span className="text-sm font-bold text-foreground">
+                    Alto Rendimiento
                   </span>
                 </div>
               </div>

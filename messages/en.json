@@ -71,14 +71,14 @@
     "genetics-disciplines-subtitle": "Genetic preservation and replication tailored to high-performance disciplines and elite breeds",
     "cat-polo-title": "Polo Argentino",
     "cat-polo-desc": "Cloning in Polo Argentino allows 100% replication of the genetic combination of legendary mares and stallions that dominated the Palermo Open, ensuring continuity of agility, speed, and stamina on the field.",
-    "cat-jumping-title": "Jumping / Salto",
-    "cat-jumping-desc": "Preservation of athletic potential, jumping power, and flawless technique in Grand Prix Show Jumping horses, extending the genetic legacy of international champion specimens.",
-    "cat-dressage-title": "Dressage / Adiestramiento",
+    "cat-salto-title": "Show Jumping",
+    "cat-salto-desc": "Preservation of athletic potential, jumping power, and flawless technique in Grand Prix Show Jumping horses, extending the genetic legacy of international champion specimens.",
+    "cat-dressage-title": "Dressage",
     "cat-dressage-desc": "Maintaining genetic traits of elegance, biomechanics, and ideal temperament for high-level Dressage, safeguarding extraordinary bloodlines.",
-    "cat-endurance-title": "Endurance / Enduro",
-    "cat-endurance-desc": "Replication of metabolic endurance, cardiovascular capacity, and biomechanical efficiency crucial for long-distance events and extreme conditions.",
-    "cat-criollo-title": "Criollo & Elite Breeds",
-    "cat-criollo-desc": "Genomic preservation of hardiness, character, and adaptability of the Criollo horse and other historical heritage breeds in our genetic bank."
+    "cat-cuartomilla-title": "Quarter Horse",
+    "cat-cuartomilla-desc": "Replication and preservation of explosive power, muscular strength, and agility characteristic of the Quarter Horse breed for speed and ranching disciplines.",
+    "cat-jineteada-title": "Jineteada",
+    "cat-jineteada-desc": "Genomic preservation of hardiness, wild temperament, and unique traditional traits for Jineteada events and traditional Criollo horsemanship."
   },
   "ServicesHomeSection": {
     "genetic-bank-title": "Genetic Bank",

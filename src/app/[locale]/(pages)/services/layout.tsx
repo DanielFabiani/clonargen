@@ -6,14 +6,36 @@ export async function generateMetadata({
 }: {
   params: { locale: string };
 }): Promise<Metadata> {
-  // Obtener las traducciones para los metadatos desde el namespace "Metadata"
   const t = await getTranslations({ locale, namespace: "Metadata" });
+  const baseUrl = siteConfig.getBaseUrl();
+  const title = t("title-services");
+  const description = t("description-services");
+
   return {
     metadataBase: siteConfig.getMetadataBase(),
-    title: t("title-services"),
-    description: t("description-services"),
+    title,
+    description,
+    openGraph: {
+      title,
+      description,
+      url: `${baseUrl}/${locale}/services`,
+      siteName: "Clonargen Biotech",
+      locale: locale === "es" ? "es_AR" : "en_US",
+      type: "website",
+      images: [
+        {
+          url: "/opengraph-image.png",
+          width: 1200,
+          height: 630,
+          alt: "Clonargen Biotech",
+        },
+      ],
+    },
     twitter: {
       card: "summary_large_image",
+      title,
+      description,
+      images: ["/opengraph-image.png"],
     },
   };
 }

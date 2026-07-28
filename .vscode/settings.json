@@ -12,12 +12,15 @@
     "statusBar.background": "#669bbc",
     "statusBar.foreground": "#15202b",
     "statusBarItem.hoverBackground": "#4982a6",
-    "statusBarItem.remoteBackground": "#669bbc",
+    "statusBarItem.remoteBackground": "#ecd3e2",
     "statusBarItem.remoteForeground": "#15202b",
     "titleBar.activeBackground": "#669bbc",
     "titleBar.activeForeground": "#15202b",
     "titleBar.inactiveBackground": "#669bbc99",
-    "titleBar.inactiveForeground": "#15202b99"
+    "titleBar.inactiveForeground": "#15202b99",
+    "commandCenter.foreground": "#15202b",
+    "statusBar.debuggingBackground": "#669bbc",
+    "statusBar.debuggingForeground": "#15202b"
   },
   "cSpell.words": [
     "Agronómica",

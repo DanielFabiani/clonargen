@@ -35,6 +35,10 @@ export const MobileNavbar = () => {
       title: t("our-services"),
       href: "/services",
     },
+    {
+      title: t("media"),
+      href: "/media",
+    },
     { title: t("contact"), href: "/contact" },
   ];
   const currentPath = usePathname();

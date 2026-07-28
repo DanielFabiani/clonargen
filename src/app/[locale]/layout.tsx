@@ -16,6 +16,7 @@ import { ThemeProvider } from "@/components/theme-provider";
 import { MainNavbar } from "@/components/navigation-bar/main-navbar";
 import { Footer } from "@/components/ui/footer";
 import { Toaster } from "@/components/ui/toaster";
+import { siteConfig } from "@/config/site";
 
 const fontSans = FontSans({ subsets: ["latin"], variable: "--font-sans" });
 
@@ -26,10 +27,36 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   // Obtener las traducciones para los metadatos desde el namespace "Metadata"
   const t = await getTranslations({ locale, namespace: "Metadata" });
+  const baseUrl = siteConfig.getBaseUrl();
+  const title = t("title");
+  const description = t("description");
 
   return {
-    title: t("title"),
-    description: t("description"),
+    metadataBase: siteConfig.getMetadataBase(),
+    title,
+    description,
+    openGraph: {
+      title,
+      description,
+      url: `${baseUrl}/${locale}`,
+      siteName: "Clonargen Biotech",
+      locale: locale === "es" ? "es_AR" : "en_US",
+      type: "website",
+      images: [
+        {
+          url: "/opengraph-image.png",
+          width: 1200,
+          height: 630,
+          alt: "Clonargen Biotech - Líderes en clonación equina",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: ["/opengraph-image.png"],
+    },
   };
 }
 

@@ -15,6 +15,7 @@
     "home": "Home",
     "about-us": "About us",
     "our-services": "Our services",
+    "media": "Media",
     "contact": "Contact us"
   },
   "footer": {
@@ -25,6 +26,11 @@
     "h2-experience": "Real-life cases of cloning",
     "experience-description": "In 2007, we successfully cloned Ciruelo, the 2006 Palermo Grand Champion Bull of the Brangus Colorado breed, marking a key milestone in our journey. This breakthrough led to the establishment of Clonargen Biotech in 2011, making us Argentinas first equine cloning company. In 2013, we further cemented our leadership with the birth of Clone 01 of Hannah Montana, the first Polo Argentino horse clone.",
     "ciruelo-image-alt": "Ciruelo, Grand Champion Male Palermo of the Colorado Brangus Breed",
+    "garufa": "Garufa",
+    "rodhesia": "Rodhesia",
+    "sportivo": "Sportivo",
+    "tatiana": "Tatiana",
+    "ciruelo": "Ciruelo, Grand Champion Male Palermo of the Colorado Brangus Breed",
     "hannah-montana": "Hannah Montana, the first Argentine Polo horse in the country.",
     "statistics-title": "Looking towards the future",
     "statistics-clone": "Clones produced annually.",
@@ -60,7 +66,19 @@
     "card-content-4": "Clonargen Biotech's Equine Neonatology internship program offers intensive hands-on experience in the management of cloned foals, considered high risk, during late gestation, parturition and the neonatal period. During the months of August through March, interns are immersed in a continuous learning environment that combines field practices with case presentations, seminars and formal classes. The program includes activities such as antepartum fetal monitoring, management of the critical foal, complementary blood studies, ultrasonographic and radiographic diagnostics, internal milieu management, fluid therapy and specific antibiotic therapy. Interns are provided with lodging at the hospital where they perform their internships.",
     "internship-button-title": "Apply for an internship at",
     "copy": "Copied to clipboard",
-    "cta-cloning-title": "Inquire about equine cloning."
+    "cta-cloning-title": "Inquire about equine cloning.",
+    "genetics-disciplines-title": "Genetics & Disciplines",
+    "genetics-disciplines-subtitle": "Genetic preservation and replication tailored to high-performance disciplines and elite breeds",
+    "cat-polo-title": "Polo Argentino",
+    "cat-polo-desc": "Cloning in Polo Argentino allows 100% replication of the genetic combination of legendary mares and stallions that dominated the Palermo Open, ensuring continuity of agility, speed, and stamina on the field.",
+    "cat-salto-title": "Show Jumping",
+    "cat-salto-desc": "Preservation of athletic potential, jumping power, and flawless technique in Grand Prix Show Jumping horses, extending the genetic legacy of international champion specimens.",
+    "cat-dressage-title": "Dressage",
+    "cat-dressage-desc": "Maintaining genetic traits of elegance, biomechanics, and ideal temperament for high-level Dressage, safeguarding extraordinary bloodlines.",
+    "cat-cuartomilla-title": "Quarter Horse",
+    "cat-cuartomilla-desc": "Replication and preservation of explosive power, muscular strength, and agility characteristic of the Quarter Horse breed for speed and ranching disciplines.",
+    "cat-jineteada-title": "Jineteada",
+    "cat-jineteada-desc": "Genomic preservation of hardiness, wild temperament, and unique traditional traits for Jineteada events and traditional Criollo horsemanship."
   },
   "ServicesHomeSection": {
     "genetic-bank-title": "Genetic Bank",
@@ -85,8 +103,10 @@
     "h1-title-about": "We are a team of professionals pioneering the field of equine cloning dedicated to preserving and enhancing the legacy of horses with exceptional genetic characteristics.",
     "h3-subtitle-about": "We are the time machine that brings the best of the past into the future.",
     "hero-button-title": "Our Services",
+    "services-button-title": "Our Services",
     "contact-button-title": "contact us",
     "about-button-title": "about us",
+    "copy": "Copied to clipboard",
     "mission": "Mission",
     "mission-description": "Our mission is to lead the development and application of reproductive biotechnologies, specializing in horse cloning and the use of stem cells. We strive to provide innovative solutions and collaborate in groundbreaking research projects on a global scale.",
     "vision": "Vision",
@@ -244,5 +264,13 @@
     "a7": "The complete cycle takes a minimum of 12 months. This includes the initial laboratory stage (cell collection and culture), followed by the 11 natural months of gestation of the recipient mare. It is a biological process that we rigorously respect to ensure the health of the foal.",
     "q8": "What is the difference between cloning and natural reproduction?",
     "a8": "In natural reproduction, the DNA of two parents is mixed (50% each), generating unpredictable variability. Equine cloning replicates 100% of the genetic material of a single individual. It is the only tool that guarantees that the offspring keeps the exceptional genetic combinations of the original animal intact."
+  },
+  "PressSection": {
+    "title": "Media, Scientific Milestones & Press",
+    "view-more": "View more"
+  },
+  "MediaPage": {
+    "page-title": "Media, Scientific Milestones & Press",
+    "page-description": "Explore our press appearances, interviews, scientific milestones, and featured news on equine cloning and biotechnology innovation."
   }
 }

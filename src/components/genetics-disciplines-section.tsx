@@ -26,60 +26,35 @@ const DISCIPLINE_CATEGORIES: DisciplineCategory[] = [
     id: "polo",
     titleKey: "cat-polo-title",
     descKey: "cat-polo-desc",
-    images: [
-      "/home/hannah-montana.webp",
-      "/home/garufa.jpg",
-      "/home/sportivo.webp",
-      "/home/2O-Years-of-Cloning.webp",
-    ],
+    images: ["/genetics-disciplines/polo.webp"],
     iconPath: "/genetics-icons/POLO.svg",
   },
   {
     id: "salto",
     titleKey: "cat-salto-title",
     descKey: "cat-salto-desc",
-    images: [
-      "/home/sportivo.webp",
-      "/home/rodhesia.jpg",
-      "/home/Preserving-Equine-Genetic.webp",
-      "/home/tatiana.jpg",
-    ],
+    images: ["/genetics-disciplines/salto.webp"],
     iconPath: "/genetics-icons/SALTO.svg",
   },
   {
     id: "dressage",
     titleKey: "cat-dressage-title",
     descKey: "cat-dressage-desc",
-    images: [
-      "/home/tatiana.jpg",
-      "/home/2O-Years-of-Cloning.webp",
-      "/home/Preserving-Equine-Genetic.webp",
-      "/home/ciruelo.webp",
-    ],
+    images: ["/genetics-disciplines/dressage.webp"],
     iconPath: "/genetics-icons/DRESSAGE.svg",
   },
   {
     id: "cuartomilla",
     titleKey: "cat-cuartomilla-title",
     descKey: "cat-cuartomilla-desc",
-    images: [
-      "/home/garufa.jpg",
-      "/home/rodhesia.jpg",
-      "/home/sportivo.webp",
-      "/home/hannah-montana.webp",
-    ],
+    images: ["/genetics-disciplines/cuarto-de-milla.webp"],
     iconPath: "/genetics-icons/CUARTO-DE-MILLA.svg",
   },
   {
     id: "jineteada",
     titleKey: "cat-jineteada-title",
     descKey: "cat-jineteada-desc",
-    images: [
-      "/home/ciruelo.webp",
-      "/home/garufa.jpg",
-      "/home/hannah-montana.webp",
-      "/home/2O-Years-of-Cloning.webp",
-    ],
+    images: ["/genetics-disciplines/jinetada.webp"],
     iconPath: "/genetics-icons/JINETEADA.svg",
   },
 ];
@@ -94,15 +69,15 @@ function BentoImageGrid({
 }) {
   if (!images || images.length === 0) return null;
 
-  // Single Image layout
+  // Single Image layout (vertical portrait orientation matching vertical horse photos)
   if (images.length === 1) {
     return (
-      <div className="relative aspect-video w-full overflow-hidden rounded-2xl border border-white/10 bg-[#0d131d]">
+      <div className="relative aspect-[4/5] w-full overflow-hidden rounded-2xl border border-white/10 bg-[#0d131d]">
         <Image
           src={images[0]}
           alt={title}
           fill
-          className="object-cover object-center"
+          className="object-cover object-center transition-transform duration-500 hover:scale-105"
         />
       </div>
     );
@@ -245,7 +220,7 @@ export function GeneticsDisciplinesSection() {
                     alt={t(cat.titleKey)}
                     width={120}
                     height={120}
-                    className="h-full w-full object-contain filter brightness-0 invert transition-transform duration-300 group-hover:scale-110"
+                    className="h-full w-full object-contain brightness-0 invert filter transition-transform duration-300 group-hover:scale-110"
                   />
                 </div>
 
@@ -267,7 +242,13 @@ export function GeneticsDisciplinesSection() {
         }}
       >
         {selectedDiscipline && (
-          <DialogContent className="max-h-[90vh] overflow-y-auto max-w-xl md:max-w-3xl lg:max-w-4xl">
+          <DialogContent
+            className={
+              selectedDiscipline.images.length === 1
+                ? "max-h-[90vh] max-w-sm overflow-y-auto p-5 sm:max-w-md sm:p-6 md:max-w-lg"
+                : "max-h-[90vh] max-w-xl overflow-y-auto p-6 md:max-w-3xl lg:max-w-4xl"
+            }
+          >
             {/* Header */}
             <DialogHeader>
               <DialogTitle className="text-2xl font-bold text-primary md:text-3xl">
@@ -285,12 +266,12 @@ export function GeneticsDisciplinesSection() {
             />
 
             {/* Description Body */}
-            <div className="space-y-4 pt-2">
+            {/* <div className="space-y-4 pt-2">
               <p className="text-sm leading-relaxed text-foreground/90 md:text-base">
                 {t(selectedDiscipline.descKey)}
               </p>
 
-              {/* Key Features / Badges */}
+              
               <div className="grid grid-cols-2 gap-3 pt-2 sm:grid-cols-3">
                 <div className="rounded-lg border border-primary/20 bg-primary/10 p-3 text-center">
                   <span className="block text-xs text-muted-foreground">
@@ -317,7 +298,7 @@ export function GeneticsDisciplinesSection() {
                   </span>
                 </div>
               </div>
-            </div>
+            </div> */}
 
             {/* Footer action */}
             <div className="mt-4 flex justify-end gap-3">

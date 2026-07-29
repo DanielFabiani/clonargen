@@ -19,6 +19,7 @@ import { IconCopy, IconQuotes } from "@tabler/icons-react";
 
 import { VideosSection } from "@/components/videos-section";
 import { PressSection } from "@/components/press-section";
+import { EventsSection } from "@/components/events-section";
 import NumberTicker from "@/components/ui/number-ticker";
 import { FAQSection } from "@/components/faq-section";
 import { ExperienceCarousel } from "@/components/experience-carousel";
@@ -221,6 +222,9 @@ export default function HomePage({
 
       {/*//- Press / Scientific Milestones Section */}
       <PressSection />
+
+      {/*//- Events Section */}
+      <EventsSection />
 
       {/*//- Services */}
       {/* <section className="flex flex-col gap-8 py-16 md:py-24">

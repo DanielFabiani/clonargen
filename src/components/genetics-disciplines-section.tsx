@@ -17,7 +17,7 @@ interface DisciplineCategory {
   id: string;
   titleKey: string;
   descKey: string;
-  images: string[];
+  images?: string[];
   iconPath: string;
 }
 
@@ -56,6 +56,30 @@ const DISCIPLINE_CATEGORIES: DisciplineCategory[] = [
     descKey: "cat-jineteada-desc",
     images: ["/genetics-disciplines/jinetada.webp"],
     iconPath: "/genetics-icons/JINETEADA.svg",
+  },
+  {
+    id: "arabe",
+    titleKey: "cat-arabe-title",
+    descKey: "cat-arabe-desc",
+    iconPath: "/genetics-icons/arabe.svg",
+  },
+  {
+    id: "criollo",
+    titleKey: "cat-criollo-title",
+    descKey: "cat-criollo-desc",
+    iconPath: "/genetics-icons/criollo.svg",
+  },
+  {
+    id: "puroespanol",
+    titleKey: "cat-puroespanol-title",
+    descKey: "cat-puroespanol-desc",
+    iconPath: "/genetics-icons/puro-espanol.svg",
+  },
+  {
+    id: "puroperuano",
+    titleKey: "cat-puroperuano-title",
+    descKey: "cat-puroperuano-desc",
+    iconPath: "/genetics-icons/puro-peruano.svg",
   },
 ];
 
@@ -205,31 +229,39 @@ export function GeneticsDisciplinesSection() {
             </p>
           </div>
 
-          {/* 5-Column layout without internal card borders */}
-          <div className="grid grid-cols-2 gap-6 sm:grid-cols-3 lg:grid-cols-5 lg:gap-4">
-            {DISCIPLINE_CATEGORIES.map((cat) => (
-              <button
-                key={cat.id}
-                onClick={() => setSelectedDiscipline(cat)}
-                className="group flex flex-col items-center justify-center rounded-lg p-4 text-center transition-all duration-300 hover:bg-white/[0.03] focus:outline-none focus:ring-2 focus:ring-primary/40"
-              >
-                {/* Circle Icon Wrapper (50% larger) */}
-                <div className="flex h-28 w-28 items-center justify-center rounded-full bg-primary/10 p-4 transition-all duration-300 group-hover:bg-primary/25 md:h-36 md:w-36">
-                  <Image
-                    src={cat.iconPath}
-                    alt={t(cat.titleKey)}
-                    width={120}
-                    height={120}
-                    className="h-full w-full object-contain brightness-0 invert filter transition-transform duration-300 group-hover:scale-110"
-                  />
-                </div>
+          {/* Layout in 2 rows to display all 9 categories comfortably without overlapping */}
+          <div className="flex flex-wrap items-start justify-center gap-6 gap-y-10 md:gap-8 md:gap-y-12">
+            {DISCIPLINE_CATEGORIES.map((cat) => {
+              const hasImages = Boolean(cat.images && cat.images.length > 0);
 
-                {/* Title */}
-                <span className="mt-4 text-sm font-semibold tracking-wide text-foreground transition-colors duration-300 group-hover:text-primary md:text-base">
-                  {t(cat.titleKey)}
-                </span>
-              </button>
-            ))}
+              return (
+                <button
+                  key={cat.id}
+                  onClick={() => {
+                    if (hasImages) {
+                      setSelectedDiscipline(cat);
+                    }
+                  }}
+                  className="group flex w-[140px] flex-col items-center justify-center rounded-lg p-2 text-center transition-all duration-300 hover:bg-white/[0.03] focus:outline-none focus:ring-2 focus:ring-primary/40 md:w-[160px]"
+                >
+                  {/* Circle Icon Wrapper */}
+                  <div className="flex h-24 w-24 items-center justify-center rounded-full bg-primary/10 p-3.5 transition-all duration-300 group-hover:bg-primary/25 md:h-32 md:w-32 md:p-4">
+                    <Image
+                      src={cat.iconPath}
+                      alt={t(cat.titleKey)}
+                      width={120}
+                      height={120}
+                      className="h-full w-full object-contain brightness-0 invert filter transition-transform duration-300 group-hover:scale-110"
+                    />
+                  </div>
+
+                  {/* Title */}
+                  <span className="mt-4 text-sm font-semibold tracking-wide text-foreground transition-colors duration-300 group-hover:text-primary md:text-base">
+                    {t(cat.titleKey)}
+                  </span>
+                </button>
+              );
+            })}
           </div>
         </div>
       </div>
@@ -244,7 +276,7 @@ export function GeneticsDisciplinesSection() {
         {selectedDiscipline && (
           <DialogContent
             className={
-              selectedDiscipline.images.length === 1
+              selectedDiscipline.images?.length === 1
                 ? "max-h-[90vh] max-w-sm overflow-y-auto p-5 sm:max-w-md sm:p-6 md:max-w-lg"
                 : "max-h-[90vh] max-w-xl overflow-y-auto p-6 md:max-w-3xl lg:max-w-4xl"
             }
@@ -261,7 +293,7 @@ export function GeneticsDisciplinesSection() {
 
             {/* Asymmetric Bento Grid matching the reference image layout */}
             <BentoImageGrid
-              images={selectedDiscipline.images}
+              images={selectedDiscipline.images || []}
               title={t(selectedDiscipline.titleKey)}
             />
 

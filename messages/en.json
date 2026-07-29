@@ -78,7 +78,15 @@
     "cat-cuartomilla-title": "Quarter Horse",
     "cat-cuartomilla-desc": "Replication and preservation of explosive power, muscular strength, and agility characteristic of the Quarter Horse breed for speed and ranching disciplines.",
     "cat-jineteada-title": "Jineteada",
-    "cat-jineteada-desc": "Genomic preservation of hardiness, wild temperament, and unique traditional traits for Jineteada events and traditional Criollo horsemanship."
+    "cat-jineteada-desc": "Genomic preservation of hardiness, wild temperament, and unique traditional traits for Jineteada events and traditional Criollo horsemanship.",
+    "cat-arabe-title": "Arabian",
+    "cat-arabe-desc": "Preservation of elegance, extreme endurance, and ancient purity of the Arabian breed, ensuring the continuity of its most prized genetic bloodlines.",
+    "cat-criollo-title": "Criollo",
+    "cat-criollo-desc": "Genomic preservation of hardiness, physical stamina, and extraordinary adaptability of the Criollo breed for ranching and performance.",
+    "cat-puroespanol-title": "Pure Spanish Horse (PRE)",
+    "cat-puroespanol-desc": "Preservation of noble temperament, cadence, and iconic beauty of the Pure Spanish Horse (PRE) for High School dressage and exhibition.",
+    "cat-puroperuano-title": "Peruvian Paso",
+    "cat-puroperuano-desc": "Safeguarding the unique genetic heritage of the natural smooth ambling gait and elegance of the Peruvian Paso horse."
   },
   "ServicesHomeSection": {
     "genetic-bank-title": "Genetic Bank",

@@ -92,4 +92,12 @@ export const EVENTS_ITEMS: EventItem[] = [
     countryCode: "AR",
     descriptionKey: "aave-desc",
   },
+  {
+    id: "equine-academy",
+    category: "academic",
+    titleKey: "equine-academy-title",
+    locationKey: "equine-academy-location",
+    countryCode: "US",
+    descriptionKey: "equine-academy-desc",
+  },
 ];

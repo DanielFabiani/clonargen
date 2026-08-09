@@ -9,6 +9,7 @@ import {
   IconSchool,
   IconWorld,
   IconCheck,
+  IconBroadcast,
 } from "@tabler/icons-react";
 
 export function EventsSection() {
@@ -17,16 +18,20 @@ export function EventsSection() {
     "all",
   );
 
+  // Separate active events from the rest
+  const activeEvents = EVENTS_ITEMS.filter((item) => item.isActive);
+  const regularEvents = EVENTS_ITEMS.filter((item) => !item.isActive);
+
   const filteredEvents = EVENTS_ITEMS.filter((item) => {
     if (activeTab === "sports") return item.category === "sports";
     if (activeTab === "academic") return item.category === "academic";
     return true;
   });
 
-  const sportsEvents = EVENTS_ITEMS.filter(
+  const sportsEvents = regularEvents.filter(
     (item) => item.category === "sports",
   );
-  const academicEvents = EVENTS_ITEMS.filter(
+  const academicEvents = regularEvents.filter(
     (item) => item.category === "academic",
   );
 
@@ -51,6 +56,23 @@ export function EventsSection() {
             {t("description")}
           </p> */}
         </div>
+
+        {/* ══════════════ Active Events Banner ══════════════ */}
+        {activeEvents.length > 0 && (
+          <div className="mb-12">
+            <div className="mb-6 flex items-center gap-3 border-b border-emerald-500/30 pb-3">
+              <IconBroadcast className="h-6 w-6 text-emerald-400" />
+              <h3 className="text-xl font-bold tracking-wide text-foreground md:text-2xl">
+                {t("active-events-title")}
+              </h3>
+            </div>
+            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+              {activeEvents.map((item) => (
+                <EventCard key={item.id} item={item} />
+              ))}
+            </div>
+          </div>
+        )}
 
         {/* Filter Tabs */}
         <div className="mb-10 flex justify-center">
@@ -125,9 +147,11 @@ export function EventsSection() {
           </div>
         ) : (
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {filteredEvents.map((item) => (
-              <EventCard key={item.id} item={item} />
-            ))}
+            {filteredEvents
+              .filter((item) => !item.isActive)
+              .map((item) => (
+                <EventCard key={item.id} item={item} />
+              ))}
           </div>
         )}
 

@@ -6,6 +6,12 @@ export interface EventItem {
   countryCode?: string; // Flag code or country identification
   dateOrYear?: string;
   descriptionKey?: string; // Reserved for future use
+  // Active event fields
+  isActive?: boolean; // Whether this event is currently live / upcoming
+  activeTitleKey?: string; // Override title for the active event banner
+  dateRangeKey?: string; // e.g. "7 – 11 de agosto, 2026"
+  disciplineKey?: string; // e.g. "Salto" / "Show Jumping"
+  url?: string; // Link to the event website
 }
 
 export const EVENTS_ITEMS: EventItem[] = [
@@ -25,6 +31,12 @@ export const EVENTS_ITEMS: EventItem[] = [
     locationKey: "dublin-location",
     countryCode: "IE",
     descriptionKey: "dublin-desc",
+    // Active event — Gallagher Dublin Horse Show 2026
+    isActive: true,
+    activeTitleKey: "dublin-active-title",
+    dateRangeKey: "dublin-active-dates",
+    disciplineKey: "dublin-active-discipline",
+    url: "https://www.dublinhorseshow.com/partners-media/media-information/",
   },
   {
     id: "freio-de-ouro",

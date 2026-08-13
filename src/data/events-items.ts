@@ -31,12 +31,9 @@ export const EVENTS_ITEMS: EventItem[] = [
     locationKey: "dublin-location",
     countryCode: "IE",
     descriptionKey: "dublin-desc",
-    // Active event — Gallagher Dublin Horse Show 2026
-    isActive: true,
-    activeTitleKey: "dublin-active-title",
-    dateRangeKey: "dublin-active-dates",
-    disciplineKey: "dublin-active-discipline",
-    url: "https://www.dublinhorseshow.com/partners-media/media-information/",
+    // Evento finalizado — Gallagher Dublin Horse Show 2026
+    // Para reactivar, cambiar isActive a true
+    isActive: false,
   },
   {
     id: "freio-de-ouro",

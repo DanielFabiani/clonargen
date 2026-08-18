@@ -17,6 +17,17 @@ export interface EventItem {
 export const EVENTS_ITEMS: EventItem[] = [
   // Eventos Deportivos
   {
+    id: "aachen",
+    category: "sports",
+    titleKey: "aachen-title",
+    locationKey: "aachen-location",
+    countryCode: "DE",
+    descriptionKey: "aachen-desc",
+    isActive: true,
+    activeTitleKey: "aachen-active-title",
+    url: "https://www.aachen2026.com/",
+  },
+  {
     id: "fieracavalli",
     category: "sports",
     titleKey: "fieracavalli-title",

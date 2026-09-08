@@ -23,9 +23,8 @@ export const EVENTS_ITEMS: EventItem[] = [
     locationKey: "aachen-location",
     countryCode: "DE",
     descriptionKey: "aachen-desc",
-    isActive: true,
-    activeTitleKey: "aachen-active-title",
-    url: "https://www.aachen2026.com/",
+    // Evento finalizado — Aachen FEI World Championship
+    isActive: false,
   },
   {
     id: "fieracavalli",

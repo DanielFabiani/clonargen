@@ -1,14 +1,21 @@
 import Script from "next/script";
 
 export const GoogleTag = () => {
-  const tagId = process.env.NEXT_PUBLIC_GOOGLE_TAG_ID || "AW-18275359728";
+  const gaId = process.env.NEXT_GA_ID;
+  const adsId =
+    process.env.NEXT_PUBLIC_GOOGLE_ADS_ID ||
+    process.env.NEXT_PUBLIC_GOOGLE_TAG_ID;
+
+  const primaryId = gaId || adsId;
+
+  if (!primaryId) return null;
 
   return (
     <>
       <Script
         id="google-tag"
         strategy="afterInteractive"
-        src={`https://www.googletagmanager.com/gtag/js?id=${tagId}`}
+        src={`https://www.googletagmanager.com/gtag/js?id=${primaryId}`}
       />
       <Script
         id="google-tag-init"
@@ -18,7 +25,8 @@ export const GoogleTag = () => {
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
-            gtag('config', '${tagId}');
+            ${gaId ? `gtag('config', '${gaId}');` : ""}
+            ${adsId ? `gtag('config', '${adsId}');` : ""}
           `,
         }}
       />

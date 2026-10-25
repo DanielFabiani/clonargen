@@ -12,6 +12,7 @@ import {
   DialogDescription,
 } from "@/components/ui/dialog";
 import { Button } from "@/components/ui/button";
+import { cn } from "@/lib/utils";
 
 interface DisciplineCategory {
   id: string;
@@ -80,6 +81,12 @@ const DISCIPLINE_CATEGORIES: DisciplineCategory[] = [
     titleKey: "cat-puroperuano-title",
     descKey: "cat-puroperuano-desc",
     iconPath: "/genetics-icons/puro-peruano.svg",
+  },
+  {
+    id: "lusitano",
+    titleKey: "cat-lusitano-title",
+    descKey: "cat-lusitano-desc",
+    iconPath: "/genetics-icons/lusitano.svg",
   },
 ];
 
@@ -234,31 +241,58 @@ export function GeneticsDisciplinesSection() {
             {DISCIPLINE_CATEGORIES.map((cat) => {
               const hasImages = Boolean(cat.images && cat.images.length > 0);
 
-              return (
-                <button
-                  key={cat.id}
-                  onClick={() => {
-                    if (hasImages) {
-                      setSelectedDiscipline(cat);
-                    }
-                  }}
-                  className="group flex w-[140px] flex-col items-center justify-center rounded-lg p-2 text-center transition-all duration-300 hover:bg-white/[0.03] focus:outline-none focus:ring-2 focus:ring-primary/40 md:w-[160px]"
-                >
+              const content = (
+                <>
                   {/* Circle Icon Wrapper */}
-                  <div className="flex h-24 w-24 items-center justify-center rounded-full bg-primary/10 p-3.5 transition-all duration-300 group-hover:bg-primary/25 md:h-32 md:w-32 md:p-4">
+                  <div
+                    className={cn(
+                      "flex h-24 w-24 items-center justify-center rounded-full bg-primary/10 p-3.5 transition-all duration-300 md:h-32 md:w-32 md:p-4",
+                      hasImages && "group-hover:bg-primary/25"
+                    )}
+                  >
                     <Image
                       src={cat.iconPath}
                       alt={t(cat.titleKey)}
                       width={120}
                       height={120}
-                      className="h-full w-full object-contain brightness-0 invert filter transition-transform duration-300 group-hover:scale-110"
+                      className={cn(
+                        "h-full w-full object-contain brightness-0 invert filter transition-transform duration-300",
+                        hasImages && "group-hover:scale-110"
+                      )}
                     />
                   </div>
 
                   {/* Title */}
-                  <span className="mt-4 text-sm font-semibold tracking-wide text-foreground transition-colors duration-300 group-hover:text-primary md:text-base">
+                  <span
+                    className={cn(
+                      "mt-4 text-sm font-semibold tracking-wide text-foreground transition-colors duration-300 md:text-base",
+                      hasImages && "group-hover:text-primary"
+                    )}
+                  >
                     {t(cat.titleKey)}
                   </span>
+                </>
+              );
+
+              if (!hasImages) {
+                return (
+                  <div
+                    key={cat.id}
+                    className="flex w-[140px] cursor-default flex-col items-center justify-center rounded-lg p-2 text-center md:w-[160px]"
+                  >
+                    {content}
+                  </div>
+                );
+              }
+
+              return (
+                <button
+                  key={cat.id}
+                  type="button"
+                  onClick={() => setSelectedDiscipline(cat)}
+                  className="group flex w-[140px] cursor-pointer flex-col items-center justify-center rounded-lg p-2 text-center transition-all duration-300 hover:bg-white/[0.03] focus:outline-none focus:ring-2 focus:ring-primary/40 md:w-[160px]"
+                >
+                  {content}
                 </button>
               );
             })}

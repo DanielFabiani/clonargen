@@ -211,6 +211,16 @@ export default function HomePage({
                 alt: t("hannah-montana"),
                 name: "Hannah Montana",
               },
+              {
+                src: "/home/Sasha.webp",
+                alt: t("sasha"),
+                name: "Sasha",
+              },
+              {
+                src: "/home/Sage.webp",
+                alt: t("sage"),
+                name: "Sage",
+              },
             ]}
           />
         </div>

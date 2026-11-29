@@ -18,7 +18,7 @@ export function HeroEffect() {
 
   return (
     <div
-      className="relative h-[75vh] w-full overflow-clip bg-transparent md:h-[105dvh] lg:h-[120vh]"
+      className="relative h-[75vh] w-full overflow-clip bg-transparent pt-12 md:h-[105dvh] md:pt-20 lg:h-[120vh]"
       ref={ref}
     >
       <GoogleGeminiEffect

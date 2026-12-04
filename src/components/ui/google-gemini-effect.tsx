@@ -43,7 +43,7 @@ export const GoogleGeminiEffect = ({
           variant={"outline"}
           className="z-30 mx-auto mt-8 w-fit bg-secondary-foreground font-normal text-secondary hover:bg-foreground/90 hover:text-muted md:h-10 md:rounded-md md:px-8 md:text-lg"
         >
-          <Link href="/services">{t("hero-button-title")}</Link>
+          <Link href="/contact">{t("hero-button-title")}</Link>
         </Button>
       </div>
       <svg

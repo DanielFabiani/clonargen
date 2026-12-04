@@ -38,8 +38,70 @@ export default function HomePage({
     <main className="md:mb-20">
       <HeroEffect />
 
+      {/*//- experience */}
+      <section className="mt-10 flex flex-col gap-8 py-16 md:py-12">
+        <div className="flex w-full flex-col items-center justify-center gap-4 px-4 text-center">
+          <h2 className="text-3xl font-bold md:text-5xl">
+            {t("h2-experience")}
+          </h2>
+
+          <p className="max-w-4xl text-sm leading-relaxed text-muted-foreground md:text-base">
+            {t("experience-description")}
+          </p>
+        </div>
+
+        {/* carrusel de imágenes en sección experience */}
+        <div className="py-6 md:py-12">
+          <ExperienceCarousel
+            items={[
+              {
+                src: "/home/garufa.jpg",
+                alt: t("garufa"),
+                name: "Garufa",
+              },
+              {
+                src: "/home/rodhesia.jpg",
+                alt: t("rodhesia"),
+                name: "Rodhesia",
+              },
+              {
+                src: "/home/sportivo.webp",
+                alt: t("sportivo"),
+                name: "Sportivo",
+              },
+              {
+                src: "/home/tatiana.jpg",
+                alt: t("tatiana"),
+                name: "Tatiana",
+              },
+              {
+                src: "/home/ciruelo.webp",
+                alt: t("ciruelo"),
+                name: "Ciruelo",
+              },
+              {
+                src: "/home/hannah-montana.webp",
+                alt: t("hannah-montana"),
+                name: "Hannah Montana",
+              },
+              {
+                src: "/home/Sasha.webp",
+                alt: t("sasha"),
+                name: "Sasha",
+              },
+              {
+                src: "/home/Sage.webp",
+                alt: t("sage"),
+                name: "Sage",
+              },
+            ]}
+          />
+        </div>
+      </section>
+      {/* end experience */}
+
       {/*//- About */}
-      <section className="mt-10 flex flex-col gap-8 pb-16 md:py-24 lg:flex-row">
+      <section className="flex flex-col gap-8 py-16 md:py-24 lg:flex-row">
         <div className="space-y-5 lg:w-1/2">
           <div className="flex flex-col text-center lg:text-left">
             <span className="text-5xl font-bold uppercase text-primary md:text-7xl">
@@ -164,68 +226,6 @@ export default function HomePage({
 
       {/* Genetics & Disciplines */}
       <GeneticsDisciplinesSection />
-
-      {/*//- experience */}
-      <section className="flex flex-col gap-8 py-16 md:py-12">
-        <div className="flex w-full flex-col items-center justify-center gap-4 px-4 text-center">
-          <h2 className="text-3xl font-bold md:text-5xl">
-            {t("h2-experience")}
-          </h2>
-
-          <p className="max-w-4xl text-sm leading-relaxed text-muted-foreground md:text-base">
-            {t("experience-description")}
-          </p>
-        </div>
-
-        {/* carrusel de imágenes en sección experience */}
-        <div className="py-6 md:py-12">
-          <ExperienceCarousel
-            items={[
-              {
-                src: "/home/garufa.jpg",
-                alt: t("garufa"),
-                name: "Garufa",
-              },
-              {
-                src: "/home/rodhesia.jpg",
-                alt: t("rodhesia"),
-                name: "Rodhesia",
-              },
-              {
-                src: "/home/sportivo.webp",
-                alt: t("sportivo"),
-                name: "Sportivo",
-              },
-              {
-                src: "/home/tatiana.jpg",
-                alt: t("tatiana"),
-                name: "Tatiana",
-              },
-              {
-                src: "/home/ciruelo.webp",
-                alt: t("ciruelo"),
-                name: "Ciruelo",
-              },
-              {
-                src: "/home/hannah-montana.webp",
-                alt: t("hannah-montana"),
-                name: "Hannah Montana",
-              },
-              {
-                src: "/home/Sasha.webp",
-                alt: t("sasha"),
-                name: "Sasha",
-              },
-              {
-                src: "/home/Sage.webp",
-                alt: t("sage"),
-                name: "Sage",
-              },
-            ]}
-          />
-        </div>
-      </section>
-      {/* end experience */}
 
       {/*//- Videos section */}
       <VideosSection />
